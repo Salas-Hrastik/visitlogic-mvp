@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-11-30 07:09 UTC
+// Zadnje skrapanje: 2026-11-30 18:48 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,7 +9,7 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-11-30T07:09:20.833Z",
+    "zadnje_azuriranje": "2026-11-30T18:48:09.493Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
@@ -18,6 +18,14 @@ export const scrapedContent = {
     "broj_dogadanja": 17
   },
   "novosti_tz": [
+    {
+      "naslov": "ODGODA KAZALIŠNE PREDSTAVE „USPJEŠNA.HR“",
+      "datum": "stu 30, 2026",
+      "datum_iso": "2026-11-30",
+      "kratki_opis": "Obavještavamo javnost da se zbog bolesti glumice ODGAĐA kazališna predstava „USPJEŠNA.HR“ Kazališta Moruzgva, koja se u sklopu manifestacije „Advent u Valpovu 2026.“ trebala održati ...",
+      "link": "https://tz.valpovo.hr/2026/11/30/odgoda-kazalisne-predstave-uspjesna-hr/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/11/928771551_2209199579705357_6187551286881289055_n-advent-u-valpovu-2026-predstava-uspjesna-hr-odgodjeno.jpg"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026: ZAPALJENA PRVA SVIJEĆA U ADVENTSKOM VIJENCU",
       "datum": "stu 29, 2026",
@@ -46,7 +54,7 @@ export const scrapedContent = {
       "naslov": "HIT KOMEDIJA: „ USPJEŠNA.HR “",
       "datum": "stu 16, 2026",
       "datum_iso": "2026-11-16",
-      "kratki_opis": "Ustanova za kulturne djelatnosti „Ante Evetović Miroljub“ Valpovo i KAZALIŠTE MORUZGVA Vam donose HIT KOMEDIJU: „ USPJEŠNA.HR “ Vrijeme: Ponedjeljak, 30.11.2026. u 19:30 sati ...",
+      "kratki_opis": "ODGOĐENO – predstava se zbog bolesti glumice odgađa. Novi termin bit će objavljen naknadno; sve kupljene ulaznice vrijede za novi termin. Obavijest o odgodi ...",
       "link": "https://tz.valpovo.hr/2026/11/16/hit-komedija-uspjesna-hr/",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/11/plakat-uspjesna-hr-plakat-kazaliste-moruzgva.jpg"
     },
@@ -89,17 +97,15 @@ export const scrapedContent = {
       "kratki_opis": "Ustanova za kulturne djelatnosti „Ante Evetović Miroljub“ Valpovo Vam donosi: KONCERT ANTE MILIĆ klavir Vrijeme: Petak, 23. listopada 2026. godine u 19:30 sati Mjesto: ...",
       "link": "https://tz.valpovo.hr/2026/10/15/koncert-ante-milic-klavir-2/",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/10/2.-Plakat-Ante-Milic.jpg"
-    },
-    {
-      "naslov": "BRAČNI PAROVI OBILJEŽILI ZLATNI PIR U SKLOPU 6. VALPOVAČKE STAZE ZDRAVLJA",
-      "datum": "lis 04, 2026",
-      "datum_iso": "2026-10-04",
-      "kratki_opis": "U sklopu manifestacije 6. Valpovačka staza zdravlja, jučer je u Restoranu Park u Valpovu održano svečano darivanje bračnih parova koji ove godine obilježavaju 50 ...",
-      "link": "https://tz.valpovo.hr/2026/10/04/bracni-parovi-obiljezili-zlatni-pir-u-sklopu-6-valpovacke-staze-zdravlja/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/10/830633028_2290340078170808_1607990166519848649_n-50-godina-braka-obljetnice-2026.jpg"
     }
   ],
   "novosti_grad": [
+    {
+      "naslov": "ODGODA KAZALIŠNE PREDSTAVE „USPJEŠNA.HR“",
+      "datum": "30. 11. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/11/30/odgoda-kazalisne-predstave-uspjesna-hr/"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026: ZAPALJENA PRVA SVIJEĆA U ADVENTSKOM VIJENCU",
       "datum": "29. 11. 2026.",
@@ -135,12 +141,6 @@ export const scrapedContent = {
       "datum": "25. 11. 2026.",
       "kratki_opis": "",
       "link": "https://valpovo.hr/2026/11/25/obavijest-o-privremenom-zatvaranju-ceste-2/"
-    },
-    {
-      "naslov": "Valpovački gimnazijalci učili kako prepoznati “zelene laži”: Održane dvije edukacije o greenwashingu",
-      "datum": "25. 11. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/11/25/valpovacki-gimnazijalci-ucili-kako-prepoznati-zelene-lazi-odrzane-dvije-edukacije-o-greenwashingu/"
     }
   ],
   "manifestacije_aktualne": [
@@ -237,17 +237,6 @@ export const scrapedContent = {
     }
   ],
   "dogadanja": [
-    {
-      "naziv": "PREDSTAVNICI GRADA VALPOVA GOSTOVALI NA 22. EKO ETNO GACKOJ U OTOČCU",
-      "datum_od": "2026-07-24",
-      "datum_do": "2026-07-25",
-      "datum_tekst": "24. i 25. srpnja",
-      "vrijeme": "",
-      "opis": "Otočac je 24. i 25. srpnja bio domaćin 22. izdanja manifestacije Eko Etno Gacka, jedne od najvećih i najposjećenijih manifestacija na području Ličko-senjske županije. Bogat program, koji je spojio tradiciju, gastronomiju, lokalne proizvode i glazbenu zabavu, p",
-      "link": "https://tz.valpovo.hr/2026/08/14/predstavnici-grada-valpova-gostovali-na-22-eko-etno-gackoj-u-otoccu/",
-      "izvor": "tz.valpovo.hr",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/08/773240449_1038636265651067_5742519568724130035_n.jpg"
-    },
     {
       "naziv": "31. FIŠIJADA U NARDU OKUPILA BROJNE EKIPE I POSJETITELJE",
       "datum_od": "2026-08-29",
@@ -412,7 +401,18 @@ export const scrapedContent = {
       "link": "https://tz.valpovo.hr/2026/11/17/advent-u-valpovu-2026-28-11-2026-01-01-2027/",
       "izvor": "tz.valpovo.hr",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/11/fb-cover-advent-u-valpovu-2026-banner.jpg",
-      "program": "ADVENT U VALPOVU 2026. (28.11.2026. – 01.01.2027.) U organizaciji Grada Valpova, Turističke zajednice Grada Valpova, Ustanove za kulturne djelatnosti „Ante Evetović Miroljub“ Valpovo i Valpovačkog poduzetničkog centra, od 28. studenoga 2026. do 01. siječnja 2027. godine održat će se programom bogata manifestacija „Advent u Valpovu 2026.“ Doživite valpovačku zimsku čaroliju! SUBOTA, 28.11.2026. Trg kralja Tomislava, Valpovo 10:00 sati: CHRISTMAS GRAFFITI JAM Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije 17:30 sati: PALJENJE 1. ADVENTSKE SVIJEĆE (SVIJEĆA NADE) PONEDJELJAK, 30.11.2026. Centar kulture „Matija Petar Katančić“ Valpovo 19:30 sati: PREDSTAVA: USPJEŠNA.HR SRIJEDA, 02.12.2026. Kapelica Sv. Trojstva dvorca Prandau-Normann Valpovo 19:00 sati: KONCERT: EUROPSKI SUPUTNICI PETRICE KEREMPUHA PETAK, 04.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 19:00 sati: „KAPELNIČE, HVALA TI ZA SVE“ – SJEĆANJE NA STJEPANA DŽEBIĆA – KONCERT PUHAČKOG ORKESTRA DVD-a VALPOVO I OSJEČKOG PUHAČKOG ORKESTRA SUBOTA, 05.12.2026. Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije 17:30 sati: PALJENJE 2. ADVENTSKE SVIJEĆE (SVIJEĆA MIRA) Edukacijsko – interpretacijski centar Matije Petra Katančića, Valpovo 18:00 sati: RADIONICA „LEGO MISIJA: SV. NIKOLA TREBA POMOĆ“ („EDUKIDO“ VALPOVO) Trg kralja Tomislava, Valpovo 20:00 sati: JOVALIUS NEDJELJA, 06.12.2026. Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije, Valpovo 10:30 sati: DOLAZAK SV. NIKOLE Trg kralja Tomislava, Valpovo 17:00 sati: DJ FLEKA XMAS EDITION UTORAK, 08.12.2026. Trg kralja Tomislava, Valpovo 20:00 sati: ALLEGRO BAND OSIJEK SRIJEDA, 09.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 20:00 sati: ZLATNI DEČKI ELEKTRIČNIH NOTA GRADU VALPOVU PETAK, 11.12.2026. Edukacijsko – interpretacijski centar Matije Petra Katančića, Valpovo 18:00 sati: ADVENT ZA UMIROVLJENIKE – POSJET IZLOŽBAMA Trg kralja Tomislava, Valpovo 19:00 sati: CAPPUCCINO LIGHT BAND Gradska kavana „Katančić“ Valpovo 20:00 sati: KVIZ ZNANJA „KVIZKO“ (Od 15 do 30 godina) SUBOTA, 12.12.2026. Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije, Valpovo 17:30 sati: PALJENJE 3. ADVENTSKE SVIJEĆE (SVIJEĆA RADOSTI) Edukacijsko – interpretacijski centar Matije Petra Katančića, Valpovo 18:00 sati: RADIONICA „SJEVERNI POL“ („EDUKIDO“ VALPOVO) Trg kralja Tomislava, Valpovo 20:00 sati: GLAZBENI ODGOJ NEDJELJA, 13.12.2026. Trg kralja Tomislava, Valpovo 18:00 sati: KONCERT ZBOROVA: DJEČJI ZBOR OŠ VALPOVO, DJEČJI ZBOR & UČENICI GLAZBENE ŠKOLE M. P. KATANČIĆA VALPOVO PONEDJELJAK, 14.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 11:30 sati: PROJEKCIJA ANIMIRANOG FILMA „ZABORAVLJENI OTOK“ (Za učenike razredne nastave OŠ Valpovo) UTORAK, 15.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 17:30 sati: BOŽIĆNA AKADEMIJA DJEČJIH VRTIĆA „MAZA“ I „MOJ BAMBI“ VALPOVO SRIJEDA, 16.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 19:00 sati: BOŽIĆNI KONCERT OSNOVNE GLAZBENE ŠKOLE M.P. KATANČIĆA VALPOVO ČETVRTAK, 17.12.2026. Trg kralja Tomislava, Valpovo 10:00 sati: DJEČJI ADVENT (Animatorski program za djecu vrtićkog uzrasta) PETAK, 18.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 11:00 sati: DJEČJA BOŽIĆNA PREDSTAVA „KRALJICA BOŽIĆA“ ( za djecu od 3 do 10 godina) 19:00 sati: BOŽIĆNA PRIREDBA OSNOVNE ŠKOLE VALPOVO Trg kralja Tomislava, Valpovo 19:00 sati: I WONDER DISCO SOUL & FUNK SHOWBAND SUBOTA, 19.12.2026. Agropark, Valpovo 10:00 sati: BOŽIĆNI SAJAM – NASTUP ČUVARI NOĆI 12:00 sati: DOLAZAK MOTO MRAZOVA – MOTO KLUB 2 GRADA Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije 17:30 sati: PALJENJE 4. ADVENTSKE SVIJEĆE (SVIJEĆA LJUBAVI) Trg kralja Tomislava, Valpovo 20:00 sati: BLACKOUT BAND NEDJELJA, 20.12.2026. Trg kralja Tomislava, Valpovo 17:00 sati: BOŽIĆNI KONCERT MAI VALPOVO Centar kulture „Matija Petar Katančić“ Valpovo 20:00 sati: VALPOVAČKI TAMBURAŠKI ORKESTAR: KONCERT FILMSKE GLAZBE PONEDJELJAK, 21.12.2026. Ispred dvorca Prandau-Normann, Valpovo 18:00 sati: LAMPIONADA (Zajednica tehničke kulture Valpovo-Belišće) SRIJEDA, 23.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 20:00 sati: BOŽIĆNO – NOVOGODIŠNJI KONCERT OPERNOG ORKESTRA HNK OSIJEK ČETVRTAK, 24.12.2026. Agropark, Valpovo 11:30 sati: KUHANJE FIŠA I PODJELA GRAĐANIMA – MAJSTORI KOTLIĆA ŽELJKO TURALIJA & DIMNI SIGNALI VIKEND BAND SUBOTA, 26.12.2026. Trg kralja Tomislava, Valpovo 20:00 sati: AURA BAND NEDJELJA, 27.12.2026. Trg kralja Tomislava, Valpovo 17:00 sati: DJ FLEKA XMAS EDITION Župna crkva Bezgrešnog začeća Blažene Djevice Marije 19:30 sati: BOŽIĆNI KONCERT: HPD MATIJA PETAR KATANČIĆ Valpovo CPD MIR Belišće HPD DAVOR Slavonski Brod PONEDJELJAK, 28.12.2026. Trg kralja Tomislava, Valpovo 17:00 sati ŽIVE BOŽIĆNE JASLICE ČETVRTAK, 31.12.2026. Trg kralja Tomislava, Valpovo DOČEK NOVE 2027. GODINE UZ BONUS BAND OSIJEK NOVOGODIŠNJI VATROMET AUTOBUS DJEDA BOŽIĆNJAKA: 17:00 – 20:00h START@ ISPRED ŽUPNE CRKVE: UTORAK 08.12. SUBOTA 5.12., 12.12., 19.12., 26.12. NEDJELJA: 6.12., 13.12., 20.12., 27.12. GASTRO PONUDA ADVENTSKE KUĆICE NA TRGU! Plakat – Advent u Valpovu 2026. (PDF)"
+      "program": "ADVENT U VALPOVU 2026. (28.11.2026. – 01.01.2027.) U organizaciji Grada Valpova, Turističke zajednice Grada Valpova, Ustanove za kulturne djelatnosti „Ante Evetović Miroljub“ Valpovo i Valpovačkog poduzetničkog centra, od 28. studenoga 2026. do 01. siječnja 2027. godine održat će se programom bogata manifestacija „Advent u Valpovu 2026.“ Doživite valpovačku zimsku čaroliju! SUBOTA, 28.11.2026. Trg kralja Tomislava, Valpovo 10:00 sati: CHRISTMAS GRAFFITI JAM Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije 17:30 sati: PALJENJE 1. ADVENTSKE SVIJEĆE (SVIJEĆA NADE) PONEDJELJAK, 30.11.2026. Centar kulture „Matija Petar Katančić“ Valpovo 19:30 sati: PREDSTAVA: USPJEŠNA.HR – ODGOĐENO SRIJEDA, 02.12.2026. Kapelica Sv. Trojstva dvorca Prandau-Normann Valpovo 19:00 sati: KONCERT: EUROPSKI SUPUTNICI PETRICE KEREMPUHA PETAK, 04.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 19:00 sati: „KAPELNIČE, HVALA TI ZA SVE“ – SJEĆANJE NA STJEPANA DŽEBIĆA – KONCERT PUHAČKOG ORKESTRA DVD-a VALPOVO I OSJEČKOG PUHAČKOG ORKESTRA SUBOTA, 05.12.2026. Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije 17:30 sati: PALJENJE 2. ADVENTSKE SVIJEĆE (SVIJEĆA MIRA) Edukacijsko – interpretacijski centar Matije Petra Katančića, Valpovo 18:00 sati: RADIONICA „LEGO MISIJA: SV. NIKOLA TREBA POMOĆ“ („EDUKIDO“ VALPOVO) Trg kralja Tomislava, Valpovo 20:00 sati: JOVALIUS NEDJELJA, 06.12.2026. Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije, Valpovo 10:30 sati: DOLAZAK SV. NIKOLE Trg kralja Tomislava, Valpovo 17:00 sati: DJ FLEKA XMAS EDITION UTORAK, 08.12.2026. Trg kralja Tomislava, Valpovo 20:00 sati: ALLEGRO BAND OSIJEK SRIJEDA, 09.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 20:00 sati: ZLATNI DEČKI ELEKTRIČNIH NOTA GRADU VALPOVU PETAK, 11.12.2026. Edukacijsko – interpretacijski centar Matije Petra Katančića, Valpovo 18:00 sati: ADVENT ZA UMIROVLJENIKE – POSJET IZLOŽBAMA Trg kralja Tomislava, Valpovo 19:00 sati: CAPPUCCINO LIGHT BAND Gradska kavana „Katančić“ Valpovo 20:00 sati: KVIZ ZNANJA „KVIZKO“ (Od 15 do 30 godina) SUBOTA, 12.12.2026. Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije, Valpovo 17:30 sati: PALJENJE 3. ADVENTSKE SVIJEĆE (SVIJEĆA RADOSTI) Edukacijsko – interpretacijski centar Matije Petra Katančića, Valpovo 18:00 sati: RADIONICA „SJEVERNI POL“ („EDUKIDO“ VALPOVO) Trg kralja Tomislava, Valpovo 20:00 sati: GLAZBENI ODGOJ NEDJELJA, 13.12.2026. Trg kralja Tomislava, Valpovo 18:00 sati: KONCERT ZBOROVA: DJEČJI ZBOR OŠ VALPOVO, DJEČJI ZBOR & UČENICI GLAZBENE ŠKOLE M. P. KATANČIĆA VALPOVO PONEDJELJAK, 14.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 11:30 sati: PROJEKCIJA ANIMIRANOG FILMA „ZABORAVLJENI OTOK“ (Za učenike razredne nastave OŠ Valpovo) UTORAK, 15.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 17:30 sati: BOŽIĆNA AKADEMIJA DJEČJIH VRTIĆA „MAZA“ I „MOJ BAMBI“ VALPOVO SRIJEDA, 16.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 19:00 sati: BOŽIĆNI KONCERT OSNOVNE GLAZBENE ŠKOLE M.P. KATANČIĆA VALPOVO ČETVRTAK, 17.12.2026. Trg kralja Tomislava, Valpovo 10:00 sati: DJEČJI ADVENT (Animatorski program za djecu vrtićkog uzrasta) PETAK, 18.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 11:00 sati: DJEČJA BOŽIĆNA PREDSTAVA „KRALJICA BOŽIĆA“ ( za djecu od 3 do 10 godina) 19:00 sati: BOŽIĆNA PRIREDBA OSNOVNE ŠKOLE VALPOVO Trg kralja Tomislava, Valpovo 19:00 sati: I WONDER DISCO SOUL & FUNK SHOWBAND SUBOTA, 19.12.2026. Agropark, Valpovo 10:00 sati: BOŽIĆNI SAJAM – NASTUP ČUVARI NOĆI 12:00 sati: DOLAZAK MOTO MRAZOVA – MOTO KLUB 2 GRADA Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije 17:30 sati: PALJENJE 4. ADVENTSKE SVIJEĆE (SVIJEĆA LJUBAVI) Trg kralja Tomislava, Valpovo 20:00 sati: BLACKOUT BAND NEDJELJA, 20.12.2026. Trg kralja Tomislava, Valpovo 17:00 sati: BOŽIĆNI KONCERT MAI VALPOVO Centar kulture „Matija Petar Katančić“ Valpovo 20:00 sati: VALPOVAČKI TAMBURAŠKI ORKESTAR: KONCERT FILMSKE GLAZBE PONEDJELJAK, 21.12.2026. Ispred dvorca Prandau-Normann, Valpovo 18:00 sati: LAMPIONADA (Zajednica tehničke kulture Valpovo-Belišće) SRIJEDA, 23.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 20:00 sati: BOŽIĆNO – NOVOGODIŠNJI KONCERT OPERNOG ORKESTRA HNK OSIJEK ČETVRTAK, 24.12.2026. Agropark, Valpovo 11:30 sati: KUHANJE FIŠA I PODJELA GRAĐANIMA – MAJSTORI KOTLIĆA ŽELJKO TURALIJA & DIMNI SIGNALI VIKEND BAND SUBOTA, 26.12.2026. Trg kralja Tomislava, Valpovo 20:00 sati: AURA BAND NEDJELJA, 27.12.2026. Trg kralja Tomislava, Valpovo 17:00 sati: DJ FLEKA XMAS EDITION Župna crkva Bezgrešnog začeća Blažene Djevice Marije 19:30 sati: BOŽIĆNI KONCERT: HPD MATIJA PETAR KATANČIĆ Valpovo CPD MIR Belišće HPD DAVOR Slavonski Brod PONEDJELJAK, 28.12.2026. Trg kralja Tomislava, Valpovo 17:00 sati ŽIVE BOŽIĆNE JASLICE ČETVRTAK, 31.12.2026. Trg kralja Tomislava, Valpovo DOČEK NOVE 2027. GODINE UZ BONUS BAND OSIJEK NOVOGODIŠNJI VATROMET AUTOBUS DJEDA BOŽIĆNJAKA: 17:00 – 20:00h START@ ISPRED ŽUPNE CRKVE: UTORAK 08.12. SUBOTA 5.12., 12.12., 19.12., 26.12. NEDJELJA: 6.12., 13.12., 20.12., 27.12. GASTRO PONUDA ADVENTSKE KUĆICE NA TRGU! Plakat – Advent u Valpovu 2026. (PDF)"
+    },
+    {
+      "naziv": "ODGODA KAZALIŠNE PREDSTAVE „USPJEŠNA.HR“",
+      "datum_od": "2026-11-30",
+      "datum_do": "2026-11-30",
+      "datum_tekst": "30. studenoga 2026",
+      "vrijeme": "",
+      "opis": "Obavještavamo javnost da se zbog bolesti glumice ODGAĐA kazališna predstava „USPJEŠNA.HR“ Kazališta Moruzgva, koja se u sklopu manifestacije „Advent u Valpovu 2026.“ trebala održati danas, 30. studenoga 2026. godine, u 19:30 sati u Centru kulture „Matija Petar",
+      "link": "https://tz.valpovo.hr/2026/11/30/odgoda-kazalisne-predstave-uspjesna-hr/",
+      "izvor": "tz.valpovo.hr",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/11/928771551_2209199579705357_6187551286881289055_n-advent-u-valpovu-2026-predstava-uspjesna-hr-odgodjeno.jpg"
     },
     {
       "naziv": "HIT KOMEDIJA: „ USPJEŠNA.HR “",
@@ -420,7 +420,7 @@ export const scrapedContent = {
       "datum_do": "2026-11-30",
       "datum_tekst": "30.11.2026",
       "vrijeme": "",
-      "opis": "Ustanova za kulturne djelatnosti „Ante Evetović Miroljub“ Valpovo i KAZALIŠTE MORUZGVA Vam donose HIT KOMEDIJU: „ USPJEŠNA.HR “ Vrijeme: Ponedjeljak, 30.11.2026. u 19:30 sati Mjesto: Centar kulture „Matija Petar Katančić“ Valpovo Pretprodaja ulaznica: Edukacij",
+      "opis": "ODGOĐENO – predstava se zbog bolesti glumice odgađa. Novi termin bit će objavljen naknadno; sve kupljene ulaznice vrijede za novi termin. Obavijest o odgodi Ustanova za kulturne djelatnosti „Ante Evetović Miroljub“ Valpovo i KAZALIŠTE MORUZGVA Vam donose HIT K",
       "link": "https://tz.valpovo.hr/2026/11/16/hit-komedija-uspjesna-hr/",
       "izvor": "tz.valpovo.hr",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/11/plakat-uspjesna-hr-plakat-kazaliste-moruzgva.jpg"
@@ -539,6 +539,48 @@ export const scrapedContent = {
     }
   ],
   "valpovstina": [
+    {
+      "naslov": "PRIPREMITE SE: Prekidi u isporuci električne energije",
+      "objavljeno": "2026-11-30",
+      "vrijedi_do": "2026-12-01",
+      "link": "https://valpovstina.info/2026/11/30/pripremite-se-prekidi-u-isporuci-elektricne-energije-79/",
+      "tekst": "VALPOVŠTINA Prema obavijesti HEP ODS-a, u utorak 1. prosinca 2026. godine, najavljeni su prekidi u isporuci električne energije zbog planiranih radova.. Radovi će se obavljati u :. VALPOVU , u ulicama JOSIPA JURJA STROSSMAYERA 41-49 nep, 53-83 nep., u vremenu od 8:00 – 15:00 sati,. VALPOVU, u ulicama HRVATSKIH BRANITELJA 2-6/A par, MATIJE GUPCA 46/A-114 par, ULICA ALOJZIJA STEPINCA 2-12 par, 1-13 nep, ULICA ANTUNA BRANKA ŠIMIĆA 2-16/B par, 1-25 nep, ULICA JOSIPA JURJA STROSSMAYERA 15., u vremenu 14:30 – 15:00 sati,. BELIŠĆU , u ulicama KRALJA TOMISLAVA 2-50 par, ULICA PETRA ZRINSKOG 115-127 nep, ULICA ZINKE KUNC 3-33 nep, u vremenu od 12:00 – 14:00 sati,. VALPOVU , u ulicama ANTUNA GUSTAVA MATOŠA 2-10 par, 1-5 nep, ULICA ANTUNA MIHANOVIĆA 2-46 par, 1-27 nep, ULICA IVANA ZAJCA 2-10 par, 18, 1-11/TS nep, ULICAJOSIPA JURJA STROSSMAYERA 90-116 par, 89, ULICA JOSIPA PINTERIĆA 2-10 par, ULICA VATROSLAVA LISINSKOG 2/A-30 par, 1-25 nep, ULICA ZINKE KUNC 2-46 par., u vremenu od 12:00 – 14:00 sati,. VALPOVU , u ulicama HRVATSKIH BRANITELJA 2-6/A par, MATIJE GUPCA 46/A-114 par, ULICA ALOJZIJA STEPINCA 2-12 par, 1-13 nep, ULICA ANTUNA BRANKA ŠIMIĆA 2-16/B par, 1-25 nep, ULICA JOSIPA JURJA STROSSMAYERA 15. u vremenu od 8:00 – 8:30 sati.. U slučaju lošeg vremena radovi se odgađaju.."
+    },
+    {
+      "naslov": "Obavijest o prekidu isporuke vode za ljudsku potrošnju",
+      "objavljeno": "2026-11-30",
+      "vrijedi_do": "2026-11-30",
+      "link": "https://valpovstina.info/2026/11/30/obavijest-o-prekidu-isporuke-vode-za-ljudsku-potrosnju-9/",
+      "tekst": "VODOVOD OSIJEK d.o.o., Podružnica Valpovo obavještava korisnike usluge javne vodoopskrbe o prekidu isporuke vode za ljudsku potrošnju.. Danas, 30.11.2026.g. će zbog kvara na vodoopskrbnoj mreži biti obustavljena isporuka vode za ljudsku potrošnju u predviđenom trajanju od 13:30-15:00h u ulici Kolodvorskoj u Valpovu.. Molimo korisnike za razumijevanje!."
+    },
+    {
+      "naslov": "Odgoda kazališne predstave „uspješna.hr“",
+      "objavljeno": "2026-11-30",
+      "vrijedi_do": "2026-11-30",
+      "link": "https://valpovstina.info/2026/11/30/odgoda-kazalisne-predstave-uspjesna-hr/",
+      "tekst": "VALPOVO Organizatori današnjeg programa Adventa u Valpovu prisiljeni su obavijestiti o odgodi!. -Obavještavamo javnost da se zbog bolesti glumice ODGAĐA kazališna predstava „USPJEŠNA.HR“ Kazališta Moruzgva, koja se u sklopu manifestacije „Advent u Valpovu 2026.“ trebala održati danas, 30. studenoga 2026. godine, u 19:30 sati u Centru kulture „Matija Petar Katančić“ Valpovo.. O novom terminu održavanja predstave javnost ćemo obavijestiti čim budemo raspolagali tom informacijom.. Sve kupljene ulaznice vrijedit će za novi termin održavanja predstave.. Zahvaljujemo na razumijevanju!."
+    },
+    {
+      "naslov": "IZLOŽBA FOTOGRAFIJA: Kad svjetlo promijeni priču",
+      "objavljeno": "2026-11-30",
+      "vrijedi_do": "2026-12-04",
+      "link": "https://valpovstina.info/2026/11/30/izlozba-fotografija-kad-svjetlo-promijeni-pricu/",
+      "tekst": "VALPOVO Gradska knjižnica i čitaonica Valpovo u suradnji s Fotoklubom Valpovo poziva sve ljubitelje fotografije, umjetnosti i neobičnih vizualnih doživljaja na izložbu fotografija „Kad svjetlo promijeni priču – IC”.. Izložbu ćemo otvoriti u petak, 4. prosinca 2026. godine , s početkom u 18 sati u prostorima Gradske knjižnice i čitaonice Valpovo, poručuju organizatori.. Ono što ljudsko oko ne vidi!. Izložba donosi drukčiji pogled na svijet koji nas okružuje, otkrivajući ljepotu prizora skrivenih izvan granica ljudskog vida. U središtu izložbe nalazi se infracrvena (IC) fotografija, posebna fotografska tehnika koja bilježi dio svjetlosnog spektra nevidljiv ljudskom oku.. Kroz infracrvenu fotografiju poznati prizori dobivaju sasvim novo lice. Zelene krošnje poprimaju bijele, ružičaste ili zlatne tonove, nebo postaje duboko i dramatično, a obični krajolici pretvaraju se u gotovo nestvarne prizore. Iako djeluju kao slike nekog drugog svijeta, riječ je o stvarnim mjestima i prizorima zabilježenima na poseban način.. Infracrvena fotografija otvara prostor za istraživanje odnosa između stvarnosti i naše percepcije. Podsjeća nas da ono što vidimo nije nužno sve što postoji te da se poznato može otkriti u sasvim novom svjetlu. Upravo je ta ideja bila nadahnuće za naziv izložbe „Kad svjetlo promijeni priču”.. Posjetitelji će imati priliku vidjeti kako prirodni krajolici, arhitektura i svakodnevni motivi dobivaju novu vizualnu dimenziju. Drveće, rijeke, oblaci i građevine prikazani su u neočekivanim odnosima boja, svjetla i sjene, stvarajući fotografije koje istodobno djeluju poznato i neobično.. U čemu je posebnost?. Iza svakog kadra stoje fotografsko istraživanje, promišljanje kompozicije i potraga za svjetlom koje običan prizor pretvara u poseban doživljaj. Infracrvena fotografija tako spaja tehničko znanje i umjetničku slobodu, a njezina posebnost nije samo u neobičnim tonovima, nego i u emocijama koje izaziva. Ponekad djeluje mirno i sanjivo, a ponekad snažno, dramatično i tajanstveno.. Izložbom Fotoklub Valpovo želi publici približiti jednu od zanimljivijih mogućnosti kreativnog fotografskog izražavanja te potaknuti znatiželju, maštu i drukčije promišljanje o fotografiji kao umjetničkom mediju.. U svijetu prepunom slika, infracrvena fotografija poziva nas da ponovno naučimo gledati – da u poznatom pronađemo neobično, u svakodnevnom čudesno, a u svjetlu novu priču.."
+    },
+    {
+      "naslov": "U srijedu promocija knjige „Školski park – zelena oaza“: Učenici iz Belišća istražili 17 biljnih vrsta u svom dvorištu",
+      "objavljeno": "2026-11-30",
+      "vrijedi_do": "2026-12-02",
+      "link": "https://valpovstina.info/2026/11/30/u-srijedu-promocija-knjige-skolski-park-zelena-oaza-ucenici-iz-belisca-istrazili-17-biljnih-vrsta-u-svom-dvoristu/",
+      "tekst": "BELIŠĆE Koliko se prirodnih bogatstava krije u jednom školskom dvorištu? Odgovor na to pitanje donosi knjiga „Školski park – zelena oaza“ , koja će biti predstavljena u srijedu, 2. prosinca, u 18 sati, u Kazališnoj kavani u Belišću.. Riječ je o zanimljivoj i vrijednoj publikaciji nastaloj zahvaljujući istraživačkom radu učenika grupe GLOBE Osnovne škole Ivana Kukuljevića Belišće , uz mentorstvo Lidije Tivanovac. Mladi istraživači otkrili bogatstvo parka. Mladi su istraživači zavirili u bogatstvo vlastitoga školskog parka, istražili i predstavili čak 17 različitih biljnih vrsta , a svoja su otkrića objedinili u knjizi koja spaja znanje, fotografiju, kreativnost i ljubav prema prirodi.. Ova knjiga nije samo vodič kroz biljni svijet školskog dvorišta, nego i poziv svima nama da zastanemo, bolje upoznamo prirodu koja nas okružuje i osvijestimo koliko je važno njezino očuvanje.. Što će se čuti na promociji?. Na samoj promociji razgovarat će se o tome kako je knjiga nastajala, što su učenici otkrili tijekom istraživanja i koliko im je ovaj projekt značio. Svoja iskustva predstavit će učenici autori i njihova mentorica.. Organizatori pozivaju sve zainteresirane – roditelje, učitelje, ljubitelje prirode i sve građane Belišća i Valpovštine – da im se pridruže.. Dođite u srijedu, 2. prosinca, u 18 sati, u Kazališnu kavanu u Belišću i otkrijte zašto je upravo njihov školski park – zelena oaza!."
+    },
+    {
+      "naslov": "TJEDNO IZVJEŠĆE POLICIJE: Pet nesreća i 125 prekršaja na području Belišća – najviše zbog brzine",
+      "objavljeno": "2026-11-30",
+      "vrijedi_do": "2026-11-30",
+      "link": "https://valpovstina.info/2026/11/30/tjedno-izvjesce-policije-pet-nesreca-i-125-prekrsaja-na-podrucju-belisca-najvise-zbog-brzine/",
+      "tekst": "BELIŠĆE / VALPOVO – Na području Policijske postaje Belišće u razdoblju od 23. do 30. studenoga 2026. godine evidentirano je pet prometnih nesreća u kojima je nastala samo materijalna šteta, bez ozlijeđenih osoba.. Istovremeno, tijekom pojačanog nadzora prometa policijski službenici utvrdili su ukupno 125 prekršaja iz Zakona o sigurnosti prometa na cestama.. Brzina i dalje najveći problem. Kako nas je izvijestio viši policijski službenik za sigurnost i preventivu cestovnog prometa Goran Šovagović uvjerljivo najviše prekršaja i dalje se odnosi na prekoračenje dopuštene brzine kretanja – čak 69.. Nakon brzine, najčešći su bili:. 8 prekršaja upravljanja vozilom pod utjecajem alkohola. 7 prekršaja nepropisnog korištenja mobitela tijekom vožnje. 4 prekršaja nekorištenja sigurnosnog pojasa. 37 prekršaja odnosilo se na ostale prometne prekršaje. Iz policije poručuju kako su upravo brzina, alkohol i mobitel i dalje glavni uzroci najtežih nesreća, pa će se nadzor u tom smjeru nastaviti i u prosincu.. Upozorenje pred zimu: poledica, magla i snijeg. S obzirom na promjenjive vremenske uvjete i mogućnost poledice, magle i snijega, policija poziva vozače na dodatan oprez i prilagodbu vožnje stanju na cestama.. Podsjećaju da je u razdoblju od 15. studenoga do 15. travnja obvezna zimska oprema na zimskim dionicama javnih cesta u Republici Hrvatskoj.. Posebno upozoravaju vozače da su prije uključivanja u promet dužni očistiti sva stakla na vozilu kako bi imali neometanu preglednost. Snijeg i led potrebno je ukloniti i s krova vozila jer tijekom vožnje mogu pasti na drugo vozilo ili ugroziti ostale sudionike u prometu.. Savjeti policije za sigurnu vožnju zimi. Brzinu kretanja prilagodite stanju i uvjetima na cesti te svojim sposobnostima;. Povećajte sigurnosni razmak između vozila jer je zaustavni put na skliskom kolniku znatno dulji;. Izbjegavajte nagla kočenja, ubrzavanja i promjene smjera kretanja;. Prije polaska provjerite ispravnost vozila i stanje guma;. Ne upravljajte vozilom pod utjecajem alkohola niti koristite mobitel tijekom vožnje;. Tijekom vožnje koristite sigurnosni pojas, a djecu prevozite pravilno smještenu u odgovarajućim dječjim sjedalicama.. Policija poziva sve sudionike u prometu na odgovorno ponašanje i poštivanje prometnih propisa kako bi svojim ponašanjem pridonijeli većoj sigurnosti na cestama.."
+    },
     {
       "naslov": "Započinje devetnica Bezgrešnom začeću BDM",
       "objavljeno": "2026-11-28",
