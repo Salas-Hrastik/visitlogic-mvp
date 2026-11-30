@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-11-28 15:17 UTC
+// Zadnje skrapanje: 2026-11-30 07:09 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,15 +9,31 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-11-28T15:17:45.776Z",
+    "zadnje_azuriranje": "2026-11-30T07:09:20.833Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
       "https://zupavalpo.wixsite.com/zupa-valpovo"
     ],
-    "broj_dogadanja": 19
+    "broj_dogadanja": 17
   },
   "novosti_tz": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026: ZAPALJENA PRVA SVIJEĆA U ADVENTSKOM VIJENCU",
+      "datum": "stu 29, 2026",
+      "datum_iso": "2026-11-29",
+      "kratki_opis": "Sinoć je nastavljen program Adventa u Valpovu, paljenjem prve adventske svijeće – svijeće Nade u stiliziranom vijencu postavljenom ispred Župne crkve Bezgrešnog začeća Blažene ...",
+      "link": "https://tz.valpovo.hr/2026/11/29/advent-u-valpovu-2026-zapaljena-prva-svijeca-u-adventskom-vijencu/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/11/advent-u-valpovu-2026-prva-adventska-svijeca-01.jpg"
+    },
+    {
+      "naslov": "ZAPOČEO ADVENT U VALPOVU 2026.",
+      "datum": "stu 29, 2026",
+      "datum_iso": "2026-11-29",
+      "kratki_opis": "Unatoč hladnom i kišovitom vremenu jučer su grafiteri otvorili program Adventa u Valpovu. U organizaciji Grada Valpova i Turističke zajednice, sada već tradicionalna grafiterska ...",
+      "link": "https://tz.valpovo.hr/2026/11/29/zapoceo-advent-u-valpovu-2026/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/11/advent-u-valpovu-2026-christmas-graffiti-jam-01.jpg"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. (28.11.2026. – 01.01.2027.)",
       "datum": "stu 17, 2026",
@@ -81,25 +97,21 @@ export const scrapedContent = {
       "kratki_opis": "U sklopu manifestacije 6. Valpovačka staza zdravlja, jučer je u Restoranu Park u Valpovu održano svečano darivanje bračnih parova koji ove godine obilježavaju 50 ...",
       "link": "https://tz.valpovo.hr/2026/10/04/bracni-parovi-obiljezili-zlatni-pir-u-sklopu-6-valpovacke-staze-zdravlja/",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/10/830633028_2290340078170808_1607990166519848649_n-50-godina-braka-obljetnice-2026.jpg"
-    },
-    {
-      "naslov": "ODRŽANA 6. VALPOVAČKA STAZA ZDRAVLJA",
-      "datum": "lis 04, 2026",
-      "datum_iso": "2026-10-04",
-      "kratki_opis": "Lijepo ranojesensko prijepodne jučer je dio sugrađana, pretežito starije životne dobi, iskoristilo za sudjelovanje u programu Valpovačke staze zdravlja. Manifestacija je to koja je ...",
-      "link": "https://tz.valpovo.hr/2026/10/04/odrzana-6-valpovacka-staza-zdravlja/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/10/834392362_2160583111193784_2443324705551224146_n-6-valpovacka-staza-zdravlja-2026.jpg"
-    },
-    {
-      "naslov": "OBILJEŽAVANJE MEĐUNARODNOG DANA RIJEKE DRAVE NA ODMORIŠTU LABOV U NARDU",
-      "datum": "ruj 29, 2026",
-      "datum_iso": "2026-09-29",
-      "kratki_opis": "Udruga Labov Nard, Turistička zajednica Grada Valpova i Grad Valpovo pozivaju sve građane i posjetitelje na obilježavanje Međunarodnog dana rijeke Drave koje će se ...",
-      "link": "https://tz.valpovo.hr/2026/09/29/obiljezavanje-medunarodnog-dana-rijeke-drave-na-odmoristu-labov-u-nardu/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/09/828311736_1430978402325187_5496990021114614856_n.jpg"
     }
   ],
   "novosti_grad": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026: ZAPALJENA PRVA SVIJEĆA U ADVENTSKOM VIJENCU",
+      "datum": "29. 11. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/11/29/advent-u-valpovu-2026-zapaljena-prva-svijeca-u-adventskom-vijencu/"
+    },
+    {
+      "naslov": "ZAPOČEO ADVENT U VALPOVU 2026.",
+      "datum": "29. 11. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/11/29/zapoceo-advent-u-valpovu-2026/"
+    },
     {
       "naslov": "ZAVRŠEN PRVI DIO TEČAJA FOTOGRAFIJE ZA UMIROVLJENIKE",
       "datum": "27. 11. 2026.",
@@ -237,17 +249,6 @@ export const scrapedContent = {
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/08/773240449_1038636265651067_5742519568724130035_n.jpg"
     },
     {
-      "naziv": "PJEŠČANI ROCK TOK VOL. 2 – Prije smo se tu kupali, sad se rocka!",
-      "datum_od": "2026-08-14",
-      "datum_do": "2026-08-14",
-      "datum_tekst": "14. kolovoza",
-      "vrijeme": "",
-      "opis": "Nakon sjajnog prvog izdanja, PJEŠČANI ROCK TOK vraća se još glasniji, žešći i energičniji! U petak, 14. kolovoza, legendarna plaža PIJESAK u Ladimirevcima ponovno postaje mjesto okupljanja svih ljubitelja dobrog rocka, odlične atmosfere i ljetnih večeri za pam",
-      "link": "https://tz.valpovo.hr/2026/08/07/pjescani-rock-tok-vol-2-prije-smo-se-tu-kupali-sad-se-rocka/",
-      "izvor": "tz.valpovo.hr",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/08/pjescani-rok-tok-ladimirevci-2026-plakat.jpg"
-    },
-    {
       "naziv": "31. FIŠIJADA U NARDU OKUPILA BROJNE EKIPE I POSJETITELJE",
       "datum_od": "2026-08-29",
       "datum_do": "2026-08-29",
@@ -257,17 +258,6 @@ export const scrapedContent = {
       "link": "https://tz.valpovo.hr/2026/08/31/31-fisijada-u-nardu-okupila-brojne-ekipe-i-posjetitelje/",
       "izvor": "tz.valpovo.hr",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/08/3B9A0286-31-fisijada-u-nardu-2026.jpg"
-    },
-    {
-      "naziv": "31. FIŠIJADA U NARDU",
-      "datum_od": "2026-08-29",
-      "datum_do": "2026-08-29",
-      "datum_tekst": "29. kolovoza 2026",
-      "vrijeme": "",
-      "opis": "Već 31 godinu, tijekom ljetnih mjeseci, održava se „Fišijada u Nardu“ – natjecanje u kuhanju ribljeg paprikaša. Ova tradicionalna manifestacija prema kojoj je Grad Valpovo dobio svoju prepoznatljivost, svake godine bilježi konstantan rast posjećenosti. Naime, ",
-      "link": "https://tz.valpovo.hr/2026/08/07/31-fisijada-u-nardu/",
-      "izvor": "tz.valpovo.hr",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/08/fisijada-2026-nard-baner.jpg"
     },
     {
       "naziv": "KUD „Šokadija“ Ladimirevci obilježava 50 godina djelovanja",
@@ -391,17 +381,6 @@ export const scrapedContent = {
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/10/Velika-stavka-VRATA-DO_letak_1.jpg"
     },
     {
-      "naziv": "PREMIJERA DOKUMENTARNOG FILMA: „SRCE VUKOVARA“",
-      "datum_od": "2026-11-15",
-      "datum_do": "2026-11-15",
-      "datum_tekst": "15.11.2026",
-      "vrijeme": "",
-      "opis": "Pozivamo vas na premijeru dokumentarnog filma o Vukovarskoj ratnoj bolnici 1991. godine „SRCE VUKOVARA“ Vrijeme: Nedjelja, 15.11.2026. u 19 sati Mjesto: Centar kulture „Matija Petar Katančić“, Trg kralja Tomislava 2, Valpovo Scenarist i redatelj: Stipo Majić",
-      "link": "https://tz.valpovo.hr/2026/11/09/premijera-dokumentarnog-filma-srce-vukovara/",
-      "izvor": "tz.valpovo.hr",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/11/srce-vukovara-plakat.jpg"
-    },
-    {
       "naziv": "OKUSI SLAVONIJE I BARANJE U RESTORANU „PARK“ U VALPOVU",
       "datum_od": "2026-11-13",
       "datum_do": "2026-11-29",
@@ -411,6 +390,17 @@ export const scrapedContent = {
       "link": "https://tz.valpovo.hr/2026/11/12/okusi-slavonije-i-baranje-u-restoranu-park-u-valpovu/",
       "izvor": "tz.valpovo.hr",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/11/899332140_1655802199337673_1001968785403050777_n-okusi-slavonije-i-baranje-restoran-park-valpovo.jpg"
+    },
+    {
+      "naziv": "PREMIJERA DOKUMENTARNOG FILMA: „SRCE VUKOVARA“",
+      "datum_od": "2026-11-15",
+      "datum_do": "2026-11-15",
+      "datum_tekst": "15.11.2026",
+      "vrijeme": "",
+      "opis": "Pozivamo vas na premijeru dokumentarnog filma o Vukovarskoj ratnoj bolnici 1991. godine „SRCE VUKOVARA“ Vrijeme: Nedjelja, 15.11.2026. u 19 sati Mjesto: Centar kulture „Matija Petar Katančić“, Trg kralja Tomislava 2, Valpovo Scenarist i redatelj: Stipo Majić",
+      "link": "https://tz.valpovo.hr/2026/11/09/premijera-dokumentarnog-filma-srce-vukovara/",
+      "izvor": "tz.valpovo.hr",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/11/srce-vukovara-plakat.jpg"
     },
     {
       "naziv": "ADVENT U VALPOVU 2026. (28.11.2026. – 01.01.2027.)",
@@ -550,6 +540,13 @@ export const scrapedContent = {
   ],
   "valpovstina": [
     {
+      "naslov": "Započinje devetnica Bezgrešnom začeću BDM",
+      "objavljeno": "2026-11-28",
+      "vrijedi_do": "2026-12-16",
+      "link": "https://valpovstina.info/2026/11/28/zapocinje-devetnica-bezgresnom-zacecu-bdm/",
+      "tekst": "VALPOVO Zvonko Mrak, župnik župe Bezgrešnog začeća Blažene Djevice Marije objavio je župne oglase i misao za 1. nedjelju došašća, 29.studenoga 2026. godine.. ŽUPA BEZGREŠNOG ZAČEĆA BDM VALPOVO. ŽUPNI OGLASI. 29.studenog 2026.. 1.nedjelja došašća – B –. Nedjeljne mise su u 8:00, 9:30 i 18:30. Mise radnim danom, od ponedjeljka do petka su u 18:30 i subotom u 8:00.. Župni ured je otvoren od ponedjeljka do petka od 9:00 do 11:00 i od 17:00 do 18:00.. OTVORENA CRKVA je od 9:00 do 12:00 s dežurstvom i sat vremena prije mise.. Marijina legija ima sastanak svakog utorka u 17:00.. Laička muška m olitvena zajednica “Vojska Kristova” ima susrete svakog četvrtka u 19:30 u pastoralnom centru, a 4. četvrtka u mjesecu sudjeluje na župnom klanjanju.. Dječji župni zbor Mirjam, 1. do 8. razred, ima pjevanje petkom u 12:30.. Ministranti OŠ, 1. do 8. razred, imaju sastanak petkom u 12:30.. Župna kateheza za krizmanike je u utorak u 19:30 ili u 20:30.. Župna kateheza za prvopričesnike je utorkom u 9:00 ili 15:00.. Župna kateheza za 2. r. osnovne škole je ponedjeljkom u 15:30.. Župna kateheza 1. razred srednje škole je srijedom u 19:30.. Paljenje adventske svijeće je u subotu, uoči nedjelja došašća pred župnom crkvom u Valpovu u 17:30.. Pšenicu za Božić danas prodaje Zajednica vjera i svjetlo. Prihod je za Vjeru i svjetlo.. Devetnica Bezgrešnom začeću BDM je do 7. prosinca. Mise u devetnici će voditi uglavnom župnici Valpovačkog dekanata:. Nikola dolazi u nedjelju, 6. 12. u 10:30.. Pokret Božjeg milosrđa ima mjesečni susret u četvrtak poslije svete mise.. Prvi petak u mjesecu posvećen je pobožnosti Presvetom Srcu Isusovom. Ispovijed za prvi petak je sat vremena prije mise. Misa je s propovijedi. Pobožnost je na prvi petak poslije mise, euharistijski blagoslov i meditativna molitva s litanijama i posvetom molitvom Srcu Isusovom.. Prva subota u mjesecu posvećena je molitvi za duhovna.. Molitvena zajednica »Vojska Kristova« predvodi molitvu krunice na prvu subotu u mjesecu u 9:00 pred kipom Gospe Marije Pomoćnice kod centra kulture u Valpovu.. Župni listić: devetnica Bezgrešnom začeću BDM i raspored ispovijedi za Božić uzmite poslije mise.. Božićna ispovijed bolesnika u Valpovu: za bolesnike, koji mogu doći u crkvu, 14. prosinca, ponedjeljak, od 10:00, misa u 11:00, s bolesničkim pomazanjem za one koji imaju uvjeta. Božićna ispovijed bolesnika u Valpovu: po kućama, uz prijavu u župnom uredu, 16. prosinca, srijeda, od 9:00.. Župno hodočašće putovima s"
+    },
+    {
       "naslov": "CHRISTMAS GRAFFITI JAM: Atraktivan početak Adventa u Valpovu",
       "objavljeno": "2026-11-28",
       "vrijedi_do": "2026-12-08",
@@ -585,25 +582,11 @@ export const scrapedContent = {
       "tekst": "VALPOVŠTINA Gradsko društvo Crvenog križa Valpovo i Klinički zavod za transfuzijsku medicinu KBC Osijek organiziraju redovite akcije dobrovoljnog darivanja krvi.. Akcije će se održati u :. Petak, 4. prosinca 2026. godine. Dobrovoljno vatrogasno društvo Belišće (Željeznička ul. 11, Belišće), od 10:00 do 15:00 sati. Lječilište Bizovačke toplice (Sunčana ul. 39, Bizovac ), od 16:30 do 18:00 sati. Krv je jedinstveni lijek koji se ne može proizvesti ni na jedan drugi, umjetan način. Darivanjem krvi postajete član jedne velike obitelji koju prate načela dobrovoljnosti, solidarnosti, besplatnosti i anonimnosti. Darivatelj krvi je karika koja veže bolesnika sa zajednicom i putu k ozdravljenju.. Pozivaju se svi ljudi potaknuti plemenitošću da odvoje petnaest minuta i spase do tri života!. Zahvaljujemo se svim učestalim darivateljima krvi kojima je darivanje krvi već tradicija i način života te pozivamo sve one koji još nisu pošli ovim putem da se ohrabre i daruju ono najvrijednije – svoju krv!."
     },
     {
-      "naslov": "S NAMA U KINO BESPLATNO: Raspored filmskih predstava",
-      "objavljeno": "2026-11-25",
-      "vrijedi_do": "2026-11-29",
-      "link": "https://valpovstina.info/2026/11/25/s-nama-u-kino-besplatno-raspored-filmskih-predstava-12/",
-      "tekst": "VALPOVO Kino korner Centra za kulturu Matija Petar Katančić u Valpovu, našim vjernim čitateljima i ove će kino sezone poklanjati po tri besplatne ulaznice za kino predstavu.. Da biste postali dobitnikom besplatne ulaznice, potrebno je popuniti prijavu i imati malo sreće, jer imena dobitnika se izvlače programom Random.org.. RASPORED PRIKAZIVANJA FILMOVA ZA VIKEND 27.-29. STUDENOG. Petak, subota i nedjelja u 16:00 sati. „Hexe: Kraljevstvo čarolije“. Žanr: Animirani, SINKRONIZIRANO!. U kinima od: 26.11.2026.. Trajanje: 110 minuta. Uloge : Pero Juričić, Amanda Prenkaj, Frano Mašković. Sadržaj: Prorečeno je da će obična djevojka postati izuzetna vještica i spasiti svijet čarolije od zla! Upoznajte Billie, živahnu i nekonvencionalnu tinejdžericu, koja iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih slučajno oslobodi, njezin se život nepovratno mijenja te se, sa svojom opreznom mamom Alice, otiskuje na nezaboravno putovanje iz mirnoga predgrađa u Hexe – tajanstveno kraljevstvo vještica ispunjeno čarolijama, neobičnim bićima, ali i opasnostima. Hoće li Billie naučiti kontrolirati svoje moći i otkriti koje sve tajne skriva ovo začarano kraljevstvo? Spakirajte maštu i krenite na čarobno putovanje!. Petak, subota i nedjelja u 19:00 sati. Dozvola za nove Fockere. Žanr: Komedija. U kinima od: 26.11.2026.. Trajanje: 105 min. Uloge: Ben Stiller, Robert De Niro, Ariana Grande. Sadržaj: Krug povjerenja upravo je postao još veći! Ben Stiller i dvostruki oskarovac Robert De Niro još jednom udružuju snage u novom nastavku jedne od najuspješnijih franšiza svih vremena, a pridružuje im se i glazbena i glumačka zvijezda Ariana Grande. Godinama nakon posljednjeg susreta obitelji Focker i Byrnes, Greg Focker ponovno se nađe usred niza urnebesnih nesporazuma, obiteljskih sukoba i neugodnih situacija kada nova generacija zakuca na vrata. Dok Jack Byrnes i dalje budnim okom nadzire svoju obitelj, Greg će još jednom morati dokazati da zaslužuje mjesto u legendarnom “krugu povjerenja”. Nova filmska avantura vraća prepoznatljiv humor, nezaboravne likove i kaotične obiteljske odnose koji su serijal Dozvola za brak (Meet the Parents) učinili globalnim hitom.. Važna obavijest prijaviteljima:. Uvažavamo samo jednu prijavu po prijavitelju. Dakle, nije potrebno višekratno prijavljivanje, dapače, sve prijavitelje koji se budu prijavljivali više puta, diskvalificirat ćemo.. Prijava za besplatne ulaznice: klik. Dobitinici besplatnih ulaznica su: "
-    },
-    {
       "naslov": "Obavijest o privremenom zatvaranju ceste",
       "objavljeno": "2026-11-25",
       "vrijedi_do": "2026-12-23",
       "link": "https://valpovstina.info/2026/11/25/obavijest-o-privremenom-zatvaranju-ceste-3/",
       "tekst": "VALPOVO Gradska uprava Grada Valpova ovim putem obavještava javnost o novoj regulaciji prometa.. Radi nastavka izvođenja građevinskih radova u sklopu projekta rekonstrukcije Osječke ulice u Valpovu privremeno će se zatvoriti za sav promet dio Osječke ulice na dionici od Ulice bana Josipa Jelačića do križanja Osječke ulice s Ulicom bana Ivana Mažuranića.. Obilazak za sva vozila je OSJEČKA ULICA → SUNČANA ULICA → ULICA KRALJEVCI → ULICA IVE LOLE RIBARA. Privremena regulacija prometa bit će na snazi do 23. prosinca 2026. godine.."
-    },
-    {
-      "naslov": "Otvorenje Adventa u Belišću",
-      "objavljeno": "2026-11-25",
-      "vrijedi_do": "2026-11-28",
-      "link": "https://valpovstina.info/2026/11/25/otvorenje-adventa-u-beliscu/",
-      "tekst": "BELIŠĆE Turistička zajednica Grada Belišća uz podršku suorganizatora poziva vas u subotu, 28. studenoga, na svečano otvorenje Adventa u Belišću, kojim započinje mjesec ispunjen radošću, druženjem i pravim božićnim ugođajem.. Program počinje u 17 sati paljenjem prve adventske svijeće, a blagdansku atmosferu upotpunit će koncert Igora Delača i benda, fotografiranje u Foto kutku Djeda Božićnjaka te bogata ponuda hrane, pića i ostalih proizvoda naših izlagača.. Dođite s obitelji i prijateljima, uživajte u blagdanskom ozračju i zajedno s nama zakoračite u najljepše doba godine!. https://valpovstina.info/wp-content/uploads/2026/11/IGOR-Delac.mp4"
     },
     {
       "naslov": "Poziv na preuzimanje paketa u okviru projekta „Humanitarni paketi GDCK-a Virovitica i partnera“",
@@ -618,13 +601,6 @@ export const scrapedContent = {
       "vrijedi_do": "2026-12-06",
       "link": "https://valpovstina.info/2026/11/25/pet-godina-glazbene-carolije-big-band-osijek-velikim-koncertom-u-kulturnom-centru-u-osijeku-slavi-veliki-jubilej/",
       "tekst": "OSIJEK Povodom pete obljetnice uspješnog djelovanja, Big Band Osijek organizira veliki slavljenički koncert pod nazivom „MOJ OSIJEK U RITMU JAZZ-a”, koji će se održati u nedjelju 6. prosinca u 20:00 sati u prekrasnom prostoru Koncertne dvorane Franjo Krežma u Kulturnom centru u Osijeku.. Publika će imati priliku uživati u bogatom večernjem programu u trajanju od 90 minuta, kroz koji će orkestar izvesti svoje najdraže skladbe – pomno birane aranžmane jazz, swing, funk i pop standarda koji najbolje opisuju njihovo petogodišnje glazbeno putovanje. Big Band Osijek poznat je u cijeloj Valpovštini nakon što je dva puta otvarao Advent u Belišću i više puta nastupao na koncertima u Valpovu.. Osnovan s jasnim ciljem promicanja, razvoja i popularizacije jazz, swing, funk te popularne i filmske glazbe u Osijeku, Slavoniji i široj regiji, Big Band Osijek okuplja profesionalne glazbenike, profesore glazbe i iznimne instrumentaliste iz cijele regije. Djelujući u klasičnoj big band formaciji (saksofoni, tromboni, trube i ritam sekcija) uz prateće vokalne soliste, ovaj orkestar se svojim prepoznatljivim, energičnim zvukom duboko urezao u srca publike. Kako bi petu obljetnicu proslavili u najboljem mogućem tonu i na pozornici podijelili strast prema glazbi, pridružit će im se i ugledni glazbeni gosti: sjajna solistica opere HNK Ivana Medić, istaknuti saksofonist Jazz orkestra HRT-a Mario Bočić, te sastavi Persone i RitmOS. Ne propustite priliku biti dio ove slavljeničke večeri, podržati domaće umjetnike i zajedno s njima zaplesati u ritmu njihovih (i vaših) omiljenih pjesama. Ulaznice možete kupiti na ovom linku: https://core-event.co/events/moj-osijek-u-ritmu-jazza-9411/."
-    },
-    {
-      "naslov": "Župni običajnik župe Valpovo izišao je iz tiska",
-      "objavljeno": "2026-11-21",
-      "vrijedi_do": "2026-11-29",
-      "link": "https://valpovstina.info/2026/11/21/zupni-obicajnik-zupe-valpovo-izisao-je-iz-tiska/",
-      "tekst": "VALPOVO Zvonko Mrak, župnik župe Bezgrešnog začeća Blažene Djevice Marije objavio je župne oglase i misao za 34. nedjelju kroz godinu, 22.studenoga 2026. godine.. ŽUPA BEZGREŠNOG ZAČEĆA BDM VALPOVO. ŽUPNI OGLASI. 22. studenog 2026.. 34. nedjelja kroz godinu – A –. KRIST KRALJ. Nedjeljne mise su u 8:00, 9:30 i 18:30. Mise radnim danom, od ponedjeljka do petka su u 18:30 i subotom u 8:00.. Župni ured je otvoren od ponedjeljka do petka od 9:00 do 11:00 i od 17:00 do 18:00.. OTVORENA CRKVA je od 9:00 do 12:00 s dežurstvom i sat vremena prije mise.. Marijina legija ima sastanak svakog utorka u 17:00.. Laička muška m olitvena zajednica “Vojska Kristova” ima susrete svakog četvrtka u 19:30 u pastoralnom centru, a 4. četvrtka u mjesecu sudjeluje na župnom klanjanju.. Dječji župni zbor Mirjam, 1. do 8. razred, ima pjevanje petkom u 12:30.. Ministranti OŠ, 1. do 8. razred, imaju sastanak petkom u 12:30.. Župna kateheza za krizmanike je u utorak u 19:30 ili u 20:30.. Župna kateheza za prvopričesnike je utorkom u 9:00 ili 15:00.. Župna kateheza za 2. r. osnovne škole je ponedjeljkom u 15:30.. Župna kateheza 1. razred srednje škole je srijedom u 19:30.. Župni običajnik župe Valpovo izišao je iz tiska 17. studenog 2026. (400 kom). Preuzmite ga poslije mise uz dobrovoljni prilog.. Misijska zajednica danas prodaje adventske vijence i Božićne ukrase. Prihod je za Misije naših časnih sestara.. Kateheza za odrasle je treći i četvrti petak u mjesecu u 19:00.. Zajednica Vjera i svjetlo ima svoj mjesečni susret danas poslije podne sa sudjelovanjem na večernjoj misi.. Sastanak župnog ekonomskog i župnog pastoralnog vijeća i vjeroučitelja je u ponedjeljak, 23. studenog u 19:30.. Katarina Aleksandrijska, dj. i mč. je 25. studenog. Slavi se u Nardu, gdje je crkveni god i misa u 10:30, ispovijed od 10:00.. Vatrogasci DVD Valpova čiste crkvu u srijedu u 19:00.. Euharistijsko klanjanje je u četvrtak poslije mise.. Susret mladih je u četvrtak u 20:00.. Kateheza za odrasle je treći i četvrti petak u mjesecu u 19:00.. Paljenje adventske svijeće je u subotu, uoči nedjelja došašća pred župnom crkvom u Valpovu u 17:30.. Pšenicu za Božić u nedjelju prodaje Zajednica vjera i svjetlo. Prihod je za Vjeru i svjetlo.. Devetnica Bezgrešnom začeću BDM počinje u nedjelju, 29. studenog. Mise u devetnici će voditi uglavnom župnici Valpovačkog dekanata.. Duhovna obnova za mlade od 18 do 35 godina na Plitvičkim jezerima je od 27. do 29. studenog. Prijave su s. Zrinki.. Idu"
     },
     {
       "naslov": "ADVENT U VALPOVU 2026.",
@@ -660,13 +636,6 @@ export const scrapedContent = {
       "vrijedi_do": "2027-01-06",
       "link": "https://valpovstina.info/2026/11/13/valpovo-produljeno-radno-vrijeme-ugostiteljskih-objekata/",
       "tekst": "VALPOVO Gradonačelnik Matko Šutalo donio je Odluku o produljenju radnog vremena ugostiteljskih objekata za vrijeme blagdana Božića i Nove godine, odnosno od 1. prosinca 2026. do 6. siječnja 2027. godine.. Svim ugostiteljskim objektima iz skupina „Restorani” i „Barovi” na području Grada Valpova odobreno je produljenje radnog vremena u navedeno vrijeme do 4:00 sata.. Ugostitelji koji će radno vrijeme prilagoditi u skladu s ovom odlukom obvezni su tijekom produljenog radnog vremena poduzeti sve potrebne mjere radi očuvanja javnog reda i mira te se pridržavati propisa koji uređuju zaštitu od buke.."
-    },
-    {
-      "naslov": "Okusi Slavonije i Baranje u restoranu „Park“ u Valpovu",
-      "objavljeno": "2026-11-11",
-      "vrijedi_do": "2026-11-29",
-      "link": "https://valpovstina.info/2026/11/11/okusi-slavonije-i-baranje-u-restoranu-park-u-valpovu/",
-      "tekst": "Renomirani valpovački restoran „Park“ jedan je od restorana uvrštenih u turističko gastronomsku manifestaciju Okusi Slavonije i Baranje koja se održava od 13. do 29. studenoga ove godine.. Tijekom dva tjedna, u sklopu nacionalne manifestacije Dani okusa hrvatske tradicije, 18 restorana s područja Osječko-baranjske županije pripremilo je posebnu ponudu posjetiteljima koji propituju bogatstvo okusa i gastronomsku baštinu istoka Hrvatske.. Riječ je o restoranima i seoskim domaćinstvima koji nose oznaku „Okusi hrvatske tradicije“, priznanje koje se dodjeljuje ugostiteljskim objektima koji zadovoljavaju propisane standarde pripreme i posluživanja tradicijskih jela.. Oznaku trenutačno nosi 171 objekt diljem Hrvatske, a cilj projekta je očuvati gastronomsku baštinu i približiti autentične lokalne specijalitete svojim gostima.. Osječko-baranjska županija predvodi Hrvatsku po broju uključenih restorana, a restoran „Park“ u Valpovu s ponosom je od ove godine označen standardiziranom pločom s jedinstvenim znakom i logotipom projekta, kao potvrdom kvalitete i predanosti očuvanju tradicijske gastronomije.. Rezultat je to koordiniranog djelovanja Turističke zajednice Grada Valpova i Vjekoslava Bošnjaka , vlasnika restorana, na dogradnji posebnosti ukupne turističke ponude Valpova i Valpovštine.. Iskustvo i profesionalnost osoblja u pružanju usluga vrhunske kvalitete rezultirali su jelovnikom s dva menija specijaliteta koji Slavoniju i Baranju čine prepoznatljivom gastronomskom destinacijom.. Od petka, 13. do nedjelje, 29. studenoga 2026., u restoranu “Park” Valpovo, po cijeni od 27 Eura možete blagovati juhu od fazana s domaćom tjesteninom, divljač u lovačkom umaku, štrucu od kruha, džem od šljiva, rezance s makom i orasima i jednom, a paštetu od čvaraka, tostirani kruh, bećarski odrezak s papriciranim umakom i palentom, te štrudlu od jabuka u drugom meniju, kao posebnost turističke ponude našeg podneblja, dopunjeno bogatom ponudom prvoklasnih vina. Za potpuni užitak, preporučljivo je svoj dolazak pravovremeno najaviti!."
     },
     {
       "naslov": "Sudjelujte u predlaganju Proračuna Grada Valpova",
