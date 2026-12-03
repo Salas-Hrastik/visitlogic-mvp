@@ -903,6 +903,7 @@ export const db = {
         "trgovine": [
             { "naziv": "STOP SHOP Valpovo (Shopping centar)", "adresa": "Ivana Fuderera Hanzike 1" },
             { "naziv": "Plodine", "adresa": "Bizovačka 10" },
+            { "naziv": "Lidl", "adresa": "Bizovačka 1" },
             { "naziv": "Konzum", "adresa": "Trg kralja Tomislava" },
             { "naziv": "DM - drogerie markt", "adresa": "Trg kralja Tomislava 3" },
             { "naziv": "Borovo", "adresa": "Trg kralja Tomislava 1" }
@@ -1180,6 +1181,14 @@ export const db = {
                 "radno_vrijeme": "Pon–Ned: 07:00–21:00",
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=Plodine+Valpovo+Bizovačka",
                 "web": "https://www.plodine.hr/supermarketi/85/supermarket-valpovo"
+            },
+            {
+                "naziv": "Lidl",
+                "opis": "Diskontni supermarket s prehrambenim i neprehrambenim proizvodima te tjednim akcijskim ponudama. Parkiralište, invalidsko parkirno mjesto, toalet za kupce, Lidl Plus.",
+                "adresa": "Bizovačka 1, Valpovo",
+                "radno_vrijeme": "Pon–Sub: 08:00–21:00 | Ned: samo radnim nedjeljama (prema objavi Lidla)",
+                "maps_url": "https://www.google.com/maps/dir/?api=1&destination=45.64964,18.4192",
+                "web": "https://www.lidl.hr/s/hr-HR/trazilica-trgovina/valpovo/bizovacka-1/"
             }
         ],
         "specijalizirane_trgovine": [

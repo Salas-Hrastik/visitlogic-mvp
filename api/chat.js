@@ -587,6 +587,11 @@ function getRelevantContext(message, db, lastCategory) {
     }
   }
 
+  // Trgovina po imenu ("radno vrijeme Lidla?", "kada radi Konzum") — prije gastronomije,
+  // koja inače preuzima sva pitanja o radnom vremenu
+  if (/\b(?:lidl|konzum|plodin|kaufland|tommy|studenac|pepco|jysk|deichmann|takko|bipa|stop shop)/.test(msg))
+    return { context: CATEGORY_CONTEXTS.kupovina(db), category: 'kupovina' };
+
   // Opće pitanje za konkretan datum ("što ima 29. prosinca?", "ima li čega 24.12.?") → događanja
   if (datumIzUpita(msg) && /(?:što|sto|šta|sta)\s+(?:ima|se|je)|ima li|ima čega|ima neš|zbiva|dešava|desava|događa|dogada|happen|what's on|was ist los|was gibt/.test(msg)
     || /djed[a-z]* (?:božićnjak|bozicnjak|mraz)|adventsk|advent\b/.test(msg))
@@ -652,7 +657,9 @@ function getRelevantContext(message, db, lastCategory) {
     || msg.includes('tennis') || msg.includes('fußball') || msg.includes('handball') || msg.includes('volleyball') || msg.includes('basketball') || msg.includes('fitnessstudio') || msg.includes('stadion') || msg.includes('verein'))
     return { context: CATEGORY_CONTEXTS.sport(db), category: 'sport' };
 
-  if (msg.includes('kupin') || msg.includes('kupovat') || msg.includes('shopping') || msg.includes('trgovin') || msg.includes('supermarket') || msg.includes('dućan') || msg.includes('suveniri') || msg.includes('market') || msg.includes('agropark')
+  if (msg.includes('kupin') || msg.includes('kupovat') || msg.includes('shopping') || msg.includes('trgovin') || msg.includes('supermarket') ||
+    // Trgovine po imenu ("radno vrijeme Lidla?")
+    /\b(?:lidl|konzum|plodin|spar\b|kaufland|tommy|studenac|pepco|jysk|deichmann|takko|bipa|tedi\b|stop shop)/.test(msg) || msg.includes('dućan') || msg.includes('suveniri') || msg.includes('market') || msg.includes('agropark')
     || msg.includes('cipel') || msg.includes('obuć') || msg.includes('odjeć') || msg.includes('moda') || msg.includes('haljin') || msg.includes('hlač') || msg.includes('košulj') || msg.includes('namještaj') || msg.includes('kozmetik') || msg.includes('drogerij') || msg.includes('med') || msg.includes('sir') || msg.includes('tržnic')
     // EN
     || msg.includes('shop') || msg.includes('store') || msg.includes('buy') || msg.includes('souvenir') || msg.includes('market') || msg.includes('mall') || msg.includes('grocery') || msg.includes('shoes') || msg.includes('clothes') || msg.includes('clothing') || msg.includes('fashion') || msg.includes('furniture') || msg.includes('cosmetics')
@@ -1602,7 +1609,9 @@ export default async function handler(req, res) {
 
     // === KUPOVINA PRE-GEN ===
     // Web linkovi za trgovine namjerno izostavljeni — stranice ne rade
-    const isKupovinaListing = category === 'kupovina' && isHrQuery && !isRecommendationQuery && !isDetailQuery && !isGeneralKnowledgeQuery && !isConversationalMode && matched;
+    // Pitanje o JEDNOJ trgovini po imenu ("radno vrijeme Lidla?") → izravan odgovor AI-ja, ne cijeli popis
+    const imenovanaTrgovina = /\b(?:lidl|konzum|plodin|kaufland|tommy|studenac|pepco|jysk|deichmann|takko|bipa|spar\b|dm\b|borovo)/.test(msgLower);
+    const isKupovinaListing = category === 'kupovina' && isHrQuery && !imenovanaTrgovina && !isRecommendationQuery && !isDetailQuery && !isGeneralKnowledgeQuery && !isConversationalMode && matched;
     if (isKupovinaListing) {
       const k = db.kupovina;
       const ml = msgLower;
@@ -1639,7 +1648,7 @@ export default async function handler(req, res) {
           for (const item of k.trgovacki_centri) {
             reply += helper(item, '🏬');
             if (item.trgovine_u_centru?.length) {
-              reply += `Trgovine unutar centra: ${item.trgovine_u_centru.join(', ')}\n\n`;
+              reply += `Trgovine unutar centra: ${item.trgovine_u_centru.map(t => (typeof t === 'string' ? t : t.naziv)).filter(Boolean).join(', ')}\n\n`;
             }
           }
         }
