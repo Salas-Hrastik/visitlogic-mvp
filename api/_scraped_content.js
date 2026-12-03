@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-02 01:46 UTC
+// Zadnje skrapanje: 2026-12-03 06:42 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,7 +9,7 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-02T01:46:32.250Z",
+    "zadnje_azuriranje": "2026-12-03T06:42:20.150Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
@@ -101,6 +101,12 @@ export const scrapedContent = {
   ],
   "novosti_grad": [
     {
+      "naslov": "Obavijest o privremenom zatvaranju ceste dana 19. prosinca 2026. godine",
+      "datum": "02. 12. 2026.",
+      "kratki_opis": "Povodom održavanja Božićnog sajma i dolaska Moto mrazova, dana 19. prosinca 2026. godine, u vremenu od 10:00 do 14:00 sati, privremeno će biti zatvoren dio ceste kod tržnice AGROPARK u ulici Vijenac H",
+      "link": "https://valpovo.hr/2026/12/02/obavijest-o-privremenom-zatvaranju-ceste-dana-19-prosinca-2026-godine/"
+    },
+    {
       "naslov": "Obavijest o održavanju akcija dobrovoljnog davanja krvi",
       "datum": "01. 12. 2026.",
       "kratki_opis": "",
@@ -135,12 +141,6 @@ export const scrapedContent = {
       "datum": "27. 11. 2026.",
       "kratki_opis": "",
       "link": "https://valpovo.hr/2026/11/27/mobilna-ambulanta-na-podrucju-grada-valpova-prosinac-2026/"
-    },
-    {
-      "naslov": "Prijave za Božićni sajam u Agroparku",
-      "datum": "27. 11. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/11/27/prijave-za-bozicni-sajam-u-agroparku/"
     }
   ],
   "manifestacije_aktualne": [
@@ -540,11 +540,18 @@ export const scrapedContent = {
   ],
   "valpovstina": [
     {
-      "naslov": "ADVENT U VALPOVU: Koncert vrhunskih glazbenika",
-      "objavljeno": "2026-12-01",
-      "vrijedi_do": "2026-12-02",
-      "link": "https://valpovstina.info/2026/12/01/39702/",
-      "tekst": "VALPOVO U sklopu Programa Advent u Valpovu, organizatori s velikim zadovoljstvom najavljuju koncert vrhunskih glazbenika, pod nazivom Europski suputnici Petrice Kerempuha.. Valpovačkoj će se publici, u srijedu, 2. prosinca, predstaviti Sofija Cingula – mezzosopran i Ivan Batoš- klavir.. U kapeli dvorca, s početkom u 19 sati izvest će birani program djela Bele Bartoka, Marka Tajčevića, Maxa Kovalskog, Claudea Debussya, i Dmitrija Šostakovića.. O PROGRAMU I IZVOĐAČIMA. Lik Petrice Kerempuha, kajkavskog pučkog šaljivca kojega je Miroslav Krleža u Baladama (1936.) učinio glasom petstoljetne povijesti potlačenih, polazište je ovoga programa. Kerempuh pripada širokoj europskoj obitelji lakrdijaša, skitnica i maski koji humor koriste kao jedino oružje dostupno onima odozdo. Program prati srodne figure u glazbi prve polovice 20. stoljeća i stavlja hrvatski predložak u dijalog s njemačkim, francuskim, mađarskim i ruskim modernizmom.. Okvir večeri čine dva slavenska ciklusa nastala u ratnim i poratnim godinama. Marko Tajčević u Tri balade Petrice Kerempuha (1948.) Krležin opori kajkavski stih prevodi u glazbeni jezik ukorijenjen u pučkom melosu. Galženjačka, pjesma o vješalima, uvodi motiv koji se provlači cijelim programom: podsmijeh smrti i vlasti kao čin prkosa.. Središte programa čini fin de siècle. Béla Bartók u 14 bagatela (1908.) napušta tonalnu tradiciju 19. stoljeća. Br. 14, groteskni valcer Ma mie qui danse, parodira salonski ples i izobličuje ga do karikature. Max Kowalski 1913., iste godine kad i Arnold Schönberg, objavljuje uglazbe pjesama iz Pierrota lunairea Alberta Girauda u njemačkom prepjevu Otta Ericha Hartlebena. Za razliku od Schönbergove mračne vizije, Kowalski naglašava ironičnu, kabaretsku stranu mjesečevog klauna: Pierrot krade rubine iz grobnica, kleči pred Mjesecom i na kraju na lopoču plovi kući u Bergamo. Kowalskijeva biografija daje ciklusu kasniji, tragični odjek: 1938. bio je zatočen u Buchenwaldu, a život je završio kao izbjeglica u Londonu.. Dva preludija Claudea Debussyja (1910.) nastavljaju se na svijet maski. U Prekinutoj serenadi zaljubljeni svirač pod prozorom neprestano je ometan, a Minstrels prikazuju putujuće zabavljače čija vedrina skriva melankoliju. Program zaključuje Dmitrij Šostakovič. Šest romanci na stihove engleskih pjesnika nastalo je 1942., dok je Lenjingrad bio pod opsadom, na prepjeve Borisa Pasternaka i Samuila Maršaka. Shakespeareov Sonet br. 66 donosi popis društvenih nepravdi koji je u staljinističkom "
+      "naslov": "S NAMA U KINO BESPLATNO: Raspored filmskih predstava",
+      "objavljeno": "2026-12-02",
+      "vrijedi_do": "2026-12-06",
+      "link": "https://valpovstina.info/2026/12/02/s-nama-u-kino-besplatno-raspored-filmskih-predstava-13/",
+      "tekst": "VALPOVO Kino korner Centra za kulturu Matija Petar Katančić u Valpovu, našim vjernim čitateljima i ove će kino sezone poklanjati po tri besplatne ulaznice za kino predstavu.. Da biste postali dobitnikom besplatne ulaznice, potrebno je popuniti prijavu i imati malo sreće, jer imena dobitnika se izvlače programom Random.org.. RASPORED PRIKAZIVANJA FILMOVA ZA VIKEND 4.-6. PROSINCA. U PETAK, 4. PROSINCA KINO NE RADI!. Subota i nedjelja u 16:00 sati. „Hexe: Kraljevstvo čarolije“. Žanr: Animirani, SINKRONIZIRANO!. U kinima od: 26.11.2026.. Trajanje: 110 minuta. Uloge : Pero Juričić, Amanda Prenkaj, Frano Mašković. Sadržaj: Prorečeno je da će obična djevojka postati izuzetna vještica i spasiti svijet čarolije od zla! Upoznajte Billie, živahnu i nekonvencionalnu tinejdžericu, koja iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih slučajno oslobodi, njezin se život nepovratno mijenja te se, sa svojom opreznom mamom Alice, otiskuje na nezaboravno putovanje iz mirnoga predgrađa u Hexe – tajanstveno kraljevstvo vještica ispunjeno čarolijama, neobičnim bićima, ali i opasnostima. Hoće li Billie naučiti kontrolirati svoje moći i otkriti koje sve tajne skriva ovo začarano kraljevstvo? Spakirajte maštu i krenite na čarobno putovanje!. Subota i nedjelja u 19:00 sati. Iznad ponora. Žanr: Akcijski Triler. U kinima od: 03.12.2026.. Trajanje: 87 min. Uloge: Idris Elba, Hero Fiennes Tiffin, Caitlin FitzGerald. Sadržaj: Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje zarobljeno u olupini. Dok kisika ubrzano ponestaje, a nada u spas iščezava, prisiljeni su donijeti nezamislivu odluku: tko će riskirati sve i pokušati doprijeti do površine, a tko će ostati na dubini?. Važna obavijest prijaviteljima:. Uvažavamo samo jednu prijavu po prijavitelju. Dakle, nije potrebno višekratno prijavljivanje, dapače, sve prijavitelje koji se budu prijavljivali više puta, diskvalificirat ćemo.. Prijava za besplatne ulaznice: klik. Ulaznice po cijeni od 3,50 EUR za predstave u 16:00 sati (2D i 3D) te 3,50 EUR za večernje predstave (3D predstave 4,00 EUR) u prodaji na blagajnama kina jedan sat prije početka svake predstave. Radno vrijeme blagajni kina je petak, subota i nedjelja od 15:00-20:00 sati."
+    },
+    {
+      "naslov": "Obavijest o akcijama dobrovoljnog darivanja krvi",
+      "objavljeno": "2026-12-02",
+      "vrijedi_do": "2026-12-07",
+      "link": "https://valpovstina.info/2026/12/02/obavijest-o-akcijama-dobrovoljnog-darivanja-krvi-3/",
+      "tekst": "VALPOVŠTINA Gradsko društvo Crvenog križa Valpovo i Klinički zavod za transfuzijsku medicinu KBC Osijek organiziraju redovite akcije dobrovoljnog darivanja krvi.. Akcije će se održati u :. Ponedjeljak, 7.12.2026.. Crveni križ Valpovo (Prilaz Crvenom križu Valpovu 2, Valpovo), od 12:00 do 16:00 sati. Osnovna škola Ladimirevci (Đuke Maričića – Munje 21, Ladimirevci), od 18:00 do 20:00 sati. Krv je jedinstveni lijek koji se ne može proizvesti ni na jedan drugi, umjetan način. Darivanjem krvi postajete član jedne velike obitelji koju prate načela dobrovoljnosti, solidarnosti, besplatnosti i anonimnosti. Darivatelj krvi je karika koja veže bolesnika sa zajednicom i putu k ozdravljenju.. Pozivaju se svi ljudi potaknuti plemenitošću da odvoje petnaest minuta i spase do tri života!. Zahvaljujemo se svim učestalim darivateljima krvi kojima je darivanje krvi već tradicija i način života te pozivamo sve one koji još nisu pošli ovim putem da se ohrabre i daruju ono najvrijednije – svoju krv!."
     },
     {
       "naslov": "IZLOŽBA FOTOGRAFIJA: Kad svjetlo promijeni priču",
@@ -552,13 +559,6 @@ export const scrapedContent = {
       "vrijedi_do": "2026-12-04",
       "link": "https://valpovstina.info/2026/11/30/izlozba-fotografija-kad-svjetlo-promijeni-pricu/",
       "tekst": "VALPOVO Gradska knjižnica i čitaonica Valpovo u suradnji s Fotoklubom Valpovo poziva sve ljubitelje fotografije, umjetnosti i neobičnih vizualnih doživljaja na izložbu fotografija „Kad svjetlo promijeni priču – IC”.. Izložbu ćemo otvoriti u petak, 4. prosinca 2026. godine , s početkom u 18 sati u prostorima Gradske knjižnice i čitaonice Valpovo, poručuju organizatori.. Ono što ljudsko oko ne vidi!. Izložba donosi drukčiji pogled na svijet koji nas okružuje, otkrivajući ljepotu prizora skrivenih izvan granica ljudskog vida. U središtu izložbe nalazi se infracrvena (IC) fotografija, posebna fotografska tehnika koja bilježi dio svjetlosnog spektra nevidljiv ljudskom oku.. Kroz infracrvenu fotografiju poznati prizori dobivaju sasvim novo lice. Zelene krošnje poprimaju bijele, ružičaste ili zlatne tonove, nebo postaje duboko i dramatično, a obični krajolici pretvaraju se u gotovo nestvarne prizore. Iako djeluju kao slike nekog drugog svijeta, riječ je o stvarnim mjestima i prizorima zabilježenima na poseban način.. Infracrvena fotografija otvara prostor za istraživanje odnosa između stvarnosti i naše percepcije. Podsjeća nas da ono što vidimo nije nužno sve što postoji te da se poznato može otkriti u sasvim novom svjetlu. Upravo je ta ideja bila nadahnuće za naziv izložbe „Kad svjetlo promijeni priču”.. Posjetitelji će imati priliku vidjeti kako prirodni krajolici, arhitektura i svakodnevni motivi dobivaju novu vizualnu dimenziju. Drveće, rijeke, oblaci i građevine prikazani su u neočekivanim odnosima boja, svjetla i sjene, stvarajući fotografije koje istodobno djeluju poznato i neobično.. U čemu je posebnost?. Iza svakog kadra stoje fotografsko istraživanje, promišljanje kompozicije i potraga za svjetlom koje običan prizor pretvara u poseban doživljaj. Infracrvena fotografija tako spaja tehničko znanje i umjetničku slobodu, a njezina posebnost nije samo u neobičnim tonovima, nego i u emocijama koje izaziva. Ponekad djeluje mirno i sanjivo, a ponekad snažno, dramatično i tajanstveno.. Izložbom Fotoklub Valpovo želi publici približiti jednu od zanimljivijih mogućnosti kreativnog fotografskog izražavanja te potaknuti znatiželju, maštu i drukčije promišljanje o fotografiji kao umjetničkom mediju.. U svijetu prepunom slika, infracrvena fotografija poziva nas da ponovno naučimo gledati – da u poznatom pronađemo neobično, u svakodnevnom čudesno, a u svjetlu novu priču.."
-    },
-    {
-      "naslov": "U srijedu promocija knjige „Školski park – zelena oaza“: Učenici iz Belišća istražili 17 biljnih vrsta u svom dvorištu",
-      "objavljeno": "2026-11-30",
-      "vrijedi_do": "2026-12-02",
-      "link": "https://valpovstina.info/2026/11/30/u-srijedu-promocija-knjige-skolski-park-zelena-oaza-ucenici-iz-belisca-istrazili-17-biljnih-vrsta-u-svom-dvoristu/",
-      "tekst": "BELIŠĆE Koliko se prirodnih bogatstava krije u jednom školskom dvorištu? Odgovor na to pitanje donosi knjiga „Školski park – zelena oaza“ , koja će biti predstavljena u srijedu, 2. prosinca, u 18 sati, u Kazališnoj kavani u Belišću.. Riječ je o zanimljivoj i vrijednoj publikaciji nastaloj zahvaljujući istraživačkom radu učenika grupe GLOBE Osnovne škole Ivana Kukuljevića Belišće , uz mentorstvo Lidije Tivanovac. Mladi istraživači otkrili bogatstvo parka. Mladi su istraživači zavirili u bogatstvo vlastitoga školskog parka, istražili i predstavili čak 17 različitih biljnih vrsta , a svoja su otkrića objedinili u knjizi koja spaja znanje, fotografiju, kreativnost i ljubav prema prirodi.. Ova knjiga nije samo vodič kroz biljni svijet školskog dvorišta, nego i poziv svima nama da zastanemo, bolje upoznamo prirodu koja nas okružuje i osvijestimo koliko je važno njezino očuvanje.. Što će se čuti na promociji?. Na samoj promociji razgovarat će se o tome kako je knjiga nastajala, što su učenici otkrili tijekom istraživanja i koliko im je ovaj projekt značio. Svoja iskustva predstavit će učenici autori i njihova mentorica.. Organizatori pozivaju sve zainteresirane – roditelje, učitelje, ljubitelje prirode i sve građane Belišća i Valpovštine – da im se pridruže.. Dođite u srijedu, 2. prosinca, u 18 sati, u Kazališnu kavanu u Belišću i otkrijte zašto je upravo njihov školski park – zelena oaza!."
     },
     {
       "naslov": "Započinje devetnica Bezgrešnom začeću BDM",
@@ -610,13 +610,6 @@ export const scrapedContent = {
       "tekst": "VALPOVO Gradska uprava Grada Valpova ovim putem obavještava javnost o novoj regulaciji prometa.. Radi nastavka izvođenja građevinskih radova u sklopu projekta rekonstrukcije Osječke ulice u Valpovu privremeno će se zatvoriti za sav promet dio Osječke ulice na dionici od Ulice bana Josipa Jelačića do križanja Osječke ulice s Ulicom bana Ivana Mažuranića.. Obilazak za sva vozila je OSJEČKA ULICA → SUNČANA ULICA → ULICA KRALJEVCI → ULICA IVE LOLE RIBARA. Privremena regulacija prometa bit će na snazi do 23. prosinca 2026. godine.."
     },
     {
-      "naslov": "Poziv na preuzimanje paketa u okviru projekta „Humanitarni paketi GDCK-a Virovitica i partnera“",
-      "objavljeno": "2026-11-25",
-      "vrijedi_do": "2026-12-02",
-      "link": "https://valpovstina.info/2026/11/25/39313/",
-      "tekst": "VALPOVŠTINA Gradsko društvo Crvenog križa Virovitica s partnerima, od kojih je i Gradsko društvo Crvenog križa Valpovo partner te djeluje na području Valpovštine, provode projekt “Humanitarni paketi GDCK-a Virovitica i partnera“.. Hrvatski Crveni križ Gradsko društvo Crvenog križa Valpovo poziva korisnike koji su ostvarili pravo na pakete na preuzimanje paketa hrane i higijene. Paketi se besplatno dijele u okviru europskog projekta „Humanitarni paketi GDCK-a Virovitica i partnera“. Ponedjeljak, 30. studenoga 2026.. BELIŠĆE – od 9:00 sati, ispred prostorija Matice umirovljenika grada Belišća, Vijenac Josipa Jurja Strossmayera 67, za područje Grada Belišća s pripadajućim naseljima.. BISTRINCI – od 9:00 sati, u prostoru Društvenog doma, Marka Oreškovića 16A.. Utorak, 1. prosinca 2026.. IVANOVCI – od 8:30 sati, ispred Društvenog doma Ivanovci, P. Preradovića 60, za korisnike iz Ivanovaca, Marjančaca, Zelčina i Harkanovaca.. BIZOVAC – od 9:15 sati, ispred Edukativnog centra Bizovac, Kralja Tomislava 136, za područje Općine Bizovac s pripadajućim naseljima.. PETRIJEVCI – od 9:45 sati, ispred Lovačkog doma, Kolodvorska 1, za područje Općine Petrijevci s pripadajućim naseljima.. Srijeda, 2. prosinca 2026.. VALPOVO – od 8:00, Ulica bana Jelačića 143, za područje Grada Valpova s pripadajućim naseljima.. Važne napomene za korisnike. Molimo korisnike da na preuzimanje paketa ponesu osobnu iskaznicu. Korisnici koji još nisu dostavili potrebnu dokumentaciju trebaju donijeti:. kopije osobnih iskaznica svih punoljetnih članova kućanstva. potvrde Porezne uprave o visini primanja za razdoblje od 12 mjeseci za sve punoljetne članove kućanstva, neovisno o tome imaju li primanja. odgovarajuće dokaze o statusu i primanjima: rješenje o nacionalnoj naknadi za starije osobe ili zajamčenoj minimalnoj naknadi, odrezak mirovine, potvrdu o nezaposlenosti ili druge odgovarajuće potvrde.. Molimo korisnike da po paket dođu na mjesto kojem pripadaju. U slučaju dolaska na drugo mjesto podjele, prednost imaju korisnici s tog područja.. Broj paketa je ograničen, stoga preporučujemo dolazak na početak podjele. Paketi se dijele do isteka zaliha. Hvala na razumijevanju.. Projekt „Humanitarni paketi GDCK-a Virovitica i partnera“ provodi Gradsko društvo Crvenog križa Virovitica s partnerima, među kojima je i Gradsko društvo Crvenog križa Valpovo. Ukupna vrijednost projekta iznosi 6.946.412,16 eura, a u cijelosti je financiran bespovratnim sredstvima Europskog socijalnog fonda pl"
-    },
-    {
       "naslov": "PET GODINA GLAZBENE ČAROLIJE: Big Band Osijek velikim koncertom u Kulturnom centru u Osijeku slavi veliki jubilej!",
       "objavljeno": "2026-11-25",
       "vrijedi_do": "2026-12-06",
@@ -650,13 +643,6 @@ export const scrapedContent = {
       "vrijedi_do": "2027-01-06",
       "link": "https://valpovstina.info/2026/11/13/valpovo-produljeno-radno-vrijeme-ugostiteljskih-objekata/",
       "tekst": "VALPOVO Gradonačelnik Matko Šutalo donio je Odluku o produljenju radnog vremena ugostiteljskih objekata za vrijeme blagdana Božića i Nove godine, odnosno od 1. prosinca 2026. do 6. siječnja 2027. godine.. Svim ugostiteljskim objektima iz skupina „Restorani” i „Barovi” na području Grada Valpova odobreno je produljenje radnog vremena u navedeno vrijeme do 4:00 sata.. Ugostitelji koji će radno vrijeme prilagoditi u skladu s ovom odlukom obvezni su tijekom produljenog radnog vremena poduzeti sve potrebne mjere radi očuvanja javnog reda i mira te se pridržavati propisa koji uređuju zaštitu od buke.."
-    },
-    {
-      "naslov": "Sudjelujte u predlaganju Proračuna Grada Valpova",
-      "objavljeno": "2026-11-03",
-      "vrijedi_do": "2026-12-02",
-      "link": "https://valpovstina.info/2026/11/03/sudjelujte-u-predlaganju-proracuna-grada-valpova/",
-      "tekst": "VALPOVO U skladu sa svojim ovlastima, gradonačelnik Grada Valpova Matko Šutalo, objavio je javni poziv za sudjelovanje u savjetovanju s javnošću u postupku izrade nacrta prijedloga Proračuna Grada Valpova za 2027. godinu s projekcijama za 2028. i 2029. godinu. -U cilju prikupljanja informacija o interesima, stavovima, potrebama i prijedlozima zainteresirane javnosti te povećavanjem transparentnosti, suradnje i otvorenosti pozivam sve zainteresirane da se odazovu ovom pozivu te da dostave svoje prijedloge, navodi se u pozivu.. Svaki prijedlog na Nacrt proračuna treba biti obrazložen točno navedenim iznosima koji se predlažu za novi projekt ili aktivnost. Isto vrijedi ukoliko se prijedlog odnosi na povećanje planiranog iznosa za već postojeći projekt ili aktivnost.. Uz prijedlog nove ili povećane vrijednosti projekta ili aktivnosti, prijedlog mora sadržavati i izvor financiranja povećanja planiranog iznosa u Proračunu, odnosno prijedlog koje rashode iz nacrta proračuna smanjiti kako bi se mogao financirati predloženi zahtjev.. Bez tog elementa prijedlog izmjena proračunskih rashoda neće biti moguće usvojiti, jer su prihodi proračuna ograničen resurs i nije ih moguće nerealno povećavati, već samo prerasporediti sredstva u okviru rashodovnih stavaka kako bi proračun ostao uravnotežen.. Prijedlozi se podnose na propisanom obrascu Službi za financije i proračun Grada Valpova putem elektroničke pošte na sljedeću adresu: proracun@valpovo.hr ili na adresu Grad Valpovo, Matije Gupca 32, 31550 Valpovo.. Prijedlozi se podnose do 2. prosinca 2026. godine.. Prijedlog nacrta Proračuna Grada Valpova za 2027.g. s projekcijama za 2028.g i 2029.g.. Obrazac prijedloga na nacrt Proračuna za 2027.g.."
     }
   ]
 };
