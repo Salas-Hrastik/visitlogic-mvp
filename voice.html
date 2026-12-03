@@ -1347,6 +1347,29 @@
             const contentDiv = msgDiv.querySelector('.ai-content');
             msgDiv.scrollIntoView({ behavior: 'smooth', block: 'start' });
 
+            // Praćenje ispisa: dok tekst stiže, zaslon se pomiče tako da je kraj
+            // odgovora vidljiv. Čim korisnik sam pomakne zaslon (kotačić, prst,
+            // tipke), praćenje staje do kraja ovog odgovora.
+            let pratiIspis = true;
+            const zaustaviPracenje = () => { pratiIspis = false; };
+            const tipkeZaPomak = (e) => {
+                if (['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' '].includes(e.key)) pratiIspis = false;
+            };
+            chat.addEventListener('wheel', zaustaviPracenje, { passive: true });
+            chat.addEventListener('touchstart', zaustaviPracenje, { passive: true });
+            chat.addEventListener('keydown', tipkeZaPomak);
+            let pomakZakazan = false;
+            const pratiKraj = () => {
+                if (!pratiIspis || pomakZakazan) return;
+                pomakZakazan = true;
+                requestAnimationFrame(() => {
+                    pomakZakazan = false;
+                    if (!pratiIspis) return;
+                    const visak = msgDiv.getBoundingClientRect().bottom - chat.getBoundingClientRect().bottom + 16;
+                    if (visak > 0) chat.scrollTop += visak;
+                });
+            };
+
             // Čitaj SSE chunkove
             while (true) {
                 const { done, value } = await reader.read();
@@ -1361,6 +1384,7 @@
                         if (payload.t) {
                             fullText += payload.t;
                             contentDiv.textContent = fullText; // plain text dok stiže
+                            pratiKraj();
                         }
                         if (payload.done) { streamCategory = payload.category; streamSuggestions = payload.suggestions; streamImages = payload.images; }
                         if (payload.error) fullText = fullText || "⚠️ Greška pri generiranju odgovora.";
@@ -1378,6 +1402,11 @@
             // Dodaj fotogaleriju i kontekstualne prijedloge
             addPhotoStrip(msgDiv, streamImages);
             addSuggestions(msgDiv, streamSuggestions);
+            pratiKraj(); // završni prikaz (markdown, prijedlozi) mijenja visinu
+
+            chat.removeEventListener('wheel', zaustaviPracenje);
+            chat.removeEventListener('touchstart', zaustaviPracenje);
+            chat.removeEventListener('keydown', tipkeZaPomak);
         }
 
         /* ── PHOTO STRIP ── */
