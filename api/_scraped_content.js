@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-03 06:42 UTC
+// Zadnje skrapanje: 2026-12-04 14:33 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,15 +9,31 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-03T06:42:20.150Z",
+    "zadnje_azuriranje": "2026-12-04T14:33:31.412Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
       "https://zupavalpo.wixsite.com/zupa-valpovo"
     ],
-    "broj_dogadanja": 17
+    "broj_dogadanja": 15
   },
   "novosti_tz": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – VEČER KLASIČNE GLAZBE",
+      "datum": "pro 03, 2026",
+      "datum_iso": "2026-12-03",
+      "kratki_opis": "Sinoć je u sklopu Adventa u Valpovu, u posebnom ambijentu kapelice Sv. Trojstva dvorca Prandau-Normann, održan koncert „Europski suputnici Petrice Kerempuha“. Mezzosopranistica Sofija Cingula ...",
+      "link": "https://tz.valpovo.hr/2026/12/03/advent-u-valpovu-2026-vecer-klasicne-glazbe/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-vecer-klasicne-glazbe-01.jpg"
+    },
+    {
+      "naslov": "DRUŠTVENI CENTAR VALPOVO NASTAVLJA S AKTIVNOSTIMA I U 2027. GODINI!",
+      "datum": "pro 03, 2026",
+      "datum_iso": "2026-12-03",
+      "kratki_opis": "Iako se projekt Društvenog centra Valpovo završio, naš centar nikada nije prestao živjeti. Već više od dvije godine svakodnevno se družimo, učimo, stvaramo i ...",
+      "link": "https://tz.valpovo.hr/2026/12/03/drustveni-centar-valpovo-nastavlja-s-aktivnostima-i-u-2027-godini/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/plan-aktivnosti-drustvenog-centra-valpovo.jpg"
+    },
     {
       "naslov": "ODGODA KAZALIŠNE PREDSTAVE „USPJEŠNA.HR“",
       "datum": "stu 30, 2026",
@@ -81,25 +97,21 @@ export const scrapedContent = {
       "kratki_opis": "U okviru Projekta poticanja razvoja održivog turizma „Hrvatska prirodno tvoja“, koji provodi Hrvatska turistička zajednica, Turistička zajednica Grada Valpova i ove je godine sudjelovala ...",
       "link": "https://tz.valpovo.hr/2026/10/30/turistickoj-zajednici-grada-valpova-odobrena-sredstva-za-sadnju-13-sadnica-stabala-u-okviru-projekta-hrvatska-prirodno-tvoja/",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/10/867176489_1130849892667237_6989820430562475406_n-sadnja-sadnica-hrvatska-prirodna-tvoja-tz-valpovo.jpg"
-    },
-    {
-      "naslov": "HIT KOMEDIJA: „ VRATA DO “",
-      "datum": "lis 22, 2026",
-      "datum_iso": "2026-10-22",
-      "kratki_opis": "Ustanova za kulturne djelatnosti „Ante Evetović Miroljub“ Valpovo i TEATAR EXIT Vam donose HIT KOMEDIJU: „ VRATA DO “ Vrijeme: Utorak, 10.11.2026. u 19:30 ...",
-      "link": "https://tz.valpovo.hr/2026/10/22/hit-komedija-vrata-do/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/10/Velika-stavka-VRATA-DO_letak_1.jpg"
-    },
-    {
-      "naslov": "KONCERT: ANTE MILIĆ / klavir",
-      "datum": "lis 15, 2026",
-      "datum_iso": "2026-10-15",
-      "kratki_opis": "Ustanova za kulturne djelatnosti „Ante Evetović Miroljub“ Valpovo Vam donosi: KONCERT ANTE MILIĆ klavir Vrijeme: Petak, 23. listopada 2026. godine u 19:30 sati Mjesto: ...",
-      "link": "https://tz.valpovo.hr/2026/10/15/koncert-ante-milic-klavir-2/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/10/2.-Plakat-Ante-Milic.jpg"
     }
   ],
   "novosti_grad": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – VEČER KLASIČNE GLAZBE",
+      "datum": "03. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/03/advent-u-valpovu-2026-vecer-klasicne-glazbe/"
+    },
+    {
+      "naslov": "Društveni centar Valpovo nastavlja s aktivnostima i u 2027. godini!",
+      "datum": "03. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/03/drustveni-centar-valpovo-nastavlja-s-aktivnostima-i-u-2027-godini/"
+    },
     {
       "naslov": "Obavijest o privremenom zatvaranju ceste dana 19. prosinca 2026. godine",
       "datum": "02. 12. 2026.",
@@ -129,18 +141,6 @@ export const scrapedContent = {
       "datum": "29. 11. 2026.",
       "kratki_opis": "",
       "link": "https://valpovo.hr/2026/11/29/zapoceo-advent-u-valpovu-2026/"
-    },
-    {
-      "naslov": "ZAVRŠEN PRVI DIO TEČAJA FOTOGRAFIJE ZA UMIROVLJENIKE",
-      "datum": "27. 11. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/11/27/zavrsen-prvi-dio-tecaja-fotografije-za-umirovljenike/"
-    },
-    {
-      "naslov": "Mobilna ambulanta na području Grada Valpova – prosinac 2026.",
-      "datum": "27. 11. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/11/27/mobilna-ambulanta-na-podrucju-grada-valpova-prosinac-2026/"
     }
   ],
   "manifestacije_aktualne": [
@@ -249,17 +249,6 @@ export const scrapedContent = {
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/08/3B9A0286-31-fisijada-u-nardu-2026.jpg"
     },
     {
-      "naziv": "KUD „Šokadija“ Ladimirevci obilježava 50 godina djelovanja",
-      "datum_od": "2026-09-03",
-      "datum_do": "2026-09-06",
-      "datum_tekst": "od 3. do 6. rujna 2026",
-      "vrijeme": "",
-      "opis": "Kulturno-umjetničko društvo „Šokadija“ Ladimirevci ove će godine svečano obilježiti 50. obljetnicu djelovanja bogatim četverodnevnim programom koji će se održavati od 3. do 6. rujna 2026. godine. Jubilej pola stoljeća rada, očuvanja tradicije, pjesme, plesa i ",
-      "link": "https://tz.valpovo.hr/2026/08/24/kud-sokadija-ladimirevci-obiljezava-50-godina-djelovanja/",
-      "izvor": "tz.valpovo.hr",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/08/784981965_1070577245361169_3275599581815036770_n.jpg"
-    },
-    {
       "naziv": "KINO POD ZVIJEZDAMA 2026. U VALPOVU",
       "datum_od": "2026-09-04",
       "datum_do": "2026-09-04",
@@ -280,17 +269,6 @@ export const scrapedContent = {
       "link": "https://tz.valpovo.hr/2026/09/07/craft-beer-fest-valpovo-2026-vraca-se-najveci-pivsko-glazbeni-vikend-u-valpovu/",
       "izvor": "tz.valpovo.hr",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/09/8-craft-beer-cover-2026.jpg"
-    },
-    {
-      "naziv": "MANIFESTACIJA “TRADICIJA U POKRETU”",
-      "datum_od": "2026-09-19",
-      "datum_do": "2026-09-19",
-      "datum_tekst": "19. rujna 2026",
-      "vrijeme": "",
-      "opis": "Konjogojska udruga Valpovštine, u suradnji s Gradom Valpovom i Turističkom zajednicom Grada Valpova, organizira manifestaciju „Tradicija u pokretu“, koja će se održati u subotu, 19. rujna 2026. godine, od 10:00 do 14:00 sati u valpovačkom parku kod platane. Ov",
-      "link": "https://tz.valpovo.hr/2026/08/21/manifestacija-tradicija-u-pokretu/",
-      "izvor": "tz.valpovo.hr",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/08/781680653_1068570845561809_809382827192533482_n.jpg"
     },
     {
       "naziv": "8. Dani Matije Petra Katančića",
@@ -540,11 +518,32 @@ export const scrapedContent = {
   ],
   "valpovstina": [
     {
+      "naslov": "VIŠE OD TRI DESETLJEĆA JAVNIH PRIZNANJA GRADA VALPOVA: Od 1995. do danas – priča o ljudima koji su gradili Valpovo",
+      "objavljeno": "2026-12-04",
+      "vrijedi_do": "2026-12-08",
+      "link": "https://valpovstina.info/2026/12/04/vise-od-tri-desetljeca-javnih-priznanja-grada-valpova-od-1995-do-danas-prica-o-ljudima-koji-su-gradili-valpovo/",
+      "tekst": "VALPOVO Ima gradova koji se pamte po zgradama. Valpovo se pamti po ljudima.. Već 31 godinu , od 1995. godine, Grad Valpovo svoje najzaslužnije građane, udruge i ustanove nagrađuje javnim priznanjima. Tradicionalno, povodom Dana grada Valpova, 8. prosinca. Iza svake plakete stoji jedno ime. Iza svakog imena – jedan život utkan u Valpovo.. Sve je počelo 1995. godine. Temelj svega je Odluka o javnim priznanjima Grada Valpova , objavljena u „Službenom glasniku Grada Valpova“ br. 9/95.. Ta je Odluka kasnije mijenjana i dopunjavana ali njezina poruka ostala je ista: Grad ne zaboravlja one koji su ga gradili.. Priznanja predlaže Odbor za dodjelu javnih priznanja , koji imenuje Gradsko vijeće. Svake jeseni Odbor objavljuje javni poziv, građani, udruge i ustanove podnose inicijative, a konačnu odluku donosi Gradsko vijeće.. Četiri priznanja – četiri vrste zasluga. POČASNI GRAĐANIN GRADA VALPOVA Najviše priznanje. Za one koji su osobno i izuzetno doprinijeli napretku Grada, Osječko-baranjske županije i Republike Hrvatske, te promidžbi hrvatskog gospodarstva, kulture i športa u svijetu.. PLAKETA „GRB GRADA VALPOVA“ Za izuzetna ostvarenja u gospodarskom životu Grada, kao i doprinos u obrani i očuvanju opstojnosti Republike Hrvatske. Svake godine dodjeljuje se najviše do tri plakete.. PLAKETA „MATIJA PETAR KATANČIĆ“ Nazvana po najpoznatijem Valpovčaninu, prosvjetitelju i znanstveniku. Dodjeljuje se za izuzetan doprinos prosvjeti i kulturi, športu te duhovnom i društvenom životu Grada. Za svako područje može se dodijeliti do tri priznanja godišnje.. ZLATNA PLAKETA „PEČAT GRADA VALPOVA“ Za životno djelo. Za one za koje se može reći da su „utkali sve svoje sposobnosti i mogućnosti“ u jedno djelo i time dali nemjerljiv doprinos Valpovu. Dodana je izmjenama Odluke 2004. godine i od tada je postala najemotivniji trenutak svake svečanosti.. Lica koja pamtimo – od 1999. do danas. U tri desetljeća kroz ovaj sustav prošlo je na stotine imena. Prvi laureati proglašeni su u prosincu 1995. godine (kada su počasnim građanima proglašeni biskup Ćiril Kos i glumac Fabijan Šovagović. Ovo su samo neka – ali svako od njih je priča za sebe:. Mijo Lončarić – 1999., Plaketa „Matija Petar Katančić“ Jedan od najuglednijih hrvatskih dijalektologa, poznavatelj kajkavice, dobitnik Nagrade J. J. Strossmayer i Medalje Franz Miklošič. Rođen u Reki kod Koprivnice, ali svojim znanstvenim radom usko vezan i za Valpovo. Primjer da Grad nagrađuje i one koji nisu rođeni u Valpovu, ali s"
+    },
+    {
+      "naslov": "UZ DAN GRADA VALPOVA: 28. Šahovski turnir „Čarobni prsten“",
+      "objavljeno": "2026-12-03",
+      "vrijedi_do": "2026-12-06",
+      "link": "https://valpovstina.info/2026/12/03/uz-dan-grada-valpova-28-sahovski-turnir-carobni-prsten/",
+      "tekst": "VALPOVO Šahovski klub Hrvatska čitaonica Valpovo organizira, u okviru obilježavanja Dana grada Valpova, 28. ženski šahovski turnir “Čarobni prsten” – otvoreno pojedinačno žensko prvenstvo Osječko-baranjske županije.. Riječ je o najstarijem ženskom šahovskom turniru u Hrvatskoj i događaju od značajne šahovske važnosti i vrijednosti.. Uz Čarobni prsten, u isto vrijeme i na istom mjestu, održat će se i pozivni 22. kadetski turnir “Iovallium”. Tijekom vikenda održat će se i turnir nada “Naša djeca” te brzopotezni turnir “Gens una sumus”.. Turniri će se igrati od 4. prosinca do 6. prosinca 2026. 4.12. od 15,00 do 20,00; 5.12. od 09,00 do 18,00; 6.12. od 09,00 do 13,30 u Valpovu.. Svečano otvorenje bit će 4. prosinca 2026. u 15,00 sati (petak), a zatvaranje turnira 6. prosinca 2026. oko 13,30 sati.."
+    },
+    {
+      "naslov": "Obavijest o privremenom zatvaranju ceste",
+      "objavljeno": "2026-12-03",
+      "vrijedi_do": "2026-12-19",
+      "link": "https://valpovstina.info/2026/12/03/obavijest-o-privremenom-zatvaranju-ceste-4/",
+      "tekst": "VALPOVO Grad Valpovo obavještava o privremenom zatvaranju dijela ceste u Valpovu.. U subotu, 19. prosinca 2026. godine, u vremenu od 10:00 do 14:00 sati, privremeno će biti zatvoren dio ceste kod tržnice AGROPARK u ulici Vijenac Hrvatske Republike, i to u dionici od Osječke ulice do križanja cesta u Vijencu Hrvatske Republike kod kućnog broja 7.."
+    },
+    {
       "naslov": "S NAMA U KINO BESPLATNO: Raspored filmskih predstava",
       "objavljeno": "2026-12-02",
       "vrijedi_do": "2026-12-06",
       "link": "https://valpovstina.info/2026/12/02/s-nama-u-kino-besplatno-raspored-filmskih-predstava-13/",
-      "tekst": "VALPOVO Kino korner Centra za kulturu Matija Petar Katančić u Valpovu, našim vjernim čitateljima i ove će kino sezone poklanjati po tri besplatne ulaznice za kino predstavu.. Da biste postali dobitnikom besplatne ulaznice, potrebno je popuniti prijavu i imati malo sreće, jer imena dobitnika se izvlače programom Random.org.. RASPORED PRIKAZIVANJA FILMOVA ZA VIKEND 4.-6. PROSINCA. U PETAK, 4. PROSINCA KINO NE RADI!. Subota i nedjelja u 16:00 sati. „Hexe: Kraljevstvo čarolije“. Žanr: Animirani, SINKRONIZIRANO!. U kinima od: 26.11.2026.. Trajanje: 110 minuta. Uloge : Pero Juričić, Amanda Prenkaj, Frano Mašković. Sadržaj: Prorečeno je da će obična djevojka postati izuzetna vještica i spasiti svijet čarolije od zla! Upoznajte Billie, živahnu i nekonvencionalnu tinejdžericu, koja iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih slučajno oslobodi, njezin se život nepovratno mijenja te se, sa svojom opreznom mamom Alice, otiskuje na nezaboravno putovanje iz mirnoga predgrađa u Hexe – tajanstveno kraljevstvo vještica ispunjeno čarolijama, neobičnim bićima, ali i opasnostima. Hoće li Billie naučiti kontrolirati svoje moći i otkriti koje sve tajne skriva ovo začarano kraljevstvo? Spakirajte maštu i krenite na čarobno putovanje!. Subota i nedjelja u 19:00 sati. Iznad ponora. Žanr: Akcijski Triler. U kinima od: 03.12.2026.. Trajanje: 87 min. Uloge: Idris Elba, Hero Fiennes Tiffin, Caitlin FitzGerald. Sadržaj: Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje zarobljeno u olupini. Dok kisika ubrzano ponestaje, a nada u spas iščezava, prisiljeni su donijeti nezamislivu odluku: tko će riskirati sve i pokušati doprijeti do površine, a tko će ostati na dubini?. Važna obavijest prijaviteljima:. Uvažavamo samo jednu prijavu po prijavitelju. Dakle, nije potrebno višekratno prijavljivanje, dapače, sve prijavitelje koji se budu prijavljivali više puta, diskvalificirat ćemo.. Prijava za besplatne ulaznice: klik. Ulaznice po cijeni od 3,50 EUR za predstave u 16:00 sati (2D i 3D) te 3,50 EUR za večernje predstave (3D predstave 4,00 EUR) u prodaji na blagajnama kina jedan sat prije početka svake predstave. Radno vrijeme blagajni kina je petak, subota i nedjelja od 15:00-20:00 sati."
+      "tekst": "VALPOVO Kino korner Centra za kulturu Matija Petar Katančić u Valpovu, našim vjernim čitateljima i ove će kino sezone poklanjati po tri besplatne ulaznice za kino predstavu.. Da biste postali dobitnikom besplatne ulaznice, potrebno je popuniti prijavu i imati malo sreće, jer imena dobitnika se izvlače programom Random.org.. RASPORED PRIKAZIVANJA FILMOVA ZA VIKEND 4.-6. PROSINCA. U PETAK, 4. PROSINCA KINO NE RADI!. Subota i nedjelja u 16:00 sati. „Hexe: Kraljevstvo čarolije“. Žanr: Animirani, SINKRONIZIRANO!. U kinima od: 26.11.2026.. Trajanje: 110 minuta. Uloge : Pero Juričić, Amanda Prenkaj, Frano Mašković. Sadržaj: Prorečeno je da će obična djevojka postati izuzetna vještica i spasiti svijet čarolije od zla! Upoznajte Billie, živahnu i nekonvencionalnu tinejdžericu, koja iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih slučajno oslobodi, njezin se život nepovratno mijenja te se, sa svojom opreznom mamom Alice, otiskuje na nezaboravno putovanje iz mirnoga predgrađa u Hexe – tajanstveno kraljevstvo vještica ispunjeno čarolijama, neobičnim bićima, ali i opasnostima. Hoće li Billie naučiti kontrolirati svoje moći i otkriti koje sve tajne skriva ovo začarano kraljevstvo? Spakirajte maštu i krenite na čarobno putovanje!. Subota i nedjelja u 19:00 sati. Iznad ponora. Žanr: Akcijski Triler. U kinima od: 03.12.2026.. Trajanje: 87 min. Uloge: Idris Elba, Hero Fiennes Tiffin, Caitlin FitzGerald. Sadržaj: Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje zarobljeno u olupini. Dok kisika ubrzano ponestaje, a nada u spas iščezava, prisiljeni su donijeti nezamislivu odluku: tko će riskirati sve i pokušati doprijeti do površine, a tko će ostati na dubini?. Važna obavijest prijaviteljima:. Uvažavamo samo jednu prijavu po prijavitelju. Dakle, nije potrebno višekratno prijavljivanje, dapače, sve prijavitelje koji se budu prijavljivali više puta, diskvalificirat ćemo.. Prijava za besplatne ulaznice: klik. Dobitnici besplatnih ulaznica su:. Lidija Modrić. Ajna Trakić. Ivan Brezovac. Sve prijave Ivan Brezovac Modrić Domagoj Lidija Modrić Asja Trakić Ajna Trakić Almin Trakić Ulaznice po cijeni od 3,50 EUR za predstave u 16:00 sati (2D i 3D) te 3,50 EUR za večernje predstave (3D predstave 4,00 EUR) u "
     },
     {
       "naslov": "Obavijest o akcijama dobrovoljnog darivanja krvi",
