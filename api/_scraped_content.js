@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-04 14:33 UTC
+// Zadnje skrapanje: 2026-12-05 15:24 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,15 +9,23 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-04T14:33:31.412Z",
+    "zadnje_azuriranje": "2026-12-05T15:24:45.349Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
       "https://zupavalpo.wixsite.com/zupa-valpovo"
     ],
-    "broj_dogadanja": 15
+    "broj_dogadanja": 14
   },
   "novosti_tz": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – KUGLICE DOBRIH ŽELJA",
+      "datum": "pro 04, 2026",
+      "datum_iso": "2026-12-04",
+      "kratki_opis": "U sklopu ovogodišnjeg Adventa u Valpovu, Udruga Liga protiv raka Valpovštine, u suradnji s Turističkom zajednicom Grada Valpova te Osnovnom školom i Srednjom školom ...",
+      "link": "https://tz.valpovo.hr/2026/12/04/advent-u-valpovu-2026-kuglice-dobrih-zelja/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-kuglice-dobrih-zelja-01.jpg"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – VEČER KLASIČNE GLAZBE",
       "datum": "pro 03, 2026",
@@ -89,17 +97,15 @@ export const scrapedContent = {
       "kratki_opis": "Pozivamo vas na premijeru dokumentarnog filma o Vukovarskoj ratnoj bolnici 1991. godine „SRCE VUKOVARA“ Vrijeme: Nedjelja, 15.11.2026. u 19 sati Mjesto: Centar kulture „Matija ...",
       "link": "https://tz.valpovo.hr/2026/11/09/premijera-dokumentarnog-filma-srce-vukovara/",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/11/srce-vukovara-plakat.jpg"
-    },
-    {
-      "naslov": "TURISTIČKOJ ZAJEDNICI GRADA VALPOVA ODOBRENA SREDSTVA ZA SADNJU 13 SADNICA STABALA U OKVIRU PROJEKTA „HRVATSKA PRIRODNO ",
-      "datum": "lis 30, 2026",
-      "datum_iso": "2026-10-30",
-      "kratki_opis": "U okviru Projekta poticanja razvoja održivog turizma „Hrvatska prirodno tvoja“, koji provodi Hrvatska turistička zajednica, Turistička zajednica Grada Valpova i ove je godine sudjelovala ...",
-      "link": "https://tz.valpovo.hr/2026/10/30/turistickoj-zajednici-grada-valpova-odobrena-sredstva-za-sadnju-13-sadnica-stabala-u-okviru-projekta-hrvatska-prirodno-tvoja/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/10/867176489_1130849892667237_6989820430562475406_n-sadnja-sadnica-hrvatska-prirodna-tvoja-tz-valpovo.jpg"
     }
   ],
   "novosti_grad": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – KUGLICE DOBRIH ŽELJA",
+      "datum": "04. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/04/advent-u-valpovu-2026-kuglice-dobrih-zelja/"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – VEČER KLASIČNE GLAZBE",
       "datum": "03. 12. 2026.",
@@ -135,12 +141,6 @@ export const scrapedContent = {
       "datum": "29. 11. 2026.",
       "kratki_opis": "",
       "link": "https://valpovo.hr/2026/11/29/advent-u-valpovu-2026-zapaljena-prva-svijeca-u-adventskom-vijencu/"
-    },
-    {
-      "naslov": "ZAPOČEO ADVENT U VALPOVU 2026.",
-      "datum": "29. 11. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/11/29/zapoceo-advent-u-valpovu-2026/"
     }
   ],
   "manifestacije_aktualne": [
@@ -237,17 +237,6 @@ export const scrapedContent = {
     }
   ],
   "dogadanja": [
-    {
-      "naziv": "31. FIŠIJADA U NARDU OKUPILA BROJNE EKIPE I POSJETITELJE",
-      "datum_od": "2026-08-29",
-      "datum_do": "2026-08-29",
-      "datum_tekst": "29. kolovoza 2026",
-      "vrijeme": "",
-      "opis": "U organizaciji Turističke zajednice Grada Valpova, Grada Valpova te u suradnji s Udrugom „Labov“ Nard, KUD-om „Kolo“ Nard, DVD-om Nard, Pikado klubom „Drava“ Nard i LD-om „Prepelica“ Šag-Nard, u subotu 29. kolovoza 2026. godine održana je 31. Fišijada u Nardu,",
-      "link": "https://tz.valpovo.hr/2026/08/31/31-fisijada-u-nardu-okupila-brojne-ekipe-i-posjetitelje/",
-      "izvor": "tz.valpovo.hr",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/08/3B9A0286-31-fisijada-u-nardu-2026.jpg"
-    },
     {
       "naziv": "KINO POD ZVIJEZDAMA 2026. U VALPOVU",
       "datum_od": "2026-09-04",
@@ -518,6 +507,34 @@ export const scrapedContent = {
   ],
   "valpovstina": [
     {
+      "naslov": "ADVENT U VALPOVU 2026.: Održan 8. Memorijal Stjepana Džebića",
+      "objavljeno": "2026-12-05",
+      "vrijedi_do": "2026-12-18",
+      "link": "https://valpovstina.info/2026/12/05/advent-u-valpovu-2026-odrzan-8-memorijal-stjepana-dzebica/",
+      "tekst": "VALPOVO – Sinoć je u valpovačkom Centru kulture „Matija Petar Katančić“, u sklopu obilježavanja Dana Grada Valpova, održan 8. Memorijal Stjepana Džebića , dugogodišnjeg kapelnika Puhačkog orkestra DVD-a Valpovo.. Koncert pod nazivom „Kapelniče, hvala ti za sve“ okupio je domaćine – Puhački orkestar DVD-a Valpovo – i drage goste, Osječki puhački orkestar , koji su sinoć nastupili zajedno s njima.. U ime domaćina publiku je pozdravio voditelj, a posebno su pozdravljeni članovi obitelji Stjepana Džebića, gosti iz Osijeka, te svi nazočni.. U ime Grada s publikom je bio ravnatelj Ustanove za kulturne djelatnosti „Ante Evetović Miroljub“ Zvonko Barišić , koji su se obratili s nekoliko riječi.. Gosti iz Osijeka otvorili večer. Na početku koncerta predstavili su se gosti iz Osječkog puhačkog orkestra, koji često surađuje s valpovačkim puhačima, a Osječane je predvodila dirigentica Anđela Ćaćić. Osječki puhački orkestar osnovan je 22. rujna 2019. godine kao jedini puhački orkestar u gradu Osijeku i jedan od najmlađih takvih sastava u Republici Hrvatskoj. Udruga okuplja tridesetak aktivnih glazbenika različitih generacija – učenike glazbenih škola, studente, profesore i glazbene entuzijaste iz Osijeka i okolice – s ciljem poticanja, razvoja i popularizacije amaterske puhačke glazbe.. Unatoč kratkom razdoblju djelovanja, orkestar bilježi zapažene nastupe diljem Hrvatske.. Mlade nade Valpova. Uslijedio je nastup mladih nada Valpovačkih puhača na koje su jako ponosni, jer već sviraju u orkestru ili sviraju u malom orkestru te se pripremaju ući u veliki orkestar koji postoji već 136 godina. Posebna zahvala ide i Glazbenoj školi pri OŠ M. P. Katančića, Valpovo, koja kroz sustav redovite nastave poučava mlade glazbenike koji kasnije sviraju i u puhačkom orkestru.. Za koncert su izdvojene dvije mlade glazbenice – Nera Torjanac , klarinetistica iz orkestra, i Iva Perak , koje već godinama postižu izvanredne rezultate na regionalnim, državnim i međunarodnim natjecanjima, od kojih su najznačajnije prve nagrade na natjecanju u Budimpešti i Beču.. Najnoviji uspjeh postigle su prošli mjesec na regionalnom natjecanju u Opatiji gdje su osvojile prvu nagradu i drugo mjesto te su prošle na državno natjecanje koje će se održati 18. prosinca. U nastavku koncerta, uz Puhački orkestar DVD-a, pjesmu „Valpovo“ otpjevala je mlada valpovačka pjevačka nada Vita Jugović. Glazbu i tekst pjesme napisao je dirigent Dalibor Košutić, a ovom pjesmom, posvećenom našem lijepom"
+    },
+    {
+      "naslov": "BUDUĆNOST SE STVARA U VALPOVU! Osnovnoškolci uz umjetnu inteligenciju, znanost i kreativnost ruše granice tradicionalne nastave!",
+      "objavljeno": "2026-12-05",
+      "vrijedi_do": "2026-12-31",
+      "link": "https://valpovstina.info/2026/12/05/buducnost-se-stvara-u-valpovu-osnovnoskolci-uz-umjetnu-inteligenciju-znanost-i-kreativnost-ruse-granice-tradicionalne-nastave/",
+      "tekst": "Učenici Osnovne škole Matije Petra Katančića Valpovo uključili su se u aktivnosti međunarodnog projekta STEAMbrace, vrijednog gotovo 2,9 milijuna eura, koji donosi inovativne pristupe obrazovanju generacija budućnosti.. Kako umjetnu inteligenciju pretvoriti u saveznika u učenju? Kako povezati znanost, tehnologiju i umjetnost te običnu učionicu pretvoriti u prostor kreativnosti, istraživanja i inovacija? Odgovore na ova pitanja učenici valpovačke osnovne škole otkrivali su sudjelovanjem u aktivnostima međunarodnog europskog projekta STEAMbrace- međunarodni projekt financiran sredstvima Europske unije u okviru programa Obzor Europa (Horizon Europe), koji se provodi od 1. siječnja 2024. do 31. prosinca 2026. godine. Projekt okuplja deset partnerskih organizacija iz pet europskih zemalja – Španjolske, Portugala, Švedske, Rumunjske i Hrvatske, među kojima je i Ekonomski fakultet Sveučilišta u Zagrebu. Temeljna je ideja projekta povezivanje znanosti, tehnologije, inženjerstva, umjetnosti i matematike, odnosno STEAM područja, s ciljem razvoja suvremenog, kreativnog, održivog i uključivog obrazovanja. Poseban naglasak stavljen je na smanjivanje rodne neravnoteže u STEM područjima, poticanje interesa djevojčica i djevojaka za znanstvena i tehnološka zanimanja te stvaranje jednakih obrazovnih mogućnosti. Projekt pridonosi i razvoju europske mreže STEAM obrazovanja – STEAM Alliance for Europe, koja povezuje obrazovne, znanstvene i druge relevantne institucije u stvaranju inovativnih obrazovnih pristupa. Uključivanje valpovačke osnovne škole u aktivnosti ove međunarodne inicijative predstavlja vrijedan iskorak u povezivanju lokalne obrazovne zajednice s europskim obrazovnim prostorom. Učiteljice Valentina Škorvaga i Božana Mijatov, uz potporu ravnateljice Sanje Birović , zajednički su provele edukativnu radionicu „Shematizirano”, pripremljenu u okviru projekta, približavajući učenicima mogućnosti interdisciplinarnog učenja, kreativnog izražavanja i primjene suvremenih tehnologija.. Radionica „Shematizirano” bila je usmjerena na primjenu umjetne inteligencije i suvremenih digitalnih alata u organizaciji, sistematizaciji i vizualizaciji znanja, uz poseban naglasak na razvoj viših kognitivnih sposobnosti darovitih učenika. Učenici su istraživali mogućnosti umjetne inteligencije, oblikovali precizne upite, analizirali dobivene informacije te ih pretvarali u pregledne digitalne umne mape. Naglasak nije bio samo na korištenju tehnologije, nego i na razumijevanju njezini"
+    },
+    {
+      "naslov": "5.prosinca – Međunarodni dan volontera",
+      "objavljeno": "2026-12-05",
+      "vrijedi_do": "2026-12-05",
+      "link": "https://valpovstina.info/2026/12/05/5-prosinca-medunarodni-dan-volontera/",
+      "tekst": "VALPOVŠTINA Postoje ljudi koji svoje vrijeme poklanjaju drugima, koji ne čekaju da ih netko zamoli za pomoć i koji svojim djelima svakodnevno pokazuju koliko malo treba da bismo nekome uljepšali dan, vratili osmijeh ili pružili osjećaj da nije sam.. Danas želimo reći jedno veliko HVALA svim našim volonterkama i volonterima. Hvala vam za svaki izdvojeni sat, svaku pruženu ruku, svaki osmijeh, dobru ideju, nesebičnost i srce koje unosite u sve što radite. Vi ste oni zbog kojih solidarnost nije samo riječ, nego nešto što se živi.. Posebno smo ponosni na naše mlade volontere. Na njihovu energiju, entuzijazam, otvorenost, spremnost da uče, mijenjaju stvari i budu tu jedni za druge. Gledajući ih kako rastu, stvaraju, pomažu i pokreću druge, ne možemo se ne zapitati kakva nas budućnost čeka.. Ako su ovo mladi na kojima svijet ostaje – mi smo zaista sretni ljudi!. Sretan Međunarodni dan volontera!."
+    },
+    {
+      "naslov": "MARKO GLAVICA NA SVEČANOM BOŽIĆNOM KONCERTU: Europska 3 baritona u osječkoj Konkatedrali",
+      "objavljeno": "2026-12-04",
+      "vrijedi_do": "2026-12-15",
+      "link": "https://valpovstina.info/2026/12/04/marko-glavica-na-svecanom-bozicnom-koncertu-europska-3-baritona-u-osjeckoj-konkatedrali/",
+      "tekst": "OSIJEK/VALPOVO – Valpovo će imati svog predstavnika na jednom od najljepših adventskih koncerata u Slavoniji.. Međunarodni operni trio EUROPSKA 3 BARITONA održat će svečani božićni koncert u utorak, 15. prosinca 2026. u 20 sati u Konkatedrali sv. Petra i Pavla u Osijeku. A uz tri baritona – na gitari će ih pratiti naš Marko Glavica, voditelj Music Art Incubatora u Valpovu. Uz osnivača projekta, prvaka osječke Opere Dalibora Hanzaleka , pred domaću publiku stižu češki bariton Robin Červinek i poljski solist Dariusz Perczak. Glazbena pratnja će im biti Marko Glavica – gitara i Igor Valeri – orgulje i klavijature.. Marko Glavica je Valpovčanima dobro poznat kao voditelj Music Art Incubatora u Valpovu – mjesta gdje mladi glazbenici uče, vježbaju i rastu. Sada će ga publika moći čuti u potpuno drugačijem, svečanom ambijentu – u Konkatedrali, uz tri europska baritona.. To je još jedna potvrda koliko Valpovo ima glazbenika koji ravnopravno staju uz bok velikim europskim imenima.. Nakon ljetnog nastupa na Osječkom ljetu kulture, trio u adventskom izdanju spaja tradicionalne hrvatske i klasične božićne pjesme sa sakralnim pjesmama i prelijepim svjetskim evergreenima poput Caruso od L. Dalle i Vivo per lei. „Konkatedrala ima specifičnu akustiku i težinu koja traži drugačiji pristup od kazališne pozornice ili ljetnog nastupa na otvorenom. Nakon odličnog prijema na Osječkom ljetu kulture, željeli smo Osječanima u prosincu ponuditi večer u kojoj se domaća publika može opustiti uz poznate melodije, božićni ugođaj i tri različita baritonska temperamenta iz triju europskih tradicija“, poručio je uoči koncerta Dalibor Hanzalek.. Sva trojica solista imaju bogate međunarodne karijere na europskim opernim pozornicama – Beč, Prag, Varšava, Graz, Trst, Budimpešta, Tokyo – a zajednički su projekt u proteklih godinu dana predstavili od Opatije i Zadra do Slavonije.. Ulaznice: 25 EUR – u prodaji online (Koncert.hr; Eventim.hr) i fizički u Osijeku na prodajnim mjestima Eventima. Europska 3 Baritona i Valpovština info vas vode na koncert beslatno!. Organizator koncerta daruje dvije besplatne ulaznice sretnom dobitniku kojeg odabiremo računalno.. Ako želite besplatno otići na koncert i nekoga povesti sa sobom, JEDNOSTAVO SE PRIJAVITE !. PRIJAVE ZA BESPLATNE ULAZNICE – KLIK!. Sretnog dobitnika izabrat ćemo na Dan Grada Valpova, 8. prosinca u 12 sati!."
+    },
+    {
       "naslov": "VIŠE OD TRI DESETLJEĆA JAVNIH PRIZNANJA GRADA VALPOVA: Od 1995. do danas – priča o ljudima koji su gradili Valpovo",
       "objavljeno": "2026-12-04",
       "vrijedi_do": "2026-12-08",
@@ -553,13 +570,6 @@ export const scrapedContent = {
       "tekst": "VALPOVŠTINA Gradsko društvo Crvenog križa Valpovo i Klinički zavod za transfuzijsku medicinu KBC Osijek organiziraju redovite akcije dobrovoljnog darivanja krvi.. Akcije će se održati u :. Ponedjeljak, 7.12.2026.. Crveni križ Valpovo (Prilaz Crvenom križu Valpovu 2, Valpovo), od 12:00 do 16:00 sati. Osnovna škola Ladimirevci (Đuke Maričića – Munje 21, Ladimirevci), od 18:00 do 20:00 sati. Krv je jedinstveni lijek koji se ne može proizvesti ni na jedan drugi, umjetan način. Darivanjem krvi postajete član jedne velike obitelji koju prate načela dobrovoljnosti, solidarnosti, besplatnosti i anonimnosti. Darivatelj krvi je karika koja veže bolesnika sa zajednicom i putu k ozdravljenju.. Pozivaju se svi ljudi potaknuti plemenitošću da odvoje petnaest minuta i spase do tri života!. Zahvaljujemo se svim učestalim darivateljima krvi kojima je darivanje krvi već tradicija i način života te pozivamo sve one koji još nisu pošli ovim putem da se ohrabre i daruju ono najvrijednije – svoju krv!."
     },
     {
-      "naslov": "IZLOŽBA FOTOGRAFIJA: Kad svjetlo promijeni priču",
-      "objavljeno": "2026-11-30",
-      "vrijedi_do": "2026-12-04",
-      "link": "https://valpovstina.info/2026/11/30/izlozba-fotografija-kad-svjetlo-promijeni-pricu/",
-      "tekst": "VALPOVO Gradska knjižnica i čitaonica Valpovo u suradnji s Fotoklubom Valpovo poziva sve ljubitelje fotografije, umjetnosti i neobičnih vizualnih doživljaja na izložbu fotografija „Kad svjetlo promijeni priču – IC”.. Izložbu ćemo otvoriti u petak, 4. prosinca 2026. godine , s početkom u 18 sati u prostorima Gradske knjižnice i čitaonice Valpovo, poručuju organizatori.. Ono što ljudsko oko ne vidi!. Izložba donosi drukčiji pogled na svijet koji nas okružuje, otkrivajući ljepotu prizora skrivenih izvan granica ljudskog vida. U središtu izložbe nalazi se infracrvena (IC) fotografija, posebna fotografska tehnika koja bilježi dio svjetlosnog spektra nevidljiv ljudskom oku.. Kroz infracrvenu fotografiju poznati prizori dobivaju sasvim novo lice. Zelene krošnje poprimaju bijele, ružičaste ili zlatne tonove, nebo postaje duboko i dramatično, a obični krajolici pretvaraju se u gotovo nestvarne prizore. Iako djeluju kao slike nekog drugog svijeta, riječ je o stvarnim mjestima i prizorima zabilježenima na poseban način.. Infracrvena fotografija otvara prostor za istraživanje odnosa između stvarnosti i naše percepcije. Podsjeća nas da ono što vidimo nije nužno sve što postoji te da se poznato može otkriti u sasvim novom svjetlu. Upravo je ta ideja bila nadahnuće za naziv izložbe „Kad svjetlo promijeni priču”.. Posjetitelji će imati priliku vidjeti kako prirodni krajolici, arhitektura i svakodnevni motivi dobivaju novu vizualnu dimenziju. Drveće, rijeke, oblaci i građevine prikazani su u neočekivanim odnosima boja, svjetla i sjene, stvarajući fotografije koje istodobno djeluju poznato i neobično.. U čemu je posebnost?. Iza svakog kadra stoje fotografsko istraživanje, promišljanje kompozicije i potraga za svjetlom koje običan prizor pretvara u poseban doživljaj. Infracrvena fotografija tako spaja tehničko znanje i umjetničku slobodu, a njezina posebnost nije samo u neobičnim tonovima, nego i u emocijama koje izaziva. Ponekad djeluje mirno i sanjivo, a ponekad snažno, dramatično i tajanstveno.. Izložbom Fotoklub Valpovo želi publici približiti jednu od zanimljivijih mogućnosti kreativnog fotografskog izražavanja te potaknuti znatiželju, maštu i drukčije promišljanje o fotografiji kao umjetničkom mediju.. U svijetu prepunom slika, infracrvena fotografija poziva nas da ponovno naučimo gledati – da u poznatom pronađemo neobično, u svakodnevnom čudesno, a u svjetlu novu priču.."
-    },
-    {
       "naslov": "Započinje devetnica Bezgrešnom začeću BDM",
       "objavljeno": "2026-11-28",
       "vrijedi_do": "2026-12-16",
@@ -574,13 +584,6 @@ export const scrapedContent = {
       "tekst": "VALPOVO U skladu s tradicijom danas prijepodne započela je valpovačka zimska čarolija.. Petu godinu zaredom okupili su se grafiteri koji će svojim entuzijazmom, talentom i bojama oslikati božićne motive koji će upotpuniti stilizirano seoce na središnjem valpovačkom trgu u danima adventa. Šteta što je vrijeme u skladu s godišnjim dobom pa ne pruža ugodnije okruženje za rad i šetnju na otvorenom, a svejedno, ako uhvatite vremena prošećite malo do trga da im date podršku.. Kako nas je izvijestio organizator, u ekipi je osam veličanstvenih:. Alen Miler (Mr.P), Kutina, Vedran Bjelobradić (Rebus), Osijek, Marko Janković (Blaze) Zagreb, Matija Vnučec (Matek), Garešnica, Nenad Krahulec (Skel) Osijek, Srđan Toth (Moler) Osijek, Tomislav Moravek (Mor), Valpovo i Davor Šokac (Sedam), Valpovo, a za glazbu je zadužen MEFA iz Udruge REVOLUTION.. Bit će to skladna završnica uređenja središta grada za kalendarski kraj godine kojeg uz iščekivanje Božića i Nove godine zaokružuje i Dan grada 8. prosinca.. Pripreme su započele već prije nekoliko dana pa je pred župnom crkvom niknuo stilizirani adventski vijenac u kojem će večeras biti zapaljena prva svijeća – svijeća NADE, a cijelom dužinom trga brojni svijetleći ukrasi koji će večeras bljesnuti punim sjajem.."
     },
     {
-      "naslov": "Započelo modelarstvo u OŠ Valpovo",
-      "objavljeno": "2026-11-27",
-      "vrijedi_do": "2026-12-04",
-      "link": "https://valpovstina.info/2026/11/27/zapocelo-modelarstvo-u-os-valpovo/",
-      "tekst": "VALPOVO I ove godine s velikim se uspjehom provodi program modelarstva u osnovnim školama na području Valpovštine.. Ovogodišnje modelarstvo zajednički su organizirali Centar tehničke kulture Valpovo–Belišće te predani nastavnici tehničke kulture Biljana Pantoš, Ivo Grgić i Velimir Kunzinam.. Zadatak svakog učenika bio je izraditi vlastiti tehnički model od kvalitetne šperploče debljine tri milimetra. Na samom početku radionice svaki je polaznik dobio svoj tehnički nacrt koji je trebalo pažljivo proučiti. Prvi praktični korak bio je precizno izrezivanje pojedinih dijelova modela na sigurnom Unimat stroju.. Rad na strojevima učenicima je pružio dragocjeno iskustvo i upoznao ih s osnovama moderne obrade materijala. Nakon uspješno obavljene strojne obrade slijedio je nešto zahtjevniji i strpljiviji dio posla koji je uključivao ručni rad. Učenici su morali pažljivo brusiti rubove svih izrezanih dijelova koristeći brusne daščice i razne rašpe. U ovoj fazi naglasak je bio na uklanjanju svih sitnih nepravilnosti i temeljitoj pripremi elemenata za završno sastavljanje. U posljednjoj, ujedno i najuzbudljivijoj fazi, svaki je učenik samostalno montirao i spajao svoj model u funkcionalnu cjelinu.. Učenicima su tijekom cijelog procesa izrade nesebično pomagali iskusni mentori Marijan Antolović i Dragan Francuz. Njihovo bogato znanje i stručno vodstvo značajno su doprinijeli visokoj kvaliteti svih izvedenih učeničkih modela. Ovogodišnji ciklus modelarstva započeo je u Osnovnoj školi „Ivana Kukuljevića“ u Belišću te u područnoj osnovnoj školi u Veliškovcima. Program je na tim lokacijama privukao iznimno velik broj zainteresiranih sudionika u radionicama koje su se održavale tijekom veljače i ožujka. U tom je razdoblju u kreativnom radu sudjelovalo čak 193 učenika iz ukupno trinaest razrednih odjela, od petog do osmog razreda.. Modelarstvo u Osnovnoj školi „Matije Petra Katančića“ u Valpovu započelo je 23. studenoga i trajat će sve do 4. prosinca 2026. godine. Već u prvom tjednu provođenja ovaj je zanimljivi program uspješno odrađen u šest razrednih odjela, također od petog do osmog razreda. U tim valpovačkim radionicama svoje je vještine i kreativnost već pokazalo ukupno 107 vrijednih učenika. Svi oni s velikim su entuzijazmom prihvatili izazov i uspješno savladali sve korake izrade svojih modela. Sljedeći tjedan modelarstvo će se prema planu nastaviti i u preostalim razrednim odjelima valpovačke škole. Očekuje se da će i nadolazeći dani donijeti jednako velik odazi"
-    },
-    {
       "naslov": "Mobilna ambulanta na području Grada Valpova – prosinac 2026.",
       "objavljeno": "2026-11-27",
       "vrijedi_do": "2026-12-29",
@@ -593,13 +596,6 @@ export const scrapedContent = {
       "vrijedi_do": "2026-12-19",
       "link": "https://valpovstina.info/2026/11/26/prijave-za-bozicni-sajam/",
       "tekst": "VALPOVO U sklopu manifestacije „Advent u Valpovu 2026.“ Valpovački poduzetnički centar u suradnji s Gradom Valpovom i Turističkom zajednicom organizira Božićni sajam koji će se održati u subotu, 19. prosinca u Agroparku.. Svi zainteresirani se mogu prijaviti ma broj telefona 099 162 4947 ili na mail adresu martina.skelac@vpc.hr. Zakup štandova provodit će se sukladno Odluci o određivanju cijena Agroparka.."
-    },
-    {
-      "naslov": "Obavijest o akcijama dobrovoljnog darivanja krvi",
-      "objavljeno": "2026-11-26",
-      "vrijedi_do": "2026-12-04",
-      "link": "https://valpovstina.info/2026/11/26/obavijest-o-akcijama-dobrovoljnog-darivanja-krvi-2/",
-      "tekst": "VALPOVŠTINA Gradsko društvo Crvenog križa Valpovo i Klinički zavod za transfuzijsku medicinu KBC Osijek organiziraju redovite akcije dobrovoljnog darivanja krvi.. Akcije će se održati u :. Petak, 4. prosinca 2026. godine. Dobrovoljno vatrogasno društvo Belišće (Željeznička ul. 11, Belišće), od 10:00 do 15:00 sati. Lječilište Bizovačke toplice (Sunčana ul. 39, Bizovac ), od 16:30 do 18:00 sati. Krv je jedinstveni lijek koji se ne može proizvesti ni na jedan drugi, umjetan način. Darivanjem krvi postajete član jedne velike obitelji koju prate načela dobrovoljnosti, solidarnosti, besplatnosti i anonimnosti. Darivatelj krvi je karika koja veže bolesnika sa zajednicom i putu k ozdravljenju.. Pozivaju se svi ljudi potaknuti plemenitošću da odvoje petnaest minuta i spase do tri života!. Zahvaljujemo se svim učestalim darivateljima krvi kojima je darivanje krvi već tradicija i način života te pozivamo sve one koji još nisu pošli ovim putem da se ohrabre i daruju ono najvrijednije – svoju krv!."
     },
     {
       "naslov": "Obavijest o privremenom zatvaranju ceste",
