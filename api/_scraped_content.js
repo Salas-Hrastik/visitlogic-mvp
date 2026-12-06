@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-05 15:24 UTC
+// Zadnje skrapanje: 2026-12-06 15:27 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,15 +9,39 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-05T15:24:45.349Z",
+    "zadnje_azuriranje": "2026-12-06T15:27:00.733Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
       "https://zupavalpo.wixsite.com/zupa-valpovo"
     ],
-    "broj_dogadanja": 14
+    "broj_dogadanja": 13
   },
   "novosti_tz": [
+    {
+      "naslov": "ADVENT U VALPOVU: VESELJE MEĐU ADVENTSKIM KUĆICAMA I OKO NJIH",
+      "datum": "pro 06, 2026",
+      "datum_iso": "2026-12-06",
+      "kratki_opis": "Prohladna subotnja večer u stiliziranom seocetu na središnjem gradskom trgu u Valpovu i oko njega donijela je obilje radosti i zadovoljstva posjetiteljima. Nakon što ...",
+      "link": "https://tz.valpovo.hr/2026/12/06/advent-u-valpovu-veselje-medu-adventskim-kucicama-i-oko-njih/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-veselje-medu-adventskim-kucicama-01.jpg"
+    },
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – UPALJENA DRUGA ADVENTSKA SVIJEĆA",
+      "datum": "pro 06, 2026",
+      "datum_iso": "2026-12-06",
+      "kratki_opis": "Sinoć je u sklopu Adventa u Valpovu, ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije, upaljena druga adventska svijeća – svijeća mira. Upalili su ...",
+      "link": "https://tz.valpovo.hr/2026/12/06/advent-u-valpovu-2026-upaljena-druga-adventska-svijeca/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-druga-adventska-svijeca-01.jpg"
+    },
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – ODRŽAN 8. MEMORIJAL STJEPANA DŽEBIĆA",
+      "datum": "pro 05, 2026",
+      "datum_iso": "2026-12-05",
+      "kratki_opis": "Sinoć je u Centru kulture „Matija Petar Katančić“ Valpovo, u sklopu ovogodišnjeg Adventa i obilježavanja Dana grada Valpova, održan 8. Memorijal Stjepana Džebića pod ...",
+      "link": "https://tz.valpovo.hr/2026/12/05/advent-u-valpovu-2026-odrzan-8-memorijal-stjepana-dzebica/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-memorijal-stjepana-dzebica-01.jpg"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – KUGLICE DOBRIH ŽELJA",
       "datum": "pro 04, 2026",
@@ -73,33 +97,27 @@ export const scrapedContent = {
       "kratki_opis": "ADVENT U VALPOVU 2026. (28.11.2026. – 01.01.2027.) U organizaciji Grada Valpova, Turističke zajednice Grada Valpova, Ustanove za kulturne djelatnosti „Ante Evetović Miroljub“ Valpovo i ...",
       "link": "https://tz.valpovo.hr/2026/11/17/advent-u-valpovu-2026-28-11-2026-01-01-2027/",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/11/fb-cover-advent-u-valpovu-2026-banner.jpg"
-    },
-    {
-      "naslov": "HIT KOMEDIJA: „ USPJEŠNA.HR “",
-      "datum": "stu 16, 2026",
-      "datum_iso": "2026-11-16",
-      "kratki_opis": "ODGOĐENO – predstava se zbog bolesti glumice odgađa. Novi termin bit će objavljen naknadno; sve kupljene ulaznice vrijede za novi termin. Obavijest o odgodi ...",
-      "link": "https://tz.valpovo.hr/2026/11/16/hit-komedija-uspjesna-hr/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/11/plakat-uspjesna-hr-plakat-kazaliste-moruzgva.jpg"
-    },
-    {
-      "naslov": "OKUSI SLAVONIJE I BARANJE U RESTORANU „PARK“ U VALPOVU",
-      "datum": "stu 12, 2026",
-      "datum_iso": "2026-11-12",
-      "kratki_opis": "Renomirani valpovački restoran „Park“ jedan je od restorana uvrštenih u turističko gastronomsku manifestaciju Okusi Slavonije i Baranje koja se održava od 13. do 29. ...",
-      "link": "https://tz.valpovo.hr/2026/11/12/okusi-slavonije-i-baranje-u-restoranu-park-u-valpovu/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/11/899332140_1655802199337673_1001968785403050777_n-okusi-slavonije-i-baranje-restoran-park-valpovo.jpg"
-    },
-    {
-      "naslov": "PREMIJERA DOKUMENTARNOG FILMA: „SRCE VUKOVARA“",
-      "datum": "stu 09, 2026",
-      "datum_iso": "2026-11-09",
-      "kratki_opis": "Pozivamo vas na premijeru dokumentarnog filma o Vukovarskoj ratnoj bolnici 1991. godine „SRCE VUKOVARA“ Vrijeme: Nedjelja, 15.11.2026. u 19 sati Mjesto: Centar kulture „Matija ...",
-      "link": "https://tz.valpovo.hr/2026/11/09/premijera-dokumentarnog-filma-srce-vukovara/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/11/srce-vukovara-plakat.jpg"
     }
   ],
   "novosti_grad": [
+    {
+      "naslov": "ADVENT U VALPOVU: VESELJE MEĐU ADVENTSKIM KUĆICAMA I OKO NJIH",
+      "datum": "06. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/06/advent-u-valpovu-veselje-medu-adventskim-kucicama-i-oko-njih/"
+    },
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – UPALJENA DRUGA ADVENTSKA SVIJEĆA",
+      "datum": "06. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/06/advent-u-valpovu-2026-upaljena-druga-adventska-svijeca/"
+    },
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – ODRŽAN 8. MEMORIJAL STJEPANA DŽEBIĆA",
+      "datum": "05. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/05/advent-u-valpovu-2026-odrzan-8-memorijal-stjepana-dzebica/"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – KUGLICE DOBRIH ŽELJA",
       "datum": "04. 12. 2026.",
@@ -123,24 +141,6 @@ export const scrapedContent = {
       "datum": "02. 12. 2026.",
       "kratki_opis": "Povodom održavanja Božićnog sajma i dolaska Moto mrazova, dana 19. prosinca 2026. godine, u vremenu od 10:00 do 14:00 sati, privremeno će biti zatvoren dio ceste kod tržnice AGROPARK u ulici Vijenac H",
       "link": "https://valpovo.hr/2026/12/02/obavijest-o-privremenom-zatvaranju-ceste-dana-19-prosinca-2026-godine/"
-    },
-    {
-      "naslov": "Obavijest o održavanju akcija dobrovoljnog davanja krvi",
-      "datum": "01. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/01/obavijest-o-odrzavanju-akcija-dobrovoljnog-davanja-krvi-3/"
-    },
-    {
-      "naslov": "ODGODA KAZALIŠNE PREDSTAVE „USPJEŠNA.HR“",
-      "datum": "30. 11. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/11/30/odgoda-kazalisne-predstave-uspjesna-hr/"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026: ZAPALJENA PRVA SVIJEĆA U ADVENTSKOM VIJENCU",
-      "datum": "29. 11. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/11/29/advent-u-valpovu-2026-zapaljena-prva-svijeca-u-adventskom-vijencu/"
     }
   ],
   "manifestacije_aktualne": [
@@ -238,17 +238,6 @@ export const scrapedContent = {
   ],
   "dogadanja": [
     {
-      "naziv": "KINO POD ZVIJEZDAMA 2026. U VALPOVU",
-      "datum_od": "2026-09-04",
-      "datum_do": "2026-09-04",
-      "datum_tekst": "4. rujna 2026",
-      "vrijeme": "",
-      "opis": "Gdje provesti zadnji vikend prije škole? U dobrom društvu, uz film i večer pod zvijezdama. Pridružite nam se na Kinu pod zvijezdama i provedite posljednje dane ljeta u opuštenoj atmosferi. „Čarobno drvo“ 4. rujna 2026. 19:30 sati Dvorac Prandau-Normann (ispod ",
-      "link": "https://tz.valpovo.hr/2026/09/01/kino-pod-zvijezdama-2026-u-valpovu/",
-      "izvor": "tz.valpovo.hr",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/09/carobno-drvo.jpg"
-    },
-    {
       "naziv": "CRAFT BEER FEST VALPOVO 2026. – VRAĆA SE NAJVEĆI PIVSKO-GLAZBENI VIKEND U VALPOVU!",
       "datum_od": "2026-09-11",
       "datum_do": "2026-09-12",
@@ -269,17 +258,6 @@ export const scrapedContent = {
       "link": "https://tz.valpovo.hr/2026/09/18/8-dani-matije-petra-katancica/",
       "izvor": "tz.valpovo.hr",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/09/Banner-Dani-MPK-2026.jpg"
-    },
-    {
-      "naziv": "HIT KOMEDIJA „ LJUBAF “",
-      "datum_od": "2026-09-28",
-      "datum_do": "2026-09-28",
-      "datum_tekst": "28.9.2026",
-      "vrijeme": "",
-      "opis": "Ustanova za kulturne djelatnosti „Ante Evetović Miroljub“ Valpovo i TEATAR KEREKESH Vam donose HIT KOMEDIJU: „ LJUBAF “ Vrijeme: Ponedjeljak, 28.9.2026. u 19:30 sati Mjesto: Centar kulture „Matija Petar Katančić“ Valpovo Pretprodaja ulaznica: Edukacijsko-inter",
-      "link": "https://tz.valpovo.hr/2026/09/07/hit-komedija-ljubaf/",
-      "izvor": "tz.valpovo.hr",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/09/Kerekesh_Ljubaf_Plakat.jpg"
     },
     {
       "naziv": "ŠESTA VALPOVAČKA STAZA ZDRAVLJA",
@@ -391,6 +369,17 @@ export const scrapedContent = {
       "izvor": "tz.valpovo.hr",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/11/fb-cover-advent-u-valpovu-2026-banner.jpg",
       "program": "ADVENT U VALPOVU 2026. (28.11.2026. – 01.01.2027.) U organizaciji Grada Valpova, Turističke zajednice Grada Valpova, Ustanove za kulturne djelatnosti „Ante Evetović Miroljub“ Valpovo i Valpovačkog poduzetničkog centra, od 28. studenoga 2026. do 01. siječnja 2027. godine održat će se programom bogata manifestacija „Advent u Valpovu 2026.“ Doživite valpovačku zimsku čaroliju! SUBOTA, 28.11.2026. Trg kralja Tomislava, Valpovo 10:00 sati: CHRISTMAS GRAFFITI JAM Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije 17:30 sati: PALJENJE 1. ADVENTSKE SVIJEĆE (SVIJEĆA NADE) PONEDJELJAK, 30.11.2026. Centar kulture „Matija Petar Katančić“ Valpovo 19:30 sati: PREDSTAVA: USPJEŠNA.HR – ODGOĐENO SRIJEDA, 02.12.2026. Kapelica Sv. Trojstva dvorca Prandau-Normann Valpovo 19:00 sati: KONCERT: EUROPSKI SUPUTNICI PETRICE KEREMPUHA PETAK, 04.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 19:00 sati: „KAPELNIČE, HVALA TI ZA SVE“ – SJEĆANJE NA STJEPANA DŽEBIĆA – KONCERT PUHAČKOG ORKESTRA DVD-a VALPOVO I OSJEČKOG PUHAČKOG ORKESTRA SUBOTA, 05.12.2026. Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije 17:30 sati: PALJENJE 2. ADVENTSKE SVIJEĆE (SVIJEĆA MIRA) Edukacijsko – interpretacijski centar Matije Petra Katančića, Valpovo 18:00 sati: RADIONICA „LEGO MISIJA: SV. NIKOLA TREBA POMOĆ“ („EDUKIDO“ VALPOVO) Trg kralja Tomislava, Valpovo 20:00 sati: JOVALIUS NEDJELJA, 06.12.2026. Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije, Valpovo 10:30 sati: DOLAZAK SV. NIKOLE Trg kralja Tomislava, Valpovo 17:00 sati: DJ FLEKA XMAS EDITION UTORAK, 08.12.2026. Trg kralja Tomislava, Valpovo 20:00 sati: ALLEGRO BAND OSIJEK SRIJEDA, 09.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 20:00 sati: ZLATNI DEČKI ELEKTRIČNIH NOTA GRADU VALPOVU PETAK, 11.12.2026. Edukacijsko – interpretacijski centar Matije Petra Katančića, Valpovo 18:00 sati: ADVENT ZA UMIROVLJENIKE – POSJET IZLOŽBAMA Trg kralja Tomislava, Valpovo 19:00 sati: CAPPUCCINO LIGHT BAND Gradska kavana „Katančić“ Valpovo 20:00 sati: KVIZ ZNANJA „KVIZKO“ (Od 15 do 30 godina) SUBOTA, 12.12.2026. Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije, Valpovo 17:30 sati: PALJENJE 3. ADVENTSKE SVIJEĆE (SVIJEĆA RADOSTI) Edukacijsko – interpretacijski centar Matije Petra Katančića, Valpovo 18:00 sati: RADIONICA „SJEVERNI POL“ („EDUKIDO“ VALPOVO) Trg kralja Tomislava, Valpovo 20:00 sati: GLAZBENI ODGOJ NEDJELJA, 13.12.2026. Trg kralja Tomislava, Valpovo 18:00 sati: KONCERT ZBOROVA: DJEČJI ZBOR OŠ VALPOVO, DJEČJI ZBOR & UČENICI GLAZBENE ŠKOLE M. P. KATANČIĆA VALPOVO PONEDJELJAK, 14.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 11:30 sati: PROJEKCIJA ANIMIRANOG FILMA „ZABORAVLJENI OTOK“ (Za učenike razredne nastave OŠ Valpovo) UTORAK, 15.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 17:30 sati: BOŽIĆNA AKADEMIJA DJEČJIH VRTIĆA „MAZA“ I „MOJ BAMBI“ VALPOVO SRIJEDA, 16.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 19:00 sati: BOŽIĆNI KONCERT OSNOVNE GLAZBENE ŠKOLE M.P. KATANČIĆA VALPOVO ČETVRTAK, 17.12.2026. Trg kralja Tomislava, Valpovo 10:00 sati: DJEČJI ADVENT (Animatorski program za djecu vrtićkog uzrasta) PETAK, 18.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 11:00 sati: DJEČJA BOŽIĆNA PREDSTAVA „KRALJICA BOŽIĆA“ ( za djecu od 3 do 10 godina) 19:00 sati: BOŽIĆNA PRIREDBA OSNOVNE ŠKOLE VALPOVO Trg kralja Tomislava, Valpovo 19:00 sati: I WONDER DISCO SOUL & FUNK SHOWBAND SUBOTA, 19.12.2026. Agropark, Valpovo 10:00 sati: BOŽIĆNI SAJAM – NASTUP ČUVARI NOĆI 12:00 sati: DOLAZAK MOTO MRAZOVA – MOTO KLUB 2 GRADA Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije 17:30 sati: PALJENJE 4. ADVENTSKE SVIJEĆE (SVIJEĆA LJUBAVI) Trg kralja Tomislava, Valpovo 20:00 sati: BLACKOUT BAND NEDJELJA, 20.12.2026. Trg kralja Tomislava, Valpovo 17:00 sati: BOŽIĆNI KONCERT MAI VALPOVO Centar kulture „Matija Petar Katančić“ Valpovo 20:00 sati: VALPOVAČKI TAMBURAŠKI ORKESTAR: KONCERT FILMSKE GLAZBE PONEDJELJAK, 21.12.2026. Ispred dvorca Prandau-Normann, Valpovo 18:00 sati: LAMPIONADA (Zajednica tehničke kulture Valpovo-Belišće) SRIJEDA, 23.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 20:00 sati: BOŽIĆNO – NOVOGODIŠNJI KONCERT OPERNOG ORKESTRA HNK OSIJEK ČETVRTAK, 24.12.2026. Agropark, Valpovo 11:30 sati: KUHANJE FIŠA I PODJELA GRAĐANIMA – MAJSTORI KOTLIĆA ŽELJKO TURALIJA & DIMNI SIGNALI VIKEND BAND SUBOTA, 26.12.2026. Trg kralja Tomislava, Valpovo 20:00 sati: AURA BAND NEDJELJA, 27.12.2026. Trg kralja Tomislava, Valpovo 17:00 sati: DJ FLEKA XMAS EDITION Župna crkva Bezgrešnog začeća Blažene Djevice Marije 19:30 sati: BOŽIĆNI KONCERT: HPD MATIJA PETAR KATANČIĆ Valpovo CPD MIR Belišće HPD DAVOR Slavonski Brod PONEDJELJAK, 28.12.2026. Trg kralja Tomislava, Valpovo 17:00 sati ŽIVE BOŽIĆNE JASLICE ČETVRTAK, 31.12.2026. Trg kralja Tomislava, Valpovo DOČEK NOVE 2027. GODINE UZ BONUS BAND OSIJEK NOVOGODIŠNJI VATROMET AUTOBUS DJEDA BOŽIĆNJAKA: 17:00 – 20:00h START@ ISPRED ŽUPNE CRKVE: UTORAK 08.12. SUBOTA 5.12., 12.12., 19.12., 26.12. NEDJELJA: 6.12., 13.12., 20.12., 27.12. GASTRO PONUDA ADVENTSKE KUĆICE NA TRGU! Plakat – Advent u Valpovu 2026. (PDF)"
+    },
+    {
+      "naziv": "ADVENT U VALPOVU 2026. – ODRŽAN 8. MEMORIJAL STJEPANA DŽEBIĆA",
+      "datum_od": "2026-12-18",
+      "datum_do": "2026-12-18",
+      "datum_tekst": "18. prosinca",
+      "vrijeme": "",
+      "opis": "Sinoć je u Centru kulture „Matija Petar Katančić“ Valpovo, u sklopu ovogodišnjeg Adventa i obilježavanja Dana grada Valpova, održan 8. Memorijal Stjepana Džebića pod nazivom „Kapelniče, hvala ti za sve“, posvećen dugogodišnjem kapelniku Puhačkog orkestra DVD-a",
+      "link": "https://tz.valpovo.hr/2026/12/05/advent-u-valpovu-2026-odrzan-8-memorijal-stjepana-dzebica/",
+      "izvor": "tz.valpovo.hr",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-memorijal-stjepana-dzebica-01.jpg"
     }
   ],
   "zupa": [
@@ -507,6 +496,13 @@ export const scrapedContent = {
   ],
   "valpovstina": [
     {
+      "naslov": "Mons. Antun Škvorčević, biskup požeški u miru predvodi svečanu misu na crkveni god 8. prosinca",
+      "objavljeno": "2026-12-05",
+      "vrijedi_do": "2026-12-24",
+      "link": "https://valpovstina.info/2026/12/05/mons-antun-skvorcevic-biskup-pozeski-u-miru-predvodi-svecanu-misu-na-crkveni-god-8-prosinca/",
+      "tekst": "VALPOVO Zvonko Mrak, župnik župe Bezgrešnog začeća Blažene Djevice Marije objavio je župne oglase i misao za 2. nedjelju došašća, 6. prosincaa 2026. godine.. ŽUPA BEZGREŠNOG ZAČEĆA BDM VALPOVO. ŽUPNI OGLASI. 6.prosinca 2026.. 2. nedjelja došašća – B –. Nedjeljne mise su u 8:00, 9:30 i 18:30.. Župni ured je otvoren od ponedjeljka do petka od 9:00 do 11:00 i od 17:00 do 18:00.. OTVORENA CRKVA je od 9:00 do 12:00 s dežurstvom i sat vremena prije mise.. Marijina legija ima sastanak svakog utorka u 17:00.. Laička muška m olitvena zajednica “Vojska Kristova” ima susrete svakog četvrtka u 19:30 u pastoralnom centru, a 4. četvrtka u mjesecu sudjeluje na župnom klanjanju.. Dječji župni zbor Mirjam, 1. do 8. razred, ima pjevanje petkom u 12:30.. Ministranti OŠ, 1. do 8. razred, imaju sastanak petkom u 12:30.. Župna kateheza za krizmanike je u utorak u 19:30 ili u 20:30.. Župna kateheza za prvopričesnike je utorkom u 9:00 ili 15:00.. Župna kateheza za 2. r. osnovne škole je ponedjeljkom u 15:30.. Župna kateheza 1. razred srednje škole je srijedom u 19:30.. Paljenje adventske svijeće je subotom , uoči nedjelja došašća pred župnom crkvom u Valpovu u 17:30.. Nikola dolazi u nedjelju u 10:30.. Devetnica Bezgrešnom začeću BDM je do 7. prosinca.. 12. 2026. nedjelja, u 8:00, u 9:30, predvodi vlč. Zvonko Mrak, župnik. i u 18:30 vlč. Gutenberg Sourou Hounye, župni vikar,. 12. 2026. ponedjeljak, predvodi fra Marko Neretljak, gvardijan i župnik u Belišću.. Na crkveni god u utorak, 8. prosinca svečanu misu u 17:00 predvodi mons. Antun Škvorčević, biskup požeški u miru.. Na crkveni god je misa i u 9:30 koju predvodi vlč. Gutenberg Sourou Hounye, župni vikar.. Mise zornice u župnoj crkvi u Valpovu su radnim danom, od 9. do 24. prosinca u 6:30. Ispovijed je pola sata prije zornice. Večernje mise radnim danom nema. Poslije zornice će biti ponuđen čaj i pecivo za djecu. Pozivamo sve na dolaske na zornice, a posebno djecu.. Čašćenje bl. Marije Propetog Isusa Petković s litanijama, molitvom i čašćenjem relikvija je 9. u mjesecu.. Sastanak roditelja prvopričesnika je u srijedu, 9. prosinca u 19:30.. Sastanak roditelja krizmanika je u četvrtak 10. prosinca u 19:30. Božićna ispovijed bolesnika u Šagu i Nardu je u četvrtak, 10. prosinca od 9:00.. Božićna ispovijed bolesnika, u petak, 11. prosinca, na filijalama Vinogradci od 9:00, Bocanjevci i Gorica od 10:00.. Kateheza za odrasle je (treći i četvrti) petak u mjesecu u 19:00.. Božićna ispovijed za školsku dje"
+    },
+    {
       "naslov": "ADVENT U VALPOVU 2026.: Održan 8. Memorijal Stjepana Džebića",
       "objavljeno": "2026-12-05",
       "vrijedi_do": "2026-12-18",
@@ -519,13 +515,6 @@ export const scrapedContent = {
       "vrijedi_do": "2026-12-31",
       "link": "https://valpovstina.info/2026/12/05/buducnost-se-stvara-u-valpovu-osnovnoskolci-uz-umjetnu-inteligenciju-znanost-i-kreativnost-ruse-granice-tradicionalne-nastave/",
       "tekst": "Učenici Osnovne škole Matije Petra Katančića Valpovo uključili su se u aktivnosti međunarodnog projekta STEAMbrace, vrijednog gotovo 2,9 milijuna eura, koji donosi inovativne pristupe obrazovanju generacija budućnosti.. Kako umjetnu inteligenciju pretvoriti u saveznika u učenju? Kako povezati znanost, tehnologiju i umjetnost te običnu učionicu pretvoriti u prostor kreativnosti, istraživanja i inovacija? Odgovore na ova pitanja učenici valpovačke osnovne škole otkrivali su sudjelovanjem u aktivnostima međunarodnog europskog projekta STEAMbrace- međunarodni projekt financiran sredstvima Europske unije u okviru programa Obzor Europa (Horizon Europe), koji se provodi od 1. siječnja 2024. do 31. prosinca 2026. godine. Projekt okuplja deset partnerskih organizacija iz pet europskih zemalja – Španjolske, Portugala, Švedske, Rumunjske i Hrvatske, među kojima je i Ekonomski fakultet Sveučilišta u Zagrebu. Temeljna je ideja projekta povezivanje znanosti, tehnologije, inženjerstva, umjetnosti i matematike, odnosno STEAM područja, s ciljem razvoja suvremenog, kreativnog, održivog i uključivog obrazovanja. Poseban naglasak stavljen je na smanjivanje rodne neravnoteže u STEM područjima, poticanje interesa djevojčica i djevojaka za znanstvena i tehnološka zanimanja te stvaranje jednakih obrazovnih mogućnosti. Projekt pridonosi i razvoju europske mreže STEAM obrazovanja – STEAM Alliance for Europe, koja povezuje obrazovne, znanstvene i druge relevantne institucije u stvaranju inovativnih obrazovnih pristupa. Uključivanje valpovačke osnovne škole u aktivnosti ove međunarodne inicijative predstavlja vrijedan iskorak u povezivanju lokalne obrazovne zajednice s europskim obrazovnim prostorom. Učiteljice Valentina Škorvaga i Božana Mijatov, uz potporu ravnateljice Sanje Birović , zajednički su provele edukativnu radionicu „Shematizirano”, pripremljenu u okviru projekta, približavajući učenicima mogućnosti interdisciplinarnog učenja, kreativnog izražavanja i primjene suvremenih tehnologija.. Radionica „Shematizirano” bila je usmjerena na primjenu umjetne inteligencije i suvremenih digitalnih alata u organizaciji, sistematizaciji i vizualizaciji znanja, uz poseban naglasak na razvoj viših kognitivnih sposobnosti darovitih učenika. Učenici su istraživali mogućnosti umjetne inteligencije, oblikovali precizne upite, analizirali dobivene informacije te ih pretvarali u pregledne digitalne umne mape. Naglasak nije bio samo na korištenju tehnologije, nego i na razumijevanju njezini"
-    },
-    {
-      "naslov": "5.prosinca – Međunarodni dan volontera",
-      "objavljeno": "2026-12-05",
-      "vrijedi_do": "2026-12-05",
-      "link": "https://valpovstina.info/2026/12/05/5-prosinca-medunarodni-dan-volontera/",
-      "tekst": "VALPOVŠTINA Postoje ljudi koji svoje vrijeme poklanjaju drugima, koji ne čekaju da ih netko zamoli za pomoć i koji svojim djelima svakodnevno pokazuju koliko malo treba da bismo nekome uljepšali dan, vratili osmijeh ili pružili osjećaj da nije sam.. Danas želimo reći jedno veliko HVALA svim našim volonterkama i volonterima. Hvala vam za svaki izdvojeni sat, svaku pruženu ruku, svaki osmijeh, dobru ideju, nesebičnost i srce koje unosite u sve što radite. Vi ste oni zbog kojih solidarnost nije samo riječ, nego nešto što se živi.. Posebno smo ponosni na naše mlade volontere. Na njihovu energiju, entuzijazam, otvorenost, spremnost da uče, mijenjaju stvari i budu tu jedni za druge. Gledajući ih kako rastu, stvaraju, pomažu i pokreću druge, ne možemo se ne zapitati kakva nas budućnost čeka.. Ako su ovo mladi na kojima svijet ostaje – mi smo zaista sretni ljudi!. Sretan Međunarodni dan volontera!."
     },
     {
       "naslov": "MARKO GLAVICA NA SVEČANOM BOŽIĆNOM KONCERTU: Europska 3 baritona u osječkoj Konkatedrali",
