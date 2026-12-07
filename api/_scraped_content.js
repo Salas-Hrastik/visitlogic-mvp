@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-06 15:27 UTC
+// Zadnje skrapanje: 2026-12-07 07:08 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,15 +9,23 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-06T15:27:00.733Z",
+    "zadnje_azuriranje": "2026-12-07T07:08:56.351Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
       "https://zupavalpo.wixsite.com/zupa-valpovo"
     ],
-    "broj_dogadanja": 13
+    "broj_dogadanja": 12
   },
   "novosti_tz": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – SVETI NIKOLA DARIVAO NAJMLAĐE VALPOVČANE",
+      "datum": "pro 06, 2026",
+      "datum_iso": "2026-12-06",
+      "kratki_opis": "Mnoštvo najmlađih Valpovčana s veseljem se okupilo danas u Župnoj crkvi Bezgrešnog začeća Blažene Djevice Marije. Mnogi od njih u pratnji roditelja, baka, djedova, ...",
+      "link": "https://tz.valpovo.hr/2026/12/06/advent-u-valpovu-2026-sveti-nikola-darivao-najmlade-valpovcane/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-sveti-nikola-darivao-najmladje-01.jpg"
+    },
     {
       "naslov": "ADVENT U VALPOVU: VESELJE MEĐU ADVENTSKIM KUĆICAMA I OKO NJIH",
       "datum": "pro 06, 2026",
@@ -89,17 +97,15 @@ export const scrapedContent = {
       "kratki_opis": "Unatoč hladnom i kišovitom vremenu jučer su grafiteri otvorili program Adventa u Valpovu. U organizaciji Grada Valpova i Turističke zajednice, sada već tradicionalna grafiterska ...",
       "link": "https://tz.valpovo.hr/2026/11/29/zapoceo-advent-u-valpovu-2026/",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/11/advent-u-valpovu-2026-christmas-graffiti-jam-01.jpg"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. (28.11.2026. – 01.01.2027.)",
-      "datum": "stu 17, 2026",
-      "datum_iso": "2026-11-17",
-      "kratki_opis": "ADVENT U VALPOVU 2026. (28.11.2026. – 01.01.2027.) U organizaciji Grada Valpova, Turističke zajednice Grada Valpova, Ustanove za kulturne djelatnosti „Ante Evetović Miroljub“ Valpovo i ...",
-      "link": "https://tz.valpovo.hr/2026/11/17/advent-u-valpovu-2026-28-11-2026-01-01-2027/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/11/fb-cover-advent-u-valpovu-2026-banner.jpg"
     }
   ],
   "novosti_grad": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – SVETI NIKOLA DARIVAO NAJMLAĐE VALPOVČANE",
+      "datum": "06. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/06/advent-u-valpovu-2026-sveti-nikola-darivao-najmlade-valpovcane/"
+    },
     {
       "naslov": "ADVENT U VALPOVU: VESELJE MEĐU ADVENTSKIM KUĆICAMA I OKO NJIH",
       "datum": "06. 12. 2026.",
@@ -237,17 +243,6 @@ export const scrapedContent = {
     }
   ],
   "dogadanja": [
-    {
-      "naziv": "CRAFT BEER FEST VALPOVO 2026. – VRAĆA SE NAJVEĆI PIVSKO-GLAZBENI VIKEND U VALPOVU!",
-      "datum_od": "2026-09-11",
-      "datum_do": "2026-09-12",
-      "datum_tekst": "11. i 12. rujna 2026",
-      "vrijeme": "",
-      "opis": "Valpovo će 11. i 12. rujna 2026. godine ponovno postati središte vrhunskog craft piva, dobre glazbe i odlične zabave. U prekrasnom ambijentu Dvorca Prandau-Normann održat će se osmo izdanje manifestacije Craft Beer Fest Valpovo, koja iz godine u godinu okuplja",
-      "link": "https://tz.valpovo.hr/2026/09/07/craft-beer-fest-valpovo-2026-vraca-se-najveci-pivsko-glazbeni-vikend-u-valpovu/",
-      "izvor": "tz.valpovo.hr",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/09/8-craft-beer-cover-2026.jpg"
-    },
     {
       "naziv": "8. Dani Matije Petra Katančića",
       "datum_od": "2026-09-24",
@@ -496,6 +491,13 @@ export const scrapedContent = {
   ],
   "valpovstina": [
     {
+      "naslov": "UZ DAN GRADA VALPOVA 2026.: Ovo su ljudi koji su Valpovo činili boljim – upoznajte ovogodišnje laureate",
+      "objavljeno": "2026-12-07",
+      "vrijedi_do": "2026-12-08",
+      "link": "https://valpovstina.info/2026/12/07/uz-dan-grada-valpova-2026-ovo-su-ljudi-koji-su-valpovo-cinili-boljim-upoznajte-ovogodisnje-laureate/",
+      "tekst": "VALPOVO Sutra je 8. prosinca, Dan Grada Valpova. Dan kada Valpovo ne slavi samo svoju povijest, nego i svoje ljude.. Na svečanoj sjednici Gradskog vijeća, na sam Dan grada, bit će uručena javna priznanja Grada Valpova za 2026. godinu zaslužnim pojedincima za njihova postignuća i djelovanje.. Odbor za dodjelu javnih priznanja na svojoj 4. sjednici održanoj 19. studenoga 2026. godine razmotrio je sve pristigle inicijative, a vijećnici Gradskog vijeća na svojoj 14. sjednici donijeli su odluku o dobitnicima.. Ove godine priznanja dobiva šest laureata. Šest različitih priča. Jedna zajednička poruka: Valpovo se gradi srcem.. Plaketa „Grb Grada Valpova“. Helena Štrok – postolarica koja 34 godine čuva tradicijski obrt koji izumire. Inicijativu za Helenu Štrok podnijelo je Udruženje obrtnika Valpovo. Helena Štrok rođena je 1968. godine u Osijeku, gdje je završila obrtničku školu, smjer izrađivač gornjišta obuće – postolar. Nakon škole zaposlila se kod poznatog majstora Mihajla Kiša u Osijeku, koji ju je dodatno obučavao.. Godine 1992., za vrijeme Domovinskog rata, u Valpovu je otvorila svoju obrtničku postolarsku radnju MOCCASIN – prije više od 34 godine.. Unatoč zdravstvenim problemima, nikada nije prestajala s radom.. Riječ je o tradicijskom obrtu koji polako izumire, a Helena Štrok je jedina u gradu Valpovu i cijeloj Valpovštini koja građanima pruža te vrijedne usluge.. Aktivno je uključena u rad Udruženja obrtnika Valpovo, a u nekoliko mandata obnašala je i funkciju člana Skupštine udruženja, te je svojim radom i zalaganjem dala veliki doprinos radu Udruženja.. Helena Štrok nije samo postolarica. Ona je čuvarica jednog zanata, jednog vremena i jedne valpovačke ulice.. Darko Markota – krv darovao 102 puta, spasio više od 300 ljudi. Inicijativu za Darka Markotu podnijelo je Gradsko društvo Crvenog križa Valpovo. Darko Markota rođen je 1961. godine. Višestruki je dobrovoljni darivatelj krvi koji je krv darovao 102 puta , čime je u doslovnom smislu spasio više od tristo ljudi.. Svoj humanitarni put započeo je 1994. godine, vođen iskrenom željom da pomogne drugima bez ikakve osobne koristi.. Tijekom tri desetljeća predanosti vrijednostima humanosti, postao je simbol nesebičnosti, solidarnosti i dobrote – temeljnih vrijednosti koje čine tkivo naše zajednice.. Njegova ustrajnost i dosljednost u darivanju krvi nadilaze brojke. Svaka osoba kojoj je pomogao ostaje trajni dokaz snage jednog plemenitog čina.. Darko Markota nije samo darivatelj, "
+    },
+    {
       "naslov": "Mons. Antun Škvorčević, biskup požeški u miru predvodi svečanu misu na crkveni god 8. prosinca",
       "objavljeno": "2026-12-05",
       "vrijedi_do": "2026-12-24",
@@ -531,25 +533,11 @@ export const scrapedContent = {
       "tekst": "VALPOVO Ima gradova koji se pamte po zgradama. Valpovo se pamti po ljudima.. Već 31 godinu , od 1995. godine, Grad Valpovo svoje najzaslužnije građane, udruge i ustanove nagrađuje javnim priznanjima. Tradicionalno, povodom Dana grada Valpova, 8. prosinca. Iza svake plakete stoji jedno ime. Iza svakog imena – jedan život utkan u Valpovo.. Sve je počelo 1995. godine. Temelj svega je Odluka o javnim priznanjima Grada Valpova , objavljena u „Službenom glasniku Grada Valpova“ br. 9/95.. Ta je Odluka kasnije mijenjana i dopunjavana ali njezina poruka ostala je ista: Grad ne zaboravlja one koji su ga gradili.. Priznanja predlaže Odbor za dodjelu javnih priznanja , koji imenuje Gradsko vijeće. Svake jeseni Odbor objavljuje javni poziv, građani, udruge i ustanove podnose inicijative, a konačnu odluku donosi Gradsko vijeće.. Četiri priznanja – četiri vrste zasluga. POČASNI GRAĐANIN GRADA VALPOVA Najviše priznanje. Za one koji su osobno i izuzetno doprinijeli napretku Grada, Osječko-baranjske županije i Republike Hrvatske, te promidžbi hrvatskog gospodarstva, kulture i športa u svijetu.. PLAKETA „GRB GRADA VALPOVA“ Za izuzetna ostvarenja u gospodarskom životu Grada, kao i doprinos u obrani i očuvanju opstojnosti Republike Hrvatske. Svake godine dodjeljuje se najviše do tri plakete.. PLAKETA „MATIJA PETAR KATANČIĆ“ Nazvana po najpoznatijem Valpovčaninu, prosvjetitelju i znanstveniku. Dodjeljuje se za izuzetan doprinos prosvjeti i kulturi, športu te duhovnom i društvenom životu Grada. Za svako područje može se dodijeliti do tri priznanja godišnje.. ZLATNA PLAKETA „PEČAT GRADA VALPOVA“ Za životno djelo. Za one za koje se može reći da su „utkali sve svoje sposobnosti i mogućnosti“ u jedno djelo i time dali nemjerljiv doprinos Valpovu. Dodana je izmjenama Odluke 2004. godine i od tada je postala najemotivniji trenutak svake svečanosti.. Lica koja pamtimo – od 1999. do danas. U tri desetljeća kroz ovaj sustav prošlo je na stotine imena. Prvi laureati proglašeni su u prosincu 1995. godine (kada su počasnim građanima proglašeni biskup Ćiril Kos i glumac Fabijan Šovagović. Ovo su samo neka – ali svako od njih je priča za sebe:. Mijo Lončarić – 1999., Plaketa „Matija Petar Katančić“ Jedan od najuglednijih hrvatskih dijalektologa, poznavatelj kajkavice, dobitnik Nagrade J. J. Strossmayer i Medalje Franz Miklošič. Rođen u Reki kod Koprivnice, ali svojim znanstvenim radom usko vezan i za Valpovo. Primjer da Grad nagrađuje i one koji nisu rođeni u Valpovu, ali s"
     },
     {
-      "naslov": "UZ DAN GRADA VALPOVA: 28. Šahovski turnir „Čarobni prsten“",
-      "objavljeno": "2026-12-03",
-      "vrijedi_do": "2026-12-06",
-      "link": "https://valpovstina.info/2026/12/03/uz-dan-grada-valpova-28-sahovski-turnir-carobni-prsten/",
-      "tekst": "VALPOVO Šahovski klub Hrvatska čitaonica Valpovo organizira, u okviru obilježavanja Dana grada Valpova, 28. ženski šahovski turnir “Čarobni prsten” – otvoreno pojedinačno žensko prvenstvo Osječko-baranjske županije.. Riječ je o najstarijem ženskom šahovskom turniru u Hrvatskoj i događaju od značajne šahovske važnosti i vrijednosti.. Uz Čarobni prsten, u isto vrijeme i na istom mjestu, održat će se i pozivni 22. kadetski turnir “Iovallium”. Tijekom vikenda održat će se i turnir nada “Naša djeca” te brzopotezni turnir “Gens una sumus”.. Turniri će se igrati od 4. prosinca do 6. prosinca 2026. 4.12. od 15,00 do 20,00; 5.12. od 09,00 do 18,00; 6.12. od 09,00 do 13,30 u Valpovu.. Svečano otvorenje bit će 4. prosinca 2026. u 15,00 sati (petak), a zatvaranje turnira 6. prosinca 2026. oko 13,30 sati.."
-    },
-    {
       "naslov": "Obavijest o privremenom zatvaranju ceste",
       "objavljeno": "2026-12-03",
       "vrijedi_do": "2026-12-19",
       "link": "https://valpovstina.info/2026/12/03/obavijest-o-privremenom-zatvaranju-ceste-4/",
       "tekst": "VALPOVO Grad Valpovo obavještava o privremenom zatvaranju dijela ceste u Valpovu.. U subotu, 19. prosinca 2026. godine, u vremenu od 10:00 do 14:00 sati, privremeno će biti zatvoren dio ceste kod tržnice AGROPARK u ulici Vijenac Hrvatske Republike, i to u dionici od Osječke ulice do križanja cesta u Vijencu Hrvatske Republike kod kućnog broja 7.."
-    },
-    {
-      "naslov": "S NAMA U KINO BESPLATNO: Raspored filmskih predstava",
-      "objavljeno": "2026-12-02",
-      "vrijedi_do": "2026-12-06",
-      "link": "https://valpovstina.info/2026/12/02/s-nama-u-kino-besplatno-raspored-filmskih-predstava-13/",
-      "tekst": "VALPOVO Kino korner Centra za kulturu Matija Petar Katančić u Valpovu, našim vjernim čitateljima i ove će kino sezone poklanjati po tri besplatne ulaznice za kino predstavu.. Da biste postali dobitnikom besplatne ulaznice, potrebno je popuniti prijavu i imati malo sreće, jer imena dobitnika se izvlače programom Random.org.. RASPORED PRIKAZIVANJA FILMOVA ZA VIKEND 4.-6. PROSINCA. U PETAK, 4. PROSINCA KINO NE RADI!. Subota i nedjelja u 16:00 sati. „Hexe: Kraljevstvo čarolije“. Žanr: Animirani, SINKRONIZIRANO!. U kinima od: 26.11.2026.. Trajanje: 110 minuta. Uloge : Pero Juričić, Amanda Prenkaj, Frano Mašković. Sadržaj: Prorečeno je da će obična djevojka postati izuzetna vještica i spasiti svijet čarolije od zla! Upoznajte Billie, živahnu i nekonvencionalnu tinejdžericu, koja iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih slučajno oslobodi, njezin se život nepovratno mijenja te se, sa svojom opreznom mamom Alice, otiskuje na nezaboravno putovanje iz mirnoga predgrađa u Hexe – tajanstveno kraljevstvo vještica ispunjeno čarolijama, neobičnim bićima, ali i opasnostima. Hoće li Billie naučiti kontrolirati svoje moći i otkriti koje sve tajne skriva ovo začarano kraljevstvo? Spakirajte maštu i krenite na čarobno putovanje!. Subota i nedjelja u 19:00 sati. Iznad ponora. Žanr: Akcijski Triler. U kinima od: 03.12.2026.. Trajanje: 87 min. Uloge: Idris Elba, Hero Fiennes Tiffin, Caitlin FitzGerald. Sadržaj: Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje zarobljeno u olupini. Dok kisika ubrzano ponestaje, a nada u spas iščezava, prisiljeni su donijeti nezamislivu odluku: tko će riskirati sve i pokušati doprijeti do površine, a tko će ostati na dubini?. Važna obavijest prijaviteljima:. Uvažavamo samo jednu prijavu po prijavitelju. Dakle, nije potrebno višekratno prijavljivanje, dapače, sve prijavitelje koji se budu prijavljivali više puta, diskvalificirat ćemo.. Prijava za besplatne ulaznice: klik. Dobitnici besplatnih ulaznica su:. Lidija Modrić. Ajna Trakić. Ivan Brezovac. Sve prijave Ivan Brezovac Modrić Domagoj Lidija Modrić Asja Trakić Ajna Trakić Almin Trakić Ulaznice po cijeni od 3,50 EUR za predstave u 16:00 sati (2D i 3D) te 3,50 EUR za večernje predstave (3D predstave 4,00 EUR) u "
     },
     {
       "naslov": "Obavijest o akcijama dobrovoljnog darivanja krvi",
@@ -592,13 +580,6 @@ export const scrapedContent = {
       "vrijedi_do": "2026-12-23",
       "link": "https://valpovstina.info/2026/11/25/obavijest-o-privremenom-zatvaranju-ceste-3/",
       "tekst": "VALPOVO Gradska uprava Grada Valpova ovim putem obavještava javnost o novoj regulaciji prometa.. Radi nastavka izvođenja građevinskih radova u sklopu projekta rekonstrukcije Osječke ulice u Valpovu privremeno će se zatvoriti za sav promet dio Osječke ulice na dionici od Ulice bana Josipa Jelačića do križanja Osječke ulice s Ulicom bana Ivana Mažuranića.. Obilazak za sva vozila je OSJEČKA ULICA → SUNČANA ULICA → ULICA KRALJEVCI → ULICA IVE LOLE RIBARA. Privremena regulacija prometa bit će na snazi do 23. prosinca 2026. godine.."
-    },
-    {
-      "naslov": "PET GODINA GLAZBENE ČAROLIJE: Big Band Osijek velikim koncertom u Kulturnom centru u Osijeku slavi veliki jubilej!",
-      "objavljeno": "2026-11-25",
-      "vrijedi_do": "2026-12-06",
-      "link": "https://valpovstina.info/2026/11/25/pet-godina-glazbene-carolije-big-band-osijek-velikim-koncertom-u-kulturnom-centru-u-osijeku-slavi-veliki-jubilej/",
-      "tekst": "OSIJEK Povodom pete obljetnice uspješnog djelovanja, Big Band Osijek organizira veliki slavljenički koncert pod nazivom „MOJ OSIJEK U RITMU JAZZ-a”, koji će se održati u nedjelju 6. prosinca u 20:00 sati u prekrasnom prostoru Koncertne dvorane Franjo Krežma u Kulturnom centru u Osijeku.. Publika će imati priliku uživati u bogatom večernjem programu u trajanju od 90 minuta, kroz koji će orkestar izvesti svoje najdraže skladbe – pomno birane aranžmane jazz, swing, funk i pop standarda koji najbolje opisuju njihovo petogodišnje glazbeno putovanje. Big Band Osijek poznat je u cijeloj Valpovštini nakon što je dva puta otvarao Advent u Belišću i više puta nastupao na koncertima u Valpovu.. Osnovan s jasnim ciljem promicanja, razvoja i popularizacije jazz, swing, funk te popularne i filmske glazbe u Osijeku, Slavoniji i široj regiji, Big Band Osijek okuplja profesionalne glazbenike, profesore glazbe i iznimne instrumentaliste iz cijele regije. Djelujući u klasičnoj big band formaciji (saksofoni, tromboni, trube i ritam sekcija) uz prateće vokalne soliste, ovaj orkestar se svojim prepoznatljivim, energičnim zvukom duboko urezao u srca publike. Kako bi petu obljetnicu proslavili u najboljem mogućem tonu i na pozornici podijelili strast prema glazbi, pridružit će im se i ugledni glazbeni gosti: sjajna solistica opere HNK Ivana Medić, istaknuti saksofonist Jazz orkestra HRT-a Mario Bočić, te sastavi Persone i RitmOS. Ne propustite priliku biti dio ove slavljeničke večeri, podržati domaće umjetnike i zajedno s njima zaplesati u ritmu njihovih (i vaših) omiljenih pjesama. Ulaznice možete kupiti na ovom linku: https://core-event.co/events/moj-osijek-u-ritmu-jazza-9411/."
     },
     {
       "naslov": "ADVENT U VALPOVU 2026.",
