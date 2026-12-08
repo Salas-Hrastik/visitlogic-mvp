@@ -988,6 +988,11 @@
                 (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
             const canRecord = typeof MediaRecorder !== 'undefined' &&
                 !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia);
+            // Preglednici na iOS-u koji NISU Safari (Chrome, Firefox, Edge, Opera, Google app)
+            // prijavljuju webkitSpeechRecognition, ali ne vraćaju tekst ni grešku →
+            // za njih odmah snimanje + Whisper. Safari: bez promjene.
+            const iosOtherBrowser = /iPad|iPhone|iPod/.test(ua) &&
+                /CriOS|FxiOS|EdgiOS|OPiOS|OPT\/|GSA\//.test(ua);
 
             const LANG_MAP = { hr:'hr-HR', en:'en-US', de:'de-DE', it:'it-IT', fr:'fr-FR', es:'es-ES' };
             function getLang() { return LANG_MAP[currentLang] || 'hr-HR'; }
@@ -1023,6 +1028,8 @@
                 clearTimers();
                 shouldSend = true;
                 try { if (currentRec) currentRec.stop(); } catch(e) {}
+                // Način snimanja: dodir na 🛑 zaustavlja snimku → prijepis i slanje.
+                try { if (recMr && recMr.state !== 'inactive') recMr.stop(); } catch(e) {}
             }
 
             function startListening(isRestart) {
@@ -1115,7 +1122,7 @@
                 shouldSend = false;
                 iosBase = '';
                 transcript = '';
-                useRecorder = false;
+                useRecorder = iosOtherBrowser && canRecord;
                 startListening(false);
             };
 
