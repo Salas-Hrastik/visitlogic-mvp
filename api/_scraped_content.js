@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-07 18:52 UTC
+// Zadnje skrapanje: 2026-12-08 17:56 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,7 +9,7 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-07T18:52:41.144Z",
+    "zadnje_azuriranje": "2026-12-08T17:56:13.362Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
@@ -141,12 +141,6 @@ export const scrapedContent = {
       "datum": "04. 12. 2026.",
       "kratki_opis": "",
       "link": "https://valpovo.hr/2026/12/04/advent-u-valpovu-2026-kuglice-dobrih-zelja/"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – VEČER KLASIČNE GLAZBE",
-      "datum": "03. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/03/advent-u-valpovu-2026-vecer-klasicne-glazbe/"
     }
   ],
   "manifestacije_aktualne": [
@@ -502,11 +496,32 @@ export const scrapedContent = {
   ],
   "valpovstina": [
     {
+      "naslov": "PRIPREMITE SE: Prekidi u isporuci električne energije",
+      "objavljeno": "2026-12-08",
+      "vrijedi_do": "2026-12-09",
+      "link": "https://valpovstina.info/2026/12/08/pripremite-se-prekidi-u-isporuci-elektricne-energije-80/",
+      "tekst": "VALPOVŠTINA Prema obavijesti HEP ODS-a, u srijedu, 9. prosinca 2026. godine, najavljeni su prekidi u isporuci električne energije zbog planiranih radova.. Radovi će se obavljati u :. BELIŠĆ U, u Ulici MATIJE GUPCA 88-136 par., u vremenu od 9:30 – 10:30 sati,. BELIŠĆU , u ulicama JOSIPA RAČIĆA 2-14 par, 1-11 nep, ULICA KRALJA TOMISLAVA 36, 25-91 nep. u vremenu od 8:30 – 9:30 sati.. U slučaju lošeg vremena radovi se odgađaju.."
+    },
+    {
+      "naslov": "Bogat blagdanski program ovoga tjedna u Belišću",
+      "objavljeno": "2026-12-08",
+      "vrijedi_do": "2026-12-12",
+      "link": "https://valpovstina.info/2026/12/08/bogat-blagdanski-program-ovoga-tjedna-u-beliscu/",
+      "tekst": "BELIŠĆE I ovoga tjedna Belišće donosi raznovrstan blagdanski program za sve generacije, uz tradicionalnu potragu za blagom, božićne sadržaje, glazbene nastupe i adventsko druženje.. Muzej „Belišće“ organizira tradicionalnu „Potragu za blagom u Muzeju Belišće – četiri svijeta, jedno blago“, koja će se održavati od srijede, 9. prosinca, do petka, 11. prosinca , u terminima od 10 do 12 te od 17 do 19 sati.. U četvrtak, 10. prosinca , u Palači Gutmann održat će se Božićna radionica za odrasle s početkom u 17 sati , dok Centar za kulturu od 18 sati organizira radionicu i igre za djecu pod nazivom „Božić u kazalištu“.. Glazbeni program nastavlja se u petak, 11. prosinca , kada će s početkom u 18 sat i nastupiti Osnovna glazbena škola „M. P. Katančića“ iz Valpova i MPD Bocanjevački pajdaši. Posjetitelje tijekom programa očekuje i bogata ponuda izlagača s raznovrsnom hranom, pićem i ostalim proizvodima.. U subotu, 12. prosinca , u 17 sati započet će program paljenja treće adventske svijeće, nakon kojeg slijedi glazbeni nastup dobro poznatog belišćanskog dua Andreje Kristić i Mateja Vidranskog.. I ove će subote najmlađe, ali i one nešto starije, u svom foto kutku dočekati Djed Božićnjak, pozivajući ih na druženje i fotografiranje za uspomenu. Posjetitelje će i tijekom subotnjeg programa pratiti bogata ponuda hrane, pića i drugih proizvoda naših izlagača.."
+    },
+    {
       "naslov": "Obavijest o prekidu isporuke vode za ljudsku potrošnju",
-      "objavljeno": "2026-12-07",
-      "vrijedi_do": "2026-12-07",
-      "link": "https://valpovstina.info/2026/12/07/obavijest-o-prekidu-isporuke-vode-za-ljudsku-potrosnju-11/",
-      "tekst": "VODOVOD OSIJEK d.o.o. Podružnica Valpovo obavještava korisnike usluge javne vodoopskrbe o prekidu isporuke vode za ljudsku potrošnju.. Danas 7.12.2026. godine, zbog kvara na vodoopskrbnoj mreži bit će obustavljena isporuka vode za ljudsku potrošnju na području Ulice dr Franje Tuđmana 3,5,7 i Josipa Kozarca 2 u Valpovu u predviđenom trajanju od 15:30h do 18:00h.. Molimo korisnike za razumijevanje!."
+      "objavljeno": "2026-12-08",
+      "vrijedi_do": "2026-12-08",
+      "link": "https://valpovstina.info/2026/12/08/obavijest-o-prekidu-isporuke-vode-za-ljudsku-potrosnju-12/",
+      "tekst": "VALPOVO VODOVOD OSIJEK d.o.o. Podružnica Valpovo obavještava korisnike usluge javne vodoopskrbe o prekidu isporuke vode za ljudsku potrošnju.. Danas. 8.12.2026. godine, zbog kvara na vodoopskrbnoj mreži bit će obustavljena isporuka vode za ljudsku potrošnju na području grada Valpovo, ulica Matije Gupca, Vladimira Nazora, A.B.Šimića, Gajeva, Florijanova, D.Cesarića, u predviđenom trajanju od 14:00h do 16:00h.. Molimo korisnike za razumijevanje!."
+    },
+    {
+      "naslov": "OTVORENJE IZLOŽBE „Valpovački šahovski potezi“ u Muzeju Valpovštine",
+      "objavljeno": "2026-12-08",
+      "vrijedi_do": "2026-12-12",
+      "link": "https://valpovstina.info/2026/12/08/otvorenje-izlozbe-valpovacki-sahovski-potezi-u-muzeju-valpovstine/",
+      "tekst": "VALPOVO U Muzeju Valpovštine će u Dvorcu Prandau – Norman 12. prosinca 2026. godine s početkom u 10:00 sati biti otvorena nova izložba „Valpovački šahovski potezi“.. Izložba je priređena u suradnji sa Šahovskim klubom „Hrvatska čitaonica“ iz Valpova povodom obilježavanja 75 godina od osnutka kluba i 144 godine od prvog zabilježenog spomena organiziranog igranja šaha u Valpovu.. Na izložbi će se posjetitelji moći upoznati sa dugogodišnjom poviješću igranja ove plemenite igre u Valpovu kao i sa istaknutim pojedincima koji su nastupali za valpovački klub od njegovog osnutka do današnjih dana.. Nakon svečanog otvorenja izložbe za posjetitelje će biti odigrana i simultanka na kojoj će se najboljoj hrvatskoj igračici i međunarodnoj šahovskoj majstorici Eni Cvitan suprotstaviti 20 igrača s područja Valpova i Valpovštine.. Radujemo se vašem dolasku!."
     },
     {
       "naslov": "Božićno izdanje Buvljaka bez novca u Valpovu",
@@ -548,7 +563,7 @@ export const scrapedContent = {
       "objavljeno": "2026-12-04",
       "vrijedi_do": "2026-12-15",
       "link": "https://valpovstina.info/2026/12/04/marko-glavica-na-svecanom-bozicnom-koncertu-europska-3-baritona-u-osjeckoj-konkatedrali/",
-      "tekst": "OSIJEK/VALPOVO – Valpovo će imati svog predstavnika na jednom od najljepših adventskih koncerata u Slavoniji.. Međunarodni operni trio EUROPSKA 3 BARITONA održat će svečani božićni koncert u utorak, 15. prosinca 2026. u 20 sati u Konkatedrali sv. Petra i Pavla u Osijeku. A uz tri baritona – na gitari će ih pratiti naš Marko Glavica, voditelj Music Art Incubatora u Valpovu. Uz osnivača projekta, prvaka osječke Opere Dalibora Hanzaleka , pred domaću publiku stižu češki bariton Robin Červinek i poljski solist Dariusz Perczak. Glazbena pratnja će im biti Marko Glavica – gitara i Igor Valeri – orgulje i klavijature.. Marko Glavica je Valpovčanima dobro poznat kao voditelj Music Art Incubatora u Valpovu – mjesta gdje mladi glazbenici uče, vježbaju i rastu. Sada će ga publika moći čuti u potpuno drugačijem, svečanom ambijentu – u Konkatedrali, uz tri europska baritona.. To je još jedna potvrda koliko Valpovo ima glazbenika koji ravnopravno staju uz bok velikim europskim imenima.. Nakon ljetnog nastupa na Osječkom ljetu kulture, trio u adventskom izdanju spaja tradicionalne hrvatske i klasične božićne pjesme sa sakralnim pjesmama i prelijepim svjetskim evergreenima poput Caruso od L. Dalle i Vivo per lei. „Konkatedrala ima specifičnu akustiku i težinu koja traži drugačiji pristup od kazališne pozornice ili ljetnog nastupa na otvorenom. Nakon odličnog prijema na Osječkom ljetu kulture, željeli smo Osječanima u prosincu ponuditi večer u kojoj se domaća publika može opustiti uz poznate melodije, božićni ugođaj i tri različita baritonska temperamenta iz triju europskih tradicija“, poručio je uoči koncerta Dalibor Hanzalek.. Sva trojica solista imaju bogate međunarodne karijere na europskim opernim pozornicama – Beč, Prag, Varšava, Graz, Trst, Budimpešta, Tokyo – a zajednički su projekt u proteklih godinu dana predstavili od Opatije i Zadra do Slavonije.. Ulaznice: 25 EUR – u prodaji online (Koncert.hr; Eventim.hr) i fizički u Osijeku na prodajnim mjestima Eventima. Europska 3 Baritona i Valpovština info vas vode na koncert beslatno!. Organizator koncerta daruje dvije besplatne ulaznice sretnom dobitniku kojeg odabiremo računalno.. Ako želite besplatno otići na koncert i nekoga povesti sa sobom, JEDNOSTAVO SE PRIJAVITE !. PRIJAVE ZA BESPLATNE ULAZNICE – KLIK!. Sretnog dobitnika izabrat ćemo na Dan Grada Valpova, 8. prosinca u 12 sati!."
+      "tekst": "OSIJEK/VALPOVO – Valpovo će imati svog predstavnika na jednom od najljepših adventskih koncerata u Slavoniji.. Međunarodni operni trio EUROPSKA 3 BARITONA održat će svečani božićni koncert u utorak, 15. prosinca 2026. u 20 sati u Konkatedrali sv. Petra i Pavla u Osijeku. A uz tri baritona – na gitari će ih pratiti naš Marko Glavica, voditelj Music Art Incubatora u Valpovu. Uz osnivača projekta, prvaka osječke Opere Dalibora Hanzaleka , pred domaću publiku stižu češki bariton Robin Červinek i poljski solist Dariusz Perczak. Glazbena pratnja će im biti Marko Glavica – gitara i Igor Valeri – orgulje i klavijature.. Marko Glavica je Valpovčanima dobro poznat kao voditelj Music Art Incubatora u Valpovu – mjesta gdje mladi glazbenici uče, vježbaju i rastu. Sada će ga publika moći čuti u potpuno drugačijem, svečanom ambijentu – u Konkatedrali, uz tri europska baritona.. To je još jedna potvrda koliko Valpovo ima glazbenika koji ravnopravno staju uz bok velikim europskim imenima.. Nakon ljetnog nastupa na Osječkom ljetu kulture, trio u adventskom izdanju spaja tradicionalne hrvatske i klasične božićne pjesme sa sakralnim pjesmama i prelijepim svjetskim evergreenima poput Caruso od L. Dalle i Vivo per lei. „Konkatedrala ima specifičnu akustiku i težinu koja traži drugačiji pristup od kazališne pozornice ili ljetnog nastupa na otvorenom. Nakon odličnog prijema na Osječkom ljetu kulture, željeli smo Osječanima u prosincu ponuditi večer u kojoj se domaća publika može opustiti uz poznate melodije, božićni ugođaj i tri različita baritonska temperamenta iz triju europskih tradicija“, poručio je uoči koncerta Dalibor Hanzalek.. Sva trojica solista imaju bogate međunarodne karijere na europskim opernim pozornicama – Beč, Prag, Varšava, Graz, Trst, Budimpešta, Tokyo – a zajednički su projekt u proteklih godinu dana predstavili od Opatije i Zadra do Slavonije.. Ulaznice: 25 EUR – u prodaji online (Koncert.hr; Eventim.hr) i fizički u Osijeku na prodajnim mjestima Eventima. Europska 3 Baritona i Valpovština info vas vode na koncert beslatno!. Organizator koncerta daruje dvije besplatne ulaznice sretnom dobitniku kojeg odabiremo računalno.. Ako želite besplatno otići na koncert i nekoga povesti sa sobom, JEDNOSTAVO SE PRIJAVITE !. PRIJAVE ZA BESPLATNE ULAZNICE – KLIK!. Sretnog dobitnika izabrat ćemo na Dan Grada Valpova, 8. prosinca u 12 sati!. Sretni dobitnik dvije ulaznice za koncert Tri baritona je :. Davor Forgić. Svi sudionici:. Katica Komaro"
     },
     {
       "naslov": "VIŠE OD TRI DESETLJEĆA JAVNIH PRIZNANJA GRADA VALPOVA: Od 1995. do danas – priča o ljudima koji su gradili Valpovo",
@@ -563,13 +578,6 @@ export const scrapedContent = {
       "vrijedi_do": "2026-12-19",
       "link": "https://valpovstina.info/2026/12/03/obavijest-o-privremenom-zatvaranju-ceste-4/",
       "tekst": "VALPOVO Grad Valpovo obavještava o privremenom zatvaranju dijela ceste u Valpovu.. U subotu, 19. prosinca 2026. godine, u vremenu od 10:00 do 14:00 sati, privremeno će biti zatvoren dio ceste kod tržnice AGROPARK u ulici Vijenac Hrvatske Republike, i to u dionici od Osječke ulice do križanja cesta u Vijencu Hrvatske Republike kod kućnog broja 7.."
-    },
-    {
-      "naslov": "Obavijest o akcijama dobrovoljnog darivanja krvi",
-      "objavljeno": "2026-12-02",
-      "vrijedi_do": "2026-12-07",
-      "link": "https://valpovstina.info/2026/12/02/obavijest-o-akcijama-dobrovoljnog-darivanja-krvi-3/",
-      "tekst": "VALPOVŠTINA Gradsko društvo Crvenog križa Valpovo i Klinički zavod za transfuzijsku medicinu KBC Osijek organiziraju redovite akcije dobrovoljnog darivanja krvi.. Akcije će se održati u :. Ponedjeljak, 7.12.2026.. Crveni križ Valpovo (Prilaz Crvenom križu Valpovu 2, Valpovo), od 12:00 do 16:00 sati. Osnovna škola Ladimirevci (Đuke Maričića – Munje 21, Ladimirevci), od 18:00 do 20:00 sati. Krv je jedinstveni lijek koji se ne može proizvesti ni na jedan drugi, umjetan način. Darivanjem krvi postajete član jedne velike obitelji koju prate načela dobrovoljnosti, solidarnosti, besplatnosti i anonimnosti. Darivatelj krvi je karika koja veže bolesnika sa zajednicom i putu k ozdravljenju.. Pozivaju se svi ljudi potaknuti plemenitošću da odvoje petnaest minuta i spase do tri života!. Zahvaljujemo se svim učestalim darivateljima krvi kojima je darivanje krvi već tradicija i način života te pozivamo sve one koji još nisu pošli ovim putem da se ohrabre i daruju ono najvrijednije – svoju krv!."
     },
     {
       "naslov": "Započinje devetnica Bezgrešnom začeću BDM",
