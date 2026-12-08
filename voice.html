@@ -1128,6 +1128,13 @@
 
             // ---- MediaRecorder + Whisper (fallback kad Web Speech nije dostupan) ----
             var recMr = null, recChunks = [], recStream = null, recMaxT = null, recLiveT = null;
+            var recVadT = null, recSilenceT = null, recAudioCtx = null;
+            var stopVad = function() {
+                clearInterval(recVadT); recVadT = null;
+                clearTimeout(recSilenceT); recSilenceT = null;
+                try { if (recAudioCtx) recAudioCtx.close(); } catch(e) {}
+                recAudioCtx = null;
+            };
             var recTranscribing = false, recDone = false;
 
             var blobToBase64 = function(blob) {
@@ -1168,6 +1175,7 @@
             async function onRecStop() {
                 recDone = true;
                 clearInterval(recLiveT); clearTimeout(recMaxT);
+                stopVad();
                 var blob = new Blob(recChunks, { type: (recMr && recMr.mimeType) || 'audio/webm' });
                 stopRecStream();
                 voiceActive = false;
@@ -1222,6 +1230,34 @@
                 mr.onstop = async function() { recMr = null; await onRecStop(); };
                 mr.start(1000);
                 recLiveT = setInterval(livePartial, 2500);
+                // AUTO-STOP NA STANKU: pratimo glasnoću mikrofona; ~2 s tišine nakon
+                // govora → snimka staje i šalje se (🛑 i 30 s granica ostaju rezerva).
+                try {
+                    var AC = window.AudioContext || window.webkitAudioContext;
+                    if (AC) {
+                        var ctx = new AC();
+                        recAudioCtx = ctx;
+                        if (ctx.state === 'suspended') ctx.resume().catch(function() {});
+                        var an = ctx.createAnalyser();
+                        an.fftSize = 512;
+                        ctx.createMediaStreamSource(recStream).connect(an);
+                        var buf = new Uint8Array(an.fftSize), spoke = false;
+                        recVadT = setInterval(function() {
+                            if (!recMr) return;
+                            an.getByteTimeDomainData(buf);
+                            var sum = 0;
+                            for (var i = 0; i < buf.length; i++) { var v = (buf[i] - 128) / 128; sum += v * v; }
+                            if (Math.sqrt(sum / buf.length) > 0.035) {
+                                spoke = true;
+                                if (recSilenceT) { clearTimeout(recSilenceT); recSilenceT = null; }
+                            } else if (spoke && !recSilenceT) {
+                                recSilenceT = setTimeout(function() {
+                                    if (recMr && recMr.state !== 'inactive') recMr.stop();
+                                }, 2000);
+                            }
+                        }, 150);
+                    }
+                } catch(e) { /* bez praćenja glasnoće: ostaje 🛑 i 30 s granica */ }
                 recMaxT = setTimeout(function() {
                     if (recMr && recMr.state !== 'inactive') recMr.stop();
                 }, 30000);
