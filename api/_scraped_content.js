@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-08 17:56 UTC
+// Zadnje skrapanje: 2026-12-09 20:18 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,15 +9,23 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-08T17:56:13.362Z",
+    "zadnje_azuriranje": "2026-12-09T20:18:52.755Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
       "https://zupavalpo.wixsite.com/zupa-valpovo"
     ],
-    "broj_dogadanja": 13
+    "broj_dogadanja": 12
   },
   "novosti_tz": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – VANILLA BAND RASPLESAO VALPOVČANE I NJIHOVE GOSTE",
+      "datum": "pro 09, 2026",
+      "datum_iso": "2026-12-09",
+      "kratki_opis": "Sinoćnji poseban, blagdanski ugođaj, posjetiteljima stiliziranog seoceta na središnjem gradskom trgu pružili su članovi Vanilla banda. Njihov specifičan repertoar unio je živost među Valpovčane ...",
+      "link": "https://tz.valpovo.hr/2026/12/09/advent-u-valpovu-2026-vanilla-band-rasplesao-valpovcane-i-njihove-goste/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-vanilla-band-01.jpg"
+    },
     {
       "naslov": "OTVORENJE IZLOŽBE „VALPOVAČKI ŠAHOVSKI POTEZI“ U MUZEJU VALPOVŠTINE",
       "datum": "pro 07, 2026",
@@ -89,17 +97,27 @@ export const scrapedContent = {
       "kratki_opis": "Iako se projekt Društvenog centra Valpovo završio, naš centar nikada nije prestao živjeti. Već više od dvije godine svakodnevno se družimo, učimo, stvaramo i ...",
       "link": "https://tz.valpovo.hr/2026/12/03/drustveni-centar-valpovo-nastavlja-s-aktivnostima-i-u-2027-godini/",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/plan-aktivnosti-drustvenog-centra-valpovo.jpg"
-    },
-    {
-      "naslov": "ODGODA KAZALIŠNE PREDSTAVE „USPJEŠNA.HR“",
-      "datum": "stu 30, 2026",
-      "datum_iso": "2026-11-30",
-      "kratki_opis": "Obavještavamo javnost da se zbog bolesti glumice ODGAĐA kazališna predstava „USPJEŠNA.HR“ Kazališta Moruzgva, koja se u sklopu manifestacije „Advent u Valpovu 2026.“ trebala održati ...",
-      "link": "https://tz.valpovo.hr/2026/11/30/odgoda-kazalisne-predstave-uspjesna-hr/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/11/928771551_2209199579705357_6187551286881289055_n-advent-u-valpovu-2026-predstava-uspjesna-hr-odgodjeno.jpg"
     }
   ],
   "novosti_grad": [
+    {
+      "naslov": "Valpovo proslavilo Dan grada: Novi prijatelji, investicije i javna priznanja",
+      "datum": "09. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/09/valpovo-proslavilo-dan-grada-novi-prijatelji-investicije-i-javna-priznanja/"
+    },
+    {
+      "naslov": "Dan Grada Valpova 2026. (VIDEO)",
+      "datum": "09. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/09/dan-grada-valpova-2026-video/"
+    },
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – VANILLA BAND RASPLESAO VALPOVČANE I NJIHOVE GOSTE",
+      "datum": "09. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/09/advent-u-valpovu-2026-vanilla-band-rasplesao-valpovcane-i-njihove-goste/"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – NEDJELJNO PREDVEČERJE NA ADVENTU U VALPOVU",
       "datum": "07. 12. 2026.",
@@ -123,24 +141,6 @@ export const scrapedContent = {
       "datum": "06. 12. 2026.",
       "kratki_opis": "",
       "link": "https://valpovo.hr/2026/12/06/advent-u-valpovu-veselje-medu-adventskim-kucicama-i-oko-njih/"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – UPALJENA DRUGA ADVENTSKA SVIJEĆA",
-      "datum": "06. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/06/advent-u-valpovu-2026-upaljena-druga-adventska-svijeca/"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – ODRŽAN 8. MEMORIJAL STJEPANA DŽEBIĆA",
-      "datum": "05. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/05/advent-u-valpovu-2026-odrzan-8-memorijal-stjepana-dzebica/"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – KUGLICE DOBRIH ŽELJA",
-      "datum": "04. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/04/advent-u-valpovu-2026-kuglice-dobrih-zelja/"
     }
   ],
   "manifestacije_aktualne": [
@@ -237,17 +237,6 @@ export const scrapedContent = {
     }
   ],
   "dogadanja": [
-    {
-      "naziv": "8. Dani Matije Petra Katančića",
-      "datum_od": "2026-09-24",
-      "datum_do": "2026-09-24",
-      "datum_tekst": "24. rujna",
-      "vrijeme": "",
-      "opis": "Matija Petar Katančić (1750-1825) najistaknutiji je hrvatski erudit s kraja 18. i početka 19. stoljeća koji je svojim znanstvenim i stručnim radom pokrivao široko polje tadašnjih humanističkih znanosti. Grad Valpovo, Turistička zajednica Grada Valpova i Hrvats",
-      "link": "https://tz.valpovo.hr/2026/09/18/8-dani-matije-petra-katancica/",
-      "izvor": "tz.valpovo.hr",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/09/Banner-Dani-MPK-2026.jpg"
-    },
     {
       "naziv": "ŠESTA VALPOVAČKA STAZA ZDRAVLJA",
       "datum_od": "2026-10-01",
@@ -497,6 +486,20 @@ export const scrapedContent = {
   "valpovstina": [
     {
       "naslov": "PRIPREMITE SE: Prekidi u isporuci električne energije",
+      "objavljeno": "2026-12-09",
+      "vrijedi_do": "2026-12-10",
+      "link": "https://valpovstina.info/2026/12/09/pripremite-se-prekidi-u-isporuci-elektricne-energije-81/",
+      "tekst": "VALPOVŠTINA Prema obavijesti HEP ODS-a, u četvrtak, 10. prosinca 2026. godine, najavljeni su prekidi u isporuci električne energije zbog planiranih radova.. Radovi će se obavljati u :. BIZOVCU, u Ulici KRALJA TOMISLAVA 31-59 nep., u vremenu od 8:30 – 10:30 sati,. VALPOVU , u ulicama MATIJE ANTUNA RELJKOVIĆA 26-80 par, 1, ULICA JANKA LESKOVARA 2-10 par, 1-19 nep, u vremenu od 08:30 – 10:00 sati,. BIZOVCU , u ulicama ANTE STARČEVIĆA 24-56 par, 31-37 nep, ULICA IVANA GUNDULIĆA 2-8 par, ULICA IVANA MAŽURANIĆA 2-8 par, 1-7 nep, VLADIMIRA NAZORA 34-44 par., u vremenu od 11:30 – 12:30 sati,. BELIŠĆU , u Ulici MATIJE GUPCA 91-143 nep , u vremenu od 10:30 – 11:30 sati,. BIZOVCU, u ulicama IVE PAVLIĆA 2-12 par, 1/A, ANTE STARČEVIĆA 2-22 par, 1-29 nep, VLADIMIRA NAZORA 2-32 par, 9, 19-25/C nep., u vremenu od 10:30 – 11:30 sati.. U slučaju lošeg vremena radovi se odgađaju.."
+    },
+    {
+      "naslov": "S NAMA U KINO BESPLATNO: Raspored filmskih predstava",
+      "objavljeno": "2026-12-09",
+      "vrijedi_do": "2026-12-13",
+      "link": "https://valpovstina.info/2026/12/09/s-nama-u-kino-besplatno-raspored-filmskih-predstava-14/",
+      "tekst": "VALPOVO Kino korner Centra za kulturu Matija Petar Katančić u Valpovu, našim vjernim čitateljima i ove će kino sezone poklanjati po tri besplatne ulaznice za kino predstavu.. Da biste postali dobitnikom besplatne ulaznice, potrebno je popuniti prijavu i imati malo sreće, jer imena dobitnika se izvlače programom Random.org.. RASPORED PRIKAZIVANJA FILMOVA ZA VIKEND 11.-13. PROSINCA. Petak, subota i nedjelja u 16:00 sati. „Asterix: Kraljevstvo Nubije“. Žanr: Animirani, SINKRONIZIRANO!. U kinima od: 10.12.2026.. Trajanje: 86 minuta. Uloge : David Vurdelja, Krunoslav Klabučar, Neon Kovač, Ranko Zidarić, Mario Petreković, Magdalena Zatko, Igor Mirković, Jadranka Đokić, Lucija Šerbedžija, Pero Juričić…. Sadržaj: Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu!. Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli protuotrov i spasili svoje selo, Asterix i Obelix kreću na urnebesno putovanje u daleko Kraljevstvo Nubije. Pred njima je pustolovina ispunjena opasnostima, neočekivanim susretima i prepoznatljivim galskim humorom za cijelu obitelj.. Petak, subota i nedjelja u 19:00 sati. Godina nulta: Kristovo rođenje. Žanr: Drama, Triler. U kinima od: 10.12.2026.. Trajanje: 90 min. Uloge: Deva Cassel, Sam Worthington, Jim Caviezel, Gael García Bernal. Sadržaj: Od redatelja Alejandra Monteverdea, autora velikog filmskog hita Zvuk slobode, stiže epski povijesni spektakl koji iz nove perspektive oživljava jednu od najvažnijih priča u povijesti čovječanstva. Dok se carstvo nalazi na rubu propasti, a okrutni kralj, obuzet strahom od proročanstva, naređuje krvavi progon novorođenčeta za koje vjeruje da će promijeniti tijek povijesti, jedna će žena riskirati vlastiti život kako bi sačuvala nadu čovječanstva. U svijetu razdiranom nasiljem, vjerom i žrtvom započinje borba koja neće odlučiti samo sudbinu jednoga kraljevstva, nego i budućnost cijeloga čovječanstva.. Važna obavijest prijaviteljima:. Uvažavamo samo jednu prijavu po prijavitelju. Dakle, nije potrebno višekratno prijavljivanje, dapače, sve prijavitelje koji se budu prijavljivali više puta, diskvalificirat ćemo.. Prijava za besplatne ulaznice: klik. Ulaznice po cijeni od 3,50 EUR za predstave u 16:00 sati (2D i 3D) te 3,50 EUR za večernje predstave (3D predstave 4,00 EUR) u prodaji na blagajnama kina jedan sat prije početka "
+    },
+    {
+      "naslov": "PRIPREMITE SE: Prekidi u isporuci električne energije",
       "objavljeno": "2026-12-08",
       "vrijedi_do": "2026-12-09",
       "link": "https://valpovstina.info/2026/12/08/pripremite-se-prekidi-u-isporuci-elektricne-energije-80/",
@@ -508,13 +511,6 @@ export const scrapedContent = {
       "vrijedi_do": "2026-12-12",
       "link": "https://valpovstina.info/2026/12/08/bogat-blagdanski-program-ovoga-tjedna-u-beliscu/",
       "tekst": "BELIŠĆE I ovoga tjedna Belišće donosi raznovrstan blagdanski program za sve generacije, uz tradicionalnu potragu za blagom, božićne sadržaje, glazbene nastupe i adventsko druženje.. Muzej „Belišće“ organizira tradicionalnu „Potragu za blagom u Muzeju Belišće – četiri svijeta, jedno blago“, koja će se održavati od srijede, 9. prosinca, do petka, 11. prosinca , u terminima od 10 do 12 te od 17 do 19 sati.. U četvrtak, 10. prosinca , u Palači Gutmann održat će se Božićna radionica za odrasle s početkom u 17 sati , dok Centar za kulturu od 18 sati organizira radionicu i igre za djecu pod nazivom „Božić u kazalištu“.. Glazbeni program nastavlja se u petak, 11. prosinca , kada će s početkom u 18 sat i nastupiti Osnovna glazbena škola „M. P. Katančića“ iz Valpova i MPD Bocanjevački pajdaši. Posjetitelje tijekom programa očekuje i bogata ponuda izlagača s raznovrsnom hranom, pićem i ostalim proizvodima.. U subotu, 12. prosinca , u 17 sati započet će program paljenja treće adventske svijeće, nakon kojeg slijedi glazbeni nastup dobro poznatog belišćanskog dua Andreje Kristić i Mateja Vidranskog.. I ove će subote najmlađe, ali i one nešto starije, u svom foto kutku dočekati Djed Božićnjak, pozivajući ih na druženje i fotografiranje za uspomenu. Posjetitelje će i tijekom subotnjeg programa pratiti bogata ponuda hrane, pića i drugih proizvoda naših izlagača.."
-    },
-    {
-      "naslov": "Obavijest o prekidu isporuke vode za ljudsku potrošnju",
-      "objavljeno": "2026-12-08",
-      "vrijedi_do": "2026-12-08",
-      "link": "https://valpovstina.info/2026/12/08/obavijest-o-prekidu-isporuke-vode-za-ljudsku-potrosnju-12/",
-      "tekst": "VALPOVO VODOVOD OSIJEK d.o.o. Podružnica Valpovo obavještava korisnike usluge javne vodoopskrbe o prekidu isporuke vode za ljudsku potrošnju.. Danas. 8.12.2026. godine, zbog kvara na vodoopskrbnoj mreži bit će obustavljena isporuka vode za ljudsku potrošnju na području grada Valpovo, ulica Matije Gupca, Vladimira Nazora, A.B.Šimića, Gajeva, Florijanova, D.Cesarića, u predviđenom trajanju od 14:00h do 16:00h.. Molimo korisnike za razumijevanje!."
     },
     {
       "naslov": "OTVORENJE IZLOŽBE „Valpovački šahovski potezi“ u Muzeju Valpovštine",
@@ -529,13 +525,6 @@ export const scrapedContent = {
       "vrijedi_do": "2026-12-12",
       "link": "https://valpovstina.info/2026/12/07/bozicno-izdanje-buvljaka-bez-novca-u-valpovu/",
       "tekst": "VALPOVO Razmijenite božićne ukrase umjesto kupnje novih: Blagdansko izdanje “Buvljaka bez novca” u Valpovu. Posljednji ovogodišnji “Buvljak bez novca”, u sklopu projekta “Valpovo – Najčišći grad u Hrvatskoj”, održat će se u subotu, 12. prosinca 2026. godine, od 10:00 do 12:00 sati u prostoru valpovačkog Agroparka.. Nakon tri uspješna izdanja posvećena razmjeni sezonske odjeće i obuće, prosinački buvljak donosi prigodnu blagdansku temu i to razmjenu božićnih dekoracija i ukrasa. Blagdansko razdoblje svake godine donosi pojačanu potrošnju i velike količine plastičnog otpada, a božićni ukrasi koji nam više ne odgovaraju stilom ili bojom često završe na dnu tavana ili u smeću. Cilj ovog izdanja buvljaka je ponuditi građanima jednostavnu, besplatnu i ekološku alternativu kupnji novih dekoracija.. Građani mogu donijeti čiste, očuvane i ispravne božićne ukrase koje više ne planiraju koristiti te ih zamijeniti za dekoracije koje su donijeli drugi sugrađani. To mogu biti kuglice, figurice, stolne dekoracije, mašne, svijećnjaci, božićni stolnjaci ili ispravne lampice. Organizatori mole posjetitelje da donose isključivo neoštećene predmete i provjereno ispravnu rasvjetu kako bi svi izloženi ukrasi bili odmah spremni za korištenje. Kao i u prethodnim izdanjima, maksimalan broj predmeta koji se može donijeti je 5 komada.. Na buvljak su dobrodošli i oni građani koji ovoga puta nemaju ukrasa za donijeti, a žele besplatno preuzeti dekoracije i uljepšati svoj dom za nadolazeće blagdane.. Grad Valpovo i projektni tim pozivaju sve sugrađane da ove subote svrate u Agropark, osvježe izgled svojih božićnih drvca bez dodatnog troška i podrže praksu kružnog gospodarstva u lokalnoj zajednici.."
-    },
-    {
-      "naslov": "UZ DAN GRADA VALPOVA 2026.: Ovo su ljudi koji su Valpovo činili boljim – upoznajte ovogodišnje laureate",
-      "objavljeno": "2026-12-07",
-      "vrijedi_do": "2026-12-08",
-      "link": "https://valpovstina.info/2026/12/07/uz-dan-grada-valpova-2026-ovo-su-ljudi-koji-su-valpovo-cinili-boljim-upoznajte-ovogodisnje-laureate/",
-      "tekst": "VALPOVO Sutra je 8. prosinca, Dan Grada Valpova. Dan kada Valpovo ne slavi samo svoju povijest, nego i svoje ljude.. Na svečanoj sjednici Gradskog vijeća, na sam Dan grada, bit će uručena javna priznanja Grada Valpova za 2026. godinu zaslužnim pojedincima za njihova postignuća i djelovanje.. Odbor za dodjelu javnih priznanja na svojoj 4. sjednici održanoj 19. studenoga 2026. godine razmotrio je sve pristigle inicijative, a vijećnici Gradskog vijeća na svojoj 14. sjednici donijeli su odluku o dobitnicima.. Ove godine priznanja dobiva šest laureata. Šest različitih priča. Jedna zajednička poruka: Valpovo se gradi srcem.. Plaketa „Grb Grada Valpova“. Helena Štrok – postolarica koja 34 godine čuva tradicijski obrt koji izumire. Inicijativu za Helenu Štrok podnijelo je Udruženje obrtnika Valpovo. Helena Štrok rođena je 1968. godine u Osijeku, gdje je završila obrtničku školu, smjer izrađivač gornjišta obuće – postolar. Nakon škole zaposlila se kod poznatog majstora Mihajla Kiša u Osijeku, koji ju je dodatno obučavao.. Godine 1992., za vrijeme Domovinskog rata, u Valpovu je otvorila svoju obrtničku postolarsku radnju MOCCASIN – prije više od 34 godine.. Unatoč zdravstvenim problemima, nikada nije prestajala s radom.. Riječ je o tradicijskom obrtu koji polako izumire, a Helena Štrok je jedina u gradu Valpovu i cijeloj Valpovštini koja građanima pruža te vrijedne usluge.. Aktivno je uključena u rad Udruženja obrtnika Valpovo, a u nekoliko mandata obnašala je i funkciju člana Skupštine udruženja, te je svojim radom i zalaganjem dala veliki doprinos radu Udruženja.. Helena Štrok nije samo postolarica. Ona je čuvarica jednog zanata, jednog vremena i jedne valpovačke ulice.. Darko Markota – krv darovao 102 puta, spasio više od 300 ljudi. Inicijativu za Darka Markotu podnijelo je Gradsko društvo Crvenog križa Valpovo. Darko Markota rođen je 1961. godine. Višestruki je dobrovoljni darivatelj krvi koji je krv darovao 102 puta , čime je u doslovnom smislu spasio više od tristo ljudi.. Svoj humanitarni put započeo je 1994. godine, vođen iskrenom željom da pomogne drugima bez ikakve osobne koristi.. Tijekom tri desetljeća predanosti vrijednostima humanosti, postao je simbol nesebičnosti, solidarnosti i dobrote – temeljnih vrijednosti koje čine tkivo naše zajednice.. Njegova ustrajnost i dosljednost u darivanju krvi nadilaze brojke. Svaka osoba kojoj je pomogao ostaje trajni dokaz snage jednog plemenitog čina.. Darko Markota nije samo darivatelj, "
     },
     {
       "naslov": "Mons. Antun Škvorčević, biskup požeški u miru predvodi svečanu misu na crkveni god 8. prosinca",
@@ -566,13 +555,6 @@ export const scrapedContent = {
       "tekst": "OSIJEK/VALPOVO – Valpovo će imati svog predstavnika na jednom od najljepših adventskih koncerata u Slavoniji.. Međunarodni operni trio EUROPSKA 3 BARITONA održat će svečani božićni koncert u utorak, 15. prosinca 2026. u 20 sati u Konkatedrali sv. Petra i Pavla u Osijeku. A uz tri baritona – na gitari će ih pratiti naš Marko Glavica, voditelj Music Art Incubatora u Valpovu. Uz osnivača projekta, prvaka osječke Opere Dalibora Hanzaleka , pred domaću publiku stižu češki bariton Robin Červinek i poljski solist Dariusz Perczak. Glazbena pratnja će im biti Marko Glavica – gitara i Igor Valeri – orgulje i klavijature.. Marko Glavica je Valpovčanima dobro poznat kao voditelj Music Art Incubatora u Valpovu – mjesta gdje mladi glazbenici uče, vježbaju i rastu. Sada će ga publika moći čuti u potpuno drugačijem, svečanom ambijentu – u Konkatedrali, uz tri europska baritona.. To je još jedna potvrda koliko Valpovo ima glazbenika koji ravnopravno staju uz bok velikim europskim imenima.. Nakon ljetnog nastupa na Osječkom ljetu kulture, trio u adventskom izdanju spaja tradicionalne hrvatske i klasične božićne pjesme sa sakralnim pjesmama i prelijepim svjetskim evergreenima poput Caruso od L. Dalle i Vivo per lei. „Konkatedrala ima specifičnu akustiku i težinu koja traži drugačiji pristup od kazališne pozornice ili ljetnog nastupa na otvorenom. Nakon odličnog prijema na Osječkom ljetu kulture, željeli smo Osječanima u prosincu ponuditi večer u kojoj se domaća publika može opustiti uz poznate melodije, božićni ugođaj i tri različita baritonska temperamenta iz triju europskih tradicija“, poručio je uoči koncerta Dalibor Hanzalek.. Sva trojica solista imaju bogate međunarodne karijere na europskim opernim pozornicama – Beč, Prag, Varšava, Graz, Trst, Budimpešta, Tokyo – a zajednički su projekt u proteklih godinu dana predstavili od Opatije i Zadra do Slavonije.. Ulaznice: 25 EUR – u prodaji online (Koncert.hr; Eventim.hr) i fizički u Osijeku na prodajnim mjestima Eventima. Europska 3 Baritona i Valpovština info vas vode na koncert beslatno!. Organizator koncerta daruje dvije besplatne ulaznice sretnom dobitniku kojeg odabiremo računalno.. Ako želite besplatno otići na koncert i nekoga povesti sa sobom, JEDNOSTAVO SE PRIJAVITE !. PRIJAVE ZA BESPLATNE ULAZNICE – KLIK!. Sretnog dobitnika izabrat ćemo na Dan Grada Valpova, 8. prosinca u 12 sati!. Sretni dobitnik dvije ulaznice za koncert Tri baritona je :. Davor Forgić. Svi sudionici:. Katica Komaro"
     },
     {
-      "naslov": "VIŠE OD TRI DESETLJEĆA JAVNIH PRIZNANJA GRADA VALPOVA: Od 1995. do danas – priča o ljudima koji su gradili Valpovo",
-      "objavljeno": "2026-12-04",
-      "vrijedi_do": "2026-12-08",
-      "link": "https://valpovstina.info/2026/12/04/vise-od-tri-desetljeca-javnih-priznanja-grada-valpova-od-1995-do-danas-prica-o-ljudima-koji-su-gradili-valpovo/",
-      "tekst": "VALPOVO Ima gradova koji se pamte po zgradama. Valpovo se pamti po ljudima.. Već 31 godinu , od 1995. godine, Grad Valpovo svoje najzaslužnije građane, udruge i ustanove nagrađuje javnim priznanjima. Tradicionalno, povodom Dana grada Valpova, 8. prosinca. Iza svake plakete stoji jedno ime. Iza svakog imena – jedan život utkan u Valpovo.. Sve je počelo 1995. godine. Temelj svega je Odluka o javnim priznanjima Grada Valpova , objavljena u „Službenom glasniku Grada Valpova“ br. 9/95.. Ta je Odluka kasnije mijenjana i dopunjavana ali njezina poruka ostala je ista: Grad ne zaboravlja one koji su ga gradili.. Priznanja predlaže Odbor za dodjelu javnih priznanja , koji imenuje Gradsko vijeće. Svake jeseni Odbor objavljuje javni poziv, građani, udruge i ustanove podnose inicijative, a konačnu odluku donosi Gradsko vijeće.. Četiri priznanja – četiri vrste zasluga. POČASNI GRAĐANIN GRADA VALPOVA Najviše priznanje. Za one koji su osobno i izuzetno doprinijeli napretku Grada, Osječko-baranjske županije i Republike Hrvatske, te promidžbi hrvatskog gospodarstva, kulture i športa u svijetu.. PLAKETA „GRB GRADA VALPOVA“ Za izuzetna ostvarenja u gospodarskom životu Grada, kao i doprinos u obrani i očuvanju opstojnosti Republike Hrvatske. Svake godine dodjeljuje se najviše do tri plakete.. PLAKETA „MATIJA PETAR KATANČIĆ“ Nazvana po najpoznatijem Valpovčaninu, prosvjetitelju i znanstveniku. Dodjeljuje se za izuzetan doprinos prosvjeti i kulturi, športu te duhovnom i društvenom životu Grada. Za svako područje može se dodijeliti do tri priznanja godišnje.. ZLATNA PLAKETA „PEČAT GRADA VALPOVA“ Za životno djelo. Za one za koje se može reći da su „utkali sve svoje sposobnosti i mogućnosti“ u jedno djelo i time dali nemjerljiv doprinos Valpovu. Dodana je izmjenama Odluke 2004. godine i od tada je postala najemotivniji trenutak svake svečanosti.. Lica koja pamtimo – od 1999. do danas. U tri desetljeća kroz ovaj sustav prošlo je na stotine imena. Prvi laureati proglašeni su u prosincu 1995. godine (kada su počasnim građanima proglašeni biskup Ćiril Kos i glumac Fabijan Šovagović. Ovo su samo neka – ali svako od njih je priča za sebe:. Mijo Lončarić – 1999., Plaketa „Matija Petar Katančić“ Jedan od najuglednijih hrvatskih dijalektologa, poznavatelj kajkavice, dobitnik Nagrade J. J. Strossmayer i Medalje Franz Miklošič. Rođen u Reki kod Koprivnice, ali svojim znanstvenim radom usko vezan i za Valpovo. Primjer da Grad nagrađuje i one koji nisu rođeni u Valpovu, ali s"
-    },
-    {
       "naslov": "Obavijest o privremenom zatvaranju ceste",
       "objavljeno": "2026-12-03",
       "vrijedi_do": "2026-12-19",
@@ -585,13 +567,6 @@ export const scrapedContent = {
       "vrijedi_do": "2026-12-16",
       "link": "https://valpovstina.info/2026/11/28/zapocinje-devetnica-bezgresnom-zacecu-bdm/",
       "tekst": "VALPOVO Zvonko Mrak, župnik župe Bezgrešnog začeća Blažene Djevice Marije objavio je župne oglase i misao za 1. nedjelju došašća, 29.studenoga 2026. godine.. ŽUPA BEZGREŠNOG ZAČEĆA BDM VALPOVO. ŽUPNI OGLASI. 29.studenog 2026.. 1.nedjelja došašća – B –. Nedjeljne mise su u 8:00, 9:30 i 18:30. Mise radnim danom, od ponedjeljka do petka su u 18:30 i subotom u 8:00.. Župni ured je otvoren od ponedjeljka do petka od 9:00 do 11:00 i od 17:00 do 18:00.. OTVORENA CRKVA je od 9:00 do 12:00 s dežurstvom i sat vremena prije mise.. Marijina legija ima sastanak svakog utorka u 17:00.. Laička muška m olitvena zajednica “Vojska Kristova” ima susrete svakog četvrtka u 19:30 u pastoralnom centru, a 4. četvrtka u mjesecu sudjeluje na župnom klanjanju.. Dječji župni zbor Mirjam, 1. do 8. razred, ima pjevanje petkom u 12:30.. Ministranti OŠ, 1. do 8. razred, imaju sastanak petkom u 12:30.. Župna kateheza za krizmanike je u utorak u 19:30 ili u 20:30.. Župna kateheza za prvopričesnike je utorkom u 9:00 ili 15:00.. Župna kateheza za 2. r. osnovne škole je ponedjeljkom u 15:30.. Župna kateheza 1. razred srednje škole je srijedom u 19:30.. Paljenje adventske svijeće je u subotu, uoči nedjelja došašća pred župnom crkvom u Valpovu u 17:30.. Pšenicu za Božić danas prodaje Zajednica vjera i svjetlo. Prihod je za Vjeru i svjetlo.. Devetnica Bezgrešnom začeću BDM je do 7. prosinca. Mise u devetnici će voditi uglavnom župnici Valpovačkog dekanata:. Nikola dolazi u nedjelju, 6. 12. u 10:30.. Pokret Božjeg milosrđa ima mjesečni susret u četvrtak poslije svete mise.. Prvi petak u mjesecu posvećen je pobožnosti Presvetom Srcu Isusovom. Ispovijed za prvi petak je sat vremena prije mise. Misa je s propovijedi. Pobožnost je na prvi petak poslije mise, euharistijski blagoslov i meditativna molitva s litanijama i posvetom molitvom Srcu Isusovom.. Prva subota u mjesecu posvećena je molitvi za duhovna.. Molitvena zajednica »Vojska Kristova« predvodi molitvu krunice na prvu subotu u mjesecu u 9:00 pred kipom Gospe Marije Pomoćnice kod centra kulture u Valpovu.. Župni listić: devetnica Bezgrešnom začeću BDM i raspored ispovijedi za Božić uzmite poslije mise.. Božićna ispovijed bolesnika u Valpovu: za bolesnike, koji mogu doći u crkvu, 14. prosinca, ponedjeljak, od 10:00, misa u 11:00, s bolesničkim pomazanjem za one koji imaju uvjeta. Božićna ispovijed bolesnika u Valpovu: po kućama, uz prijavu u župnom uredu, 16. prosinca, srijeda, od 9:00.. Župno hodočašće putovima s"
-    },
-    {
-      "naslov": "CHRISTMAS GRAFFITI JAM: Atraktivan početak Adventa u Valpovu",
-      "objavljeno": "2026-11-28",
-      "vrijedi_do": "2026-12-08",
-      "link": "https://valpovstina.info/2026/11/28/christmas-graffiti-jam-atraktivan-pocetak-adventa-u-valpovu/",
-      "tekst": "VALPOVO U skladu s tradicijom danas prijepodne započela je valpovačka zimska čarolija.. Petu godinu zaredom okupili su se grafiteri koji će svojim entuzijazmom, talentom i bojama oslikati božićne motive koji će upotpuniti stilizirano seoce na središnjem valpovačkom trgu u danima adventa. Šteta što je vrijeme u skladu s godišnjim dobom pa ne pruža ugodnije okruženje za rad i šetnju na otvorenom, a svejedno, ako uhvatite vremena prošećite malo do trga da im date podršku.. Kako nas je izvijestio organizator, u ekipi je osam veličanstvenih:. Alen Miler (Mr.P), Kutina, Vedran Bjelobradić (Rebus), Osijek, Marko Janković (Blaze) Zagreb, Matija Vnučec (Matek), Garešnica, Nenad Krahulec (Skel) Osijek, Srđan Toth (Moler) Osijek, Tomislav Moravek (Mor), Valpovo i Davor Šokac (Sedam), Valpovo, a za glazbu je zadužen MEFA iz Udruge REVOLUTION.. Bit će to skladna završnica uređenja središta grada za kalendarski kraj godine kojeg uz iščekivanje Božića i Nove godine zaokružuje i Dan grada 8. prosinca.. Pripreme su započele već prije nekoliko dana pa je pred župnom crkvom niknuo stilizirani adventski vijenac u kojem će večeras biti zapaljena prva svijeća – svijeća NADE, a cijelom dužinom trga brojni svijetleći ukrasi koji će večeras bljesnuti punim sjajem.."
     },
     {
       "naslov": "Mobilna ambulanta na području Grada Valpova – prosinac 2026.",
