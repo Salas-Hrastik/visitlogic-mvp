@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-09 20:18 UTC
+// Zadnje skrapanje: 2026-12-10 22:13 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,15 +9,23 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-09T20:18:52.755Z",
+    "zadnje_azuriranje": "2026-12-10T22:13:40.259Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
       "https://zupavalpo.wixsite.com/zupa-valpovo"
     ],
-    "broj_dogadanja": 12
+    "broj_dogadanja": 11
   },
   "novosti_tz": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – TRADICIJA JE NASTAVLJENA",
+      "datum": "pro 10, 2026",
+      "datum_iso": "2026-12-10",
+      "kratki_opis": "Sinoć je u dvorani Centra kulture „Matija Petar Katančić“ održan koncert pod nazivom „Zlatni dečki električnih nota gradu Valpovu“. Već je postala tradicijom nastup ...",
+      "link": "https://tz.valpovo.hr/2026/12/10/advent-u-valpovu-2026-tradicija-je-nastavljena/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-zlatni-decki-elektricnih-nota-01.jpg"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – VANILLA BAND RASPLESAO VALPOVČANE I NJIHOVE GOSTE",
       "datum": "pro 09, 2026",
@@ -89,17 +97,15 @@ export const scrapedContent = {
       "kratki_opis": "Sinoć je u sklopu Adventa u Valpovu, u posebnom ambijentu kapelice Sv. Trojstva dvorca Prandau-Normann, održan koncert „Europski suputnici Petrice Kerempuha“. Mezzosopranistica Sofija Cingula ...",
       "link": "https://tz.valpovo.hr/2026/12/03/advent-u-valpovu-2026-vecer-klasicne-glazbe/",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-vecer-klasicne-glazbe-01.jpg"
-    },
-    {
-      "naslov": "DRUŠTVENI CENTAR VALPOVO NASTAVLJA S AKTIVNOSTIMA I U 2027. GODINI!",
-      "datum": "pro 03, 2026",
-      "datum_iso": "2026-12-03",
-      "kratki_opis": "Iako se projekt Društvenog centra Valpovo završio, naš centar nikada nije prestao živjeti. Već više od dvije godine svakodnevno se družimo, učimo, stvaramo i ...",
-      "link": "https://tz.valpovo.hr/2026/12/03/drustveni-centar-valpovo-nastavlja-s-aktivnostima-i-u-2027-godini/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/plan-aktivnosti-drustvenog-centra-valpovo.jpg"
     }
   ],
   "novosti_grad": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – TRADICIJA JE NASTAVLJENA",
+      "datum": "10. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/10/advent-u-valpovu-2026-tradicija-je-nastavljena/"
+    },
     {
       "naslov": "Valpovo proslavilo Dan grada: Novi prijatelji, investicije i javna priznanja",
       "datum": "09. 12. 2026.",
@@ -135,12 +141,6 @@ export const scrapedContent = {
       "datum": "06. 12. 2026.",
       "kratki_opis": "",
       "link": "https://valpovo.hr/2026/12/06/advent-u-valpovu-2026-sveti-nikola-darivao-najmlade-valpovcane/"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU: VESELJE MEĐU ADVENTSKIM KUĆICAMA I OKO NJIH",
-      "datum": "06. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/06/advent-u-valpovu-veselje-medu-adventskim-kucicama-i-oko-njih/"
     }
   ],
   "manifestacije_aktualne": [
@@ -237,17 +237,6 @@ export const scrapedContent = {
     }
   ],
   "dogadanja": [
-    {
-      "naziv": "ŠESTA VALPOVAČKA STAZA ZDRAVLJA",
-      "datum_od": "2026-10-01",
-      "datum_do": "2026-10-01",
-      "datum_tekst": "1. listopada",
-      "vrijeme": "",
-      "opis": "Povodom obilježavanja Međunarodnog dana starijih osoba (1. listopada), Turistička zajednica Grada Valpova i Grad Valpovo, u suradnji s Gradskim društvom Crvenog križa Valpovo i HKUD-om „Valpovo 1905“, pozivaju sve građane i goste – osobito starije sugrađane – ",
-      "link": "https://tz.valpovo.hr/2026/09/24/sesta-valpovacka-staza-zdravlja/",
-      "izvor": "tz.valpovo.hr",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/09/Turisticka-zajednica-valpovacka-staza-zdravlja-2026-face2.jpg"
-    },
     {
       "naziv": "OBILJEŽAVANJE MEĐUNARODNOG DANA RIJEKE DRAVE NA ODMORIŠTU LABOV U NARDU",
       "datum_od": "2026-10-03",
@@ -486,6 +475,20 @@ export const scrapedContent = {
   "valpovstina": [
     {
       "naslov": "PRIPREMITE SE: Prekidi u isporuci električne energije",
+      "objavljeno": "2026-12-10",
+      "vrijedi_do": "2026-12-11",
+      "link": "https://valpovstina.info/2026/12/10/pripremite-se-prekidi-u-isporuci-elektricne-energije-82/",
+      "tekst": "VALPOVŠTINA Prema obavijesti HEP ODS-a, u petak, 11. prosinca 2026. godine, najavljeni su prekidi u isporuci električne energije zbog planiranih radova.. Radovi će se obavljati u :. BELIŠĆU , u ulicama ANTUNA MATIJE RELJKOVIĆA 3/A, 5, IVANE BRLIĆ-MAŽURANIĆ 2-12 par, 1-13 nep, TINA UJEVIĆA 2-38 par, 1-21 nep, ULICA KRALJA TOMISLAVA 114-130 par, ULICA PETRA ZRINSKOG 34-132 par. INTERVENTNO ISKLJUČENJE, u vremenu od 8:30 – 11:30 sati.."
+    },
+    {
+      "naslov": "„Bajkovita knjižnica” u suradnji s EDUKIDO Valpovo",
+      "objavljeno": "2026-12-10",
+      "vrijedi_do": "2026-12-14",
+      "link": "https://valpovstina.info/2026/12/10/bajkovita-knjiznica-u-suradnji-s-edukido-valpovo/",
+      "tekst": "VALPOVO Gradska knjižnica i čitaonica Valpovo u suradnji s EDUKIDO – Edukacija s Legićima organizira posebnu radionicu/pričaonicu „Bajkovite knjižnice”.. Radikonica je namijenjena djeci od 5 do 11 godina, koja će se održati u ponedjeljak, 14. prosinca 2026., od 16: 30 do 17: 30 sati.. Očekuje nas sat vremena ispunjen pričama, maštom, kreativnošću i igrom!. Sudjelovanje na radionici je besplatno, a prijave su obavezne.. Roditelji svoju djecu mogu prijaviti na broj telefona 651-499, putem Facebooka i Instagrama Knjižnice ili e-mailom na gradska_knjiznica_valpovo@yahoo.com.. Veselimo se druženju s malim kreativcima!."
+    },
+    {
+      "naslov": "PRIPREMITE SE: Prekidi u isporuci električne energije",
       "objavljeno": "2026-12-09",
       "vrijedi_do": "2026-12-10",
       "link": "https://valpovstina.info/2026/12/09/pripremite-se-prekidi-u-isporuci-elektricne-energije-81/",
@@ -497,13 +500,6 @@ export const scrapedContent = {
       "vrijedi_do": "2026-12-13",
       "link": "https://valpovstina.info/2026/12/09/s-nama-u-kino-besplatno-raspored-filmskih-predstava-14/",
       "tekst": "VALPOVO Kino korner Centra za kulturu Matija Petar Katančić u Valpovu, našim vjernim čitateljima i ove će kino sezone poklanjati po tri besplatne ulaznice za kino predstavu.. Da biste postali dobitnikom besplatne ulaznice, potrebno je popuniti prijavu i imati malo sreće, jer imena dobitnika se izvlače programom Random.org.. RASPORED PRIKAZIVANJA FILMOVA ZA VIKEND 11.-13. PROSINCA. Petak, subota i nedjelja u 16:00 sati. „Asterix: Kraljevstvo Nubije“. Žanr: Animirani, SINKRONIZIRANO!. U kinima od: 10.12.2026.. Trajanje: 86 minuta. Uloge : David Vurdelja, Krunoslav Klabučar, Neon Kovač, Ranko Zidarić, Mario Petreković, Magdalena Zatko, Igor Mirković, Jadranka Đokić, Lucija Šerbedžija, Pero Juričić…. Sadržaj: Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu!. Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli protuotrov i spasili svoje selo, Asterix i Obelix kreću na urnebesno putovanje u daleko Kraljevstvo Nubije. Pred njima je pustolovina ispunjena opasnostima, neočekivanim susretima i prepoznatljivim galskim humorom za cijelu obitelj.. Petak, subota i nedjelja u 19:00 sati. Godina nulta: Kristovo rođenje. Žanr: Drama, Triler. U kinima od: 10.12.2026.. Trajanje: 90 min. Uloge: Deva Cassel, Sam Worthington, Jim Caviezel, Gael García Bernal. Sadržaj: Od redatelja Alejandra Monteverdea, autora velikog filmskog hita Zvuk slobode, stiže epski povijesni spektakl koji iz nove perspektive oživljava jednu od najvažnijih priča u povijesti čovječanstva. Dok se carstvo nalazi na rubu propasti, a okrutni kralj, obuzet strahom od proročanstva, naređuje krvavi progon novorođenčeta za koje vjeruje da će promijeniti tijek povijesti, jedna će žena riskirati vlastiti život kako bi sačuvala nadu čovječanstva. U svijetu razdiranom nasiljem, vjerom i žrtvom započinje borba koja neće odlučiti samo sudbinu jednoga kraljevstva, nego i budućnost cijeloga čovječanstva.. Važna obavijest prijaviteljima:. Uvažavamo samo jednu prijavu po prijavitelju. Dakle, nije potrebno višekratno prijavljivanje, dapače, sve prijavitelje koji se budu prijavljivali više puta, diskvalificirat ćemo.. Prijava za besplatne ulaznice: klik. Ulaznice po cijeni od 3,50 EUR za predstave u 16:00 sati (2D i 3D) te 3,50 EUR za večernje predstave (3D predstave 4,00 EUR) u prodaji na blagajnama kina jedan sat prije početka "
-    },
-    {
-      "naslov": "PRIPREMITE SE: Prekidi u isporuci električne energije",
-      "objavljeno": "2026-12-08",
-      "vrijedi_do": "2026-12-09",
-      "link": "https://valpovstina.info/2026/12/08/pripremite-se-prekidi-u-isporuci-elektricne-energije-80/",
-      "tekst": "VALPOVŠTINA Prema obavijesti HEP ODS-a, u srijedu, 9. prosinca 2026. godine, najavljeni su prekidi u isporuci električne energije zbog planiranih radova.. Radovi će se obavljati u :. BELIŠĆ U, u Ulici MATIJE GUPCA 88-136 par., u vremenu od 9:30 – 10:30 sati,. BELIŠĆU , u ulicama JOSIPA RAČIĆA 2-14 par, 1-11 nep, ULICA KRALJA TOMISLAVA 36, 25-91 nep. u vremenu od 8:30 – 9:30 sati.. U slučaju lošeg vremena radovi se odgađaju.."
     },
     {
       "naslov": "Bogat blagdanski program ovoga tjedna u Belišću",
