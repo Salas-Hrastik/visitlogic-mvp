@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-10 22:13 UTC
+// Zadnje skrapanje: 2026-12-11 23:04 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,7 +9,7 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-10T22:13:40.259Z",
+    "zadnje_azuriranje": "2026-12-11T23:04:51.811Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
@@ -101,6 +101,12 @@ export const scrapedContent = {
   ],
   "novosti_grad": [
     {
+      "naslov": "Godišnji plan obavljanja civilne službe za 2027. godinu za Grad Valpovo",
+      "datum": "11. 12. 2026.",
+      "kratki_opis": "Godišnji plan obavljanja civilne službe za 2027. godinu za Grad Valpovo",
+      "link": "https://valpovo.hr/2026/12/11/godisnji-plan-obavljanja-civilne-sluzbe-za-2027-godinu-za-grad-valpovo/"
+    },
+    {
       "naslov": "ADVENT U VALPOVU 2026. – TRADICIJA JE NASTAVLJENA",
       "datum": "10. 12. 2026.",
       "kratki_opis": "",
@@ -135,12 +141,6 @@ export const scrapedContent = {
       "datum": "07. 12. 2026.",
       "kratki_opis": "",
       "link": "https://valpovo.hr/2026/12/07/otvorena-godisnja-izlozba-fotokluba-valpovo-kad-svjetlo-promijeni-pricu-ic/"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – SVETI NIKOLA DARIVAO NAJMLAĐE VALPOVČANE",
-      "datum": "06. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/06/advent-u-valpovu-2026-sveti-nikola-darivao-najmlade-valpovcane/"
     }
   ],
   "manifestacije_aktualne": [
@@ -474,6 +474,20 @@ export const scrapedContent = {
   ],
   "valpovstina": [
     {
+      "naslov": "Božićno izdanje Buvljaka bez novca u Valpovu",
+      "objavljeno": "2026-12-11",
+      "vrijedi_do": "2026-12-12",
+      "link": "https://valpovstina.info/2026/12/11/bozicno-izdanje-buvljaka-bez-novca-u-valpovu/",
+      "tekst": "VALPOVO Razmijenite božićne ukrase umjesto kupnje novih: Blagdansko izdanje “Buvljaka bez novca” u Valpovu. Posljednji ovogodišnji “Buvljak bez novca”, u sklopu projekta “Valpovo – Najčišći grad u Hrvatskoj”, održat će se u subotu, 12. prosinca 2026. godine, od 10:00 do 12:00 sati u prostoru valpovačkog Agroparka.. Nakon tri uspješna izdanja posvećena razmjeni sezonske odjeće i obuće, prosinački buvljak donosi prigodnu blagdansku temu i to razmjenu božićnih dekoracija i ukrasa. Blagdansko razdoblje svake godine donosi pojačanu potrošnju i velike količine plastičnog otpada, a božićni ukrasi koji nam više ne odgovaraju stilom ili bojom često završe na dnu tavana ili u smeću. Cilj ovog izdanja buvljaka je ponuditi građanima jednostavnu, besplatnu i ekološku alternativu kupnji novih dekoracija.. Građani mogu donijeti čiste, očuvane i ispravne božićne ukrase koje više ne planiraju koristiti te ih zamijeniti za dekoracije koje su donijeli drugi sugrađani. To mogu biti kuglice, figurice, stolne dekoracije, mašne, svijećnjaci, božićni stolnjaci ili ispravne lampice. Organizatori mole posjetitelje da donose isključivo neoštećene predmete i provjereno ispravnu rasvjetu kako bi svi izloženi ukrasi bili odmah spremni za korištenje. Kao i u prethodnim izdanjima, maksimalan broj predmeta koji se može donijeti je 5 komada.. Na buvljak su dobrodošli i oni građani koji ovoga puta nemaju ukrasa za donijeti, a žele besplatno preuzeti dekoracije i uljepšati svoj dom za nadolazeće blagdane.. Grad Valpovo i projektni tim pozivaju sve sugrađane da ove subote svrate u Agropark, osvježe izgled svojih božićnih drvca bez dodatnog troška i podrže praksu kružnog gospodarstva u lokalnoj zajednici.."
+    },
+    {
+      "naslov": "OTVORENJE IZLOŽBE „Valpovački šahovski potezi“ u Muzeju Valpovštine",
+      "objavljeno": "2026-12-11",
+      "vrijedi_do": "2026-12-12",
+      "link": "https://valpovstina.info/2026/12/11/otvorenje-izlozbe-valpovacki-sahovski-potezi-u-muzeju-valpovstine/",
+      "tekst": "VALPOVO U Muzeju Valpovštine će u Dvorcu Prandau – Norman 12. prosinca 2026. godine s početkom u 10:00 sati biti otvorena nova izložba „Valpovački šahovski potezi“.. Izložba je priređena u suradnji sa Šahovskim klubom „Hrvatska čitaonica“ iz Valpova povodom obilježavanja 75 godina od osnutka kluba i 144 godine od prvog zabilježenog spomena organiziranog igranja šaha u Valpovu.. Na izložbi će se posjetitelji moći upoznati sa dugogodišnjom poviješću igranja ove plemenite igre u Valpovu kao i sa istaknutim pojedincima koji su nastupali za valpovački klub od njegovog osnutka do današnjih dana.. Nakon svečanog otvorenja izložbe za posjetitelje će biti odigrana i simultanka na kojoj će se najboljoj hrvatskoj igračici i međunarodnoj šahovskoj majstorici Eni Cvitan suprotstaviti 20 igrača s područja Valpova i Valpovštine.. Radujemo se vašem dolasku!."
+    },
+    {
       "naslov": "PRIPREMITE SE: Prekidi u isporuci električne energije",
       "objavljeno": "2026-12-10",
       "vrijedi_do": "2026-12-11",
@@ -488,18 +502,11 @@ export const scrapedContent = {
       "tekst": "VALPOVO Gradska knjižnica i čitaonica Valpovo u suradnji s EDUKIDO – Edukacija s Legićima organizira posebnu radionicu/pričaonicu „Bajkovite knjižnice”.. Radikonica je namijenjena djeci od 5 do 11 godina, koja će se održati u ponedjeljak, 14. prosinca 2026., od 16: 30 do 17: 30 sati.. Očekuje nas sat vremena ispunjen pričama, maštom, kreativnošću i igrom!. Sudjelovanje na radionici je besplatno, a prijave su obavezne.. Roditelji svoju djecu mogu prijaviti na broj telefona 651-499, putem Facebooka i Instagrama Knjižnice ili e-mailom na gradska_knjiznica_valpovo@yahoo.com.. Veselimo se druženju s malim kreativcima!."
     },
     {
-      "naslov": "PRIPREMITE SE: Prekidi u isporuci električne energije",
-      "objavljeno": "2026-12-09",
-      "vrijedi_do": "2026-12-10",
-      "link": "https://valpovstina.info/2026/12/09/pripremite-se-prekidi-u-isporuci-elektricne-energije-81/",
-      "tekst": "VALPOVŠTINA Prema obavijesti HEP ODS-a, u četvrtak, 10. prosinca 2026. godine, najavljeni su prekidi u isporuci električne energije zbog planiranih radova.. Radovi će se obavljati u :. BIZOVCU, u Ulici KRALJA TOMISLAVA 31-59 nep., u vremenu od 8:30 – 10:30 sati,. VALPOVU , u ulicama MATIJE ANTUNA RELJKOVIĆA 26-80 par, 1, ULICA JANKA LESKOVARA 2-10 par, 1-19 nep, u vremenu od 08:30 – 10:00 sati,. BIZOVCU , u ulicama ANTE STARČEVIĆA 24-56 par, 31-37 nep, ULICA IVANA GUNDULIĆA 2-8 par, ULICA IVANA MAŽURANIĆA 2-8 par, 1-7 nep, VLADIMIRA NAZORA 34-44 par., u vremenu od 11:30 – 12:30 sati,. BELIŠĆU , u Ulici MATIJE GUPCA 91-143 nep , u vremenu od 10:30 – 11:30 sati,. BIZOVCU, u ulicama IVE PAVLIĆA 2-12 par, 1/A, ANTE STARČEVIĆA 2-22 par, 1-29 nep, VLADIMIRA NAZORA 2-32 par, 9, 19-25/C nep., u vremenu od 10:30 – 11:30 sati.. U slučaju lošeg vremena radovi se odgađaju.."
-    },
-    {
       "naslov": "S NAMA U KINO BESPLATNO: Raspored filmskih predstava",
       "objavljeno": "2026-12-09",
       "vrijedi_do": "2026-12-13",
       "link": "https://valpovstina.info/2026/12/09/s-nama-u-kino-besplatno-raspored-filmskih-predstava-14/",
-      "tekst": "VALPOVO Kino korner Centra za kulturu Matija Petar Katančić u Valpovu, našim vjernim čitateljima i ove će kino sezone poklanjati po tri besplatne ulaznice za kino predstavu.. Da biste postali dobitnikom besplatne ulaznice, potrebno je popuniti prijavu i imati malo sreće, jer imena dobitnika se izvlače programom Random.org.. RASPORED PRIKAZIVANJA FILMOVA ZA VIKEND 11.-13. PROSINCA. Petak, subota i nedjelja u 16:00 sati. „Asterix: Kraljevstvo Nubije“. Žanr: Animirani, SINKRONIZIRANO!. U kinima od: 10.12.2026.. Trajanje: 86 minuta. Uloge : David Vurdelja, Krunoslav Klabučar, Neon Kovač, Ranko Zidarić, Mario Petreković, Magdalena Zatko, Igor Mirković, Jadranka Đokić, Lucija Šerbedžija, Pero Juričić…. Sadržaj: Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu!. Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli protuotrov i spasili svoje selo, Asterix i Obelix kreću na urnebesno putovanje u daleko Kraljevstvo Nubije. Pred njima je pustolovina ispunjena opasnostima, neočekivanim susretima i prepoznatljivim galskim humorom za cijelu obitelj.. Petak, subota i nedjelja u 19:00 sati. Godina nulta: Kristovo rođenje. Žanr: Drama, Triler. U kinima od: 10.12.2026.. Trajanje: 90 min. Uloge: Deva Cassel, Sam Worthington, Jim Caviezel, Gael García Bernal. Sadržaj: Od redatelja Alejandra Monteverdea, autora velikog filmskog hita Zvuk slobode, stiže epski povijesni spektakl koji iz nove perspektive oživljava jednu od najvažnijih priča u povijesti čovječanstva. Dok se carstvo nalazi na rubu propasti, a okrutni kralj, obuzet strahom od proročanstva, naređuje krvavi progon novorođenčeta za koje vjeruje da će promijeniti tijek povijesti, jedna će žena riskirati vlastiti život kako bi sačuvala nadu čovječanstva. U svijetu razdiranom nasiljem, vjerom i žrtvom započinje borba koja neće odlučiti samo sudbinu jednoga kraljevstva, nego i budućnost cijeloga čovječanstva.. Važna obavijest prijaviteljima:. Uvažavamo samo jednu prijavu po prijavitelju. Dakle, nije potrebno višekratno prijavljivanje, dapače, sve prijavitelje koji se budu prijavljivali više puta, diskvalificirat ćemo.. Prijava za besplatne ulaznice: klik. Ulaznice po cijeni od 3,50 EUR za predstave u 16:00 sati (2D i 3D) te 3,50 EUR za večernje predstave (3D predstave 4,00 EUR) u prodaji na blagajnama kina jedan sat prije početka "
+      "tekst": "VALPOVO Kino korner Centra za kulturu Matija Petar Katančić u Valpovu, našim vjernim čitateljima i ove će kino sezone poklanjati po tri besplatne ulaznice za kino predstavu.. Da biste postali dobitnikom besplatne ulaznice, potrebno je popuniti prijavu i imati malo sreće, jer imena dobitnika se izvlače programom Random.org.. RASPORED PRIKAZIVANJA FILMOVA ZA VIKEND 11.-13. PROSINCA. Petak, subota i nedjelja u 16:00 sati. „Asterix: Kraljevstvo Nubije“. Žanr: Animirani, SINKRONIZIRANO!. U kinima od: 10.12.2026.. Trajanje: 86 minuta. Uloge : David Vurdelja, Krunoslav Klabučar, Neon Kovač, Ranko Zidarić, Mario Petreković, Magdalena Zatko, Igor Mirković, Jadranka Đokić, Lucija Šerbedžija, Pero Juričić…. Sadržaj: Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu!. Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli protuotrov i spasili svoje selo, Asterix i Obelix kreću na urnebesno putovanje u daleko Kraljevstvo Nubije. Pred njima je pustolovina ispunjena opasnostima, neočekivanim susretima i prepoznatljivim galskim humorom za cijelu obitelj.. Petak, subota i nedjelja u 19:00 sati. Godina nulta: Kristovo rođenje. Žanr: Drama, Triler. U kinima od: 10.12.2026.. Trajanje: 90 min. Uloge: Deva Cassel, Sam Worthington, Jim Caviezel, Gael García Bernal. Sadržaj: Od redatelja Alejandra Monteverdea, autora velikog filmskog hita Zvuk slobode, stiže epski povijesni spektakl koji iz nove perspektive oživljava jednu od najvažnijih priča u povijesti čovječanstva. Dok se carstvo nalazi na rubu propasti, a okrutni kralj, obuzet strahom od proročanstva, naređuje krvavi progon novorođenčeta za koje vjeruje da će promijeniti tijek povijesti, jedna će žena riskirati vlastiti život kako bi sačuvala nadu čovječanstva. U svijetu razdiranom nasiljem, vjerom i žrtvom započinje borba koja neće odlučiti samo sudbinu jednoga kraljevstva, nego i budućnost cijeloga čovječanstva.. Važna obavijest prijaviteljima:. Uvažavamo samo jednu prijavu po prijavitelju. Dakle, nije potrebno višekratno prijavljivanje, dapače, sve prijavitelje koji se budu prijavljivali više puta, diskvalificirat ćemo.. Prijava za besplatne ulaznice: klik. Dobitnici besplatnih ulaznica su:. Dražen Podboj. Amelie Kovačić. Sonja Lovrić. Sve prijave Sonja Lovrić Tena Kuna Alen Kovačić Amelie Kovačić Adriano Kovačić Patricija Kovač"
     },
     {
       "naslov": "Bogat blagdanski program ovoga tjedna u Belišću",
@@ -507,20 +514,6 @@ export const scrapedContent = {
       "vrijedi_do": "2026-12-12",
       "link": "https://valpovstina.info/2026/12/08/bogat-blagdanski-program-ovoga-tjedna-u-beliscu/",
       "tekst": "BELIŠĆE I ovoga tjedna Belišće donosi raznovrstan blagdanski program za sve generacije, uz tradicionalnu potragu za blagom, božićne sadržaje, glazbene nastupe i adventsko druženje.. Muzej „Belišće“ organizira tradicionalnu „Potragu za blagom u Muzeju Belišće – četiri svijeta, jedno blago“, koja će se održavati od srijede, 9. prosinca, do petka, 11. prosinca , u terminima od 10 do 12 te od 17 do 19 sati.. U četvrtak, 10. prosinca , u Palači Gutmann održat će se Božićna radionica za odrasle s početkom u 17 sati , dok Centar za kulturu od 18 sati organizira radionicu i igre za djecu pod nazivom „Božić u kazalištu“.. Glazbeni program nastavlja se u petak, 11. prosinca , kada će s početkom u 18 sat i nastupiti Osnovna glazbena škola „M. P. Katančića“ iz Valpova i MPD Bocanjevački pajdaši. Posjetitelje tijekom programa očekuje i bogata ponuda izlagača s raznovrsnom hranom, pićem i ostalim proizvodima.. U subotu, 12. prosinca , u 17 sati započet će program paljenja treće adventske svijeće, nakon kojeg slijedi glazbeni nastup dobro poznatog belišćanskog dua Andreje Kristić i Mateja Vidranskog.. I ove će subote najmlađe, ali i one nešto starije, u svom foto kutku dočekati Djed Božićnjak, pozivajući ih na druženje i fotografiranje za uspomenu. Posjetitelje će i tijekom subotnjeg programa pratiti bogata ponuda hrane, pića i drugih proizvoda naših izlagača.."
-    },
-    {
-      "naslov": "OTVORENJE IZLOŽBE „Valpovački šahovski potezi“ u Muzeju Valpovštine",
-      "objavljeno": "2026-12-08",
-      "vrijedi_do": "2026-12-12",
-      "link": "https://valpovstina.info/2026/12/08/otvorenje-izlozbe-valpovacki-sahovski-potezi-u-muzeju-valpovstine/",
-      "tekst": "VALPOVO U Muzeju Valpovštine će u Dvorcu Prandau – Norman 12. prosinca 2026. godine s početkom u 10:00 sati biti otvorena nova izložba „Valpovački šahovski potezi“.. Izložba je priređena u suradnji sa Šahovskim klubom „Hrvatska čitaonica“ iz Valpova povodom obilježavanja 75 godina od osnutka kluba i 144 godine od prvog zabilježenog spomena organiziranog igranja šaha u Valpovu.. Na izložbi će se posjetitelji moći upoznati sa dugogodišnjom poviješću igranja ove plemenite igre u Valpovu kao i sa istaknutim pojedincima koji su nastupali za valpovački klub od njegovog osnutka do današnjih dana.. Nakon svečanog otvorenja izložbe za posjetitelje će biti odigrana i simultanka na kojoj će se najboljoj hrvatskoj igračici i međunarodnoj šahovskoj majstorici Eni Cvitan suprotstaviti 20 igrača s područja Valpova i Valpovštine.. Radujemo se vašem dolasku!."
-    },
-    {
-      "naslov": "Božićno izdanje Buvljaka bez novca u Valpovu",
-      "objavljeno": "2026-12-07",
-      "vrijedi_do": "2026-12-12",
-      "link": "https://valpovstina.info/2026/12/07/bozicno-izdanje-buvljaka-bez-novca-u-valpovu/",
-      "tekst": "VALPOVO Razmijenite božićne ukrase umjesto kupnje novih: Blagdansko izdanje “Buvljaka bez novca” u Valpovu. Posljednji ovogodišnji “Buvljak bez novca”, u sklopu projekta “Valpovo – Najčišći grad u Hrvatskoj”, održat će se u subotu, 12. prosinca 2026. godine, od 10:00 do 12:00 sati u prostoru valpovačkog Agroparka.. Nakon tri uspješna izdanja posvećena razmjeni sezonske odjeće i obuće, prosinački buvljak donosi prigodnu blagdansku temu i to razmjenu božićnih dekoracija i ukrasa. Blagdansko razdoblje svake godine donosi pojačanu potrošnju i velike količine plastičnog otpada, a božićni ukrasi koji nam više ne odgovaraju stilom ili bojom često završe na dnu tavana ili u smeću. Cilj ovog izdanja buvljaka je ponuditi građanima jednostavnu, besplatnu i ekološku alternativu kupnji novih dekoracija.. Građani mogu donijeti čiste, očuvane i ispravne božićne ukrase koje više ne planiraju koristiti te ih zamijeniti za dekoracije koje su donijeli drugi sugrađani. To mogu biti kuglice, figurice, stolne dekoracije, mašne, svijećnjaci, božićni stolnjaci ili ispravne lampice. Organizatori mole posjetitelje da donose isključivo neoštećene predmete i provjereno ispravnu rasvjetu kako bi svi izloženi ukrasi bili odmah spremni za korištenje. Kao i u prethodnim izdanjima, maksimalan broj predmeta koji se može donijeti je 5 komada.. Na buvljak su dobrodošli i oni građani koji ovoga puta nemaju ukrasa za donijeti, a žele besplatno preuzeti dekoracije i uljepšati svoj dom za nadolazeće blagdane.. Grad Valpovo i projektni tim pozivaju sve sugrađane da ove subote svrate u Agropark, osvježe izgled svojih božićnih drvca bez dodatnog troška i podrže praksu kružnog gospodarstva u lokalnoj zajednici.."
     },
     {
       "naslov": "Mons. Antun Škvorčević, biskup požeški u miru predvodi svečanu misu na crkveni god 8. prosinca",
