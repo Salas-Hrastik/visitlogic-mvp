@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-11 23:04 UTC
+// Zadnje skrapanje: 2026-12-12 21:51 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,15 +9,31 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-11T23:04:51.811Z",
+    "zadnje_azuriranje": "2026-12-12T21:51:47.740Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
       "https://zupavalpo.wixsite.com/zupa-valpovo"
     ],
-    "broj_dogadanja": 11
+    "broj_dogadanja": 9
   },
   "novosti_tz": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – KVIZ ZNANJA „KVIZKO“",
+      "datum": "pro 12, 2026",
+      "datum_iso": "2026-12-12",
+      "kratki_opis": "Ovogodišnji program Adventa u Valpovu nedvojbeno pokazuje da je sastavljen za sve generacije. Glavni organizatori, Grad Valpovo i Turistička zajednica Grada Valpova, i ove ...",
+      "link": "https://tz.valpovo.hr/2026/12/12/advent-u-valpovu-2026-kviz-znanja-kvizko/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-kviz-znanja-kvizko-01.jpg"
+    },
+    {
+      "naslov": "ADVENT U VALPOVU 2026.: ADVENT ZA UMIROVLJENIKE",
+      "datum": "pro 12, 2026",
+      "datum_iso": "2026-12-12",
+      "kratki_opis": "Grad Valpovo i Turistička zajednica Grada Valpova i ove su godine u program Adventa uvrstili posebnu večer za umirovljenike. Između ostaloga, i to je ...",
+      "link": "https://tz.valpovo.hr/2026/12/12/advent-u-valpovu-2026-advent-za-umirovljenike/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-advent-za-umirovljenike-01.jpg"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – TRADICIJA JE NASTAVLJENA",
       "datum": "pro 10, 2026",
@@ -81,25 +97,27 @@ export const scrapedContent = {
       "kratki_opis": "Sinoć je u Centru kulture „Matija Petar Katančić“ Valpovo, u sklopu ovogodišnjeg Adventa i obilježavanja Dana grada Valpova, održan 8. Memorijal Stjepana Džebića pod ...",
       "link": "https://tz.valpovo.hr/2026/12/05/advent-u-valpovu-2026-odrzan-8-memorijal-stjepana-dzebica/",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-memorijal-stjepana-dzebica-01.jpg"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – KUGLICE DOBRIH ŽELJA",
-      "datum": "pro 04, 2026",
-      "datum_iso": "2026-12-04",
-      "kratki_opis": "U sklopu ovogodišnjeg Adventa u Valpovu, Udruga Liga protiv raka Valpovštine, u suradnji s Turističkom zajednicom Grada Valpova te Osnovnom školom i Srednjom školom ...",
-      "link": "https://tz.valpovo.hr/2026/12/04/advent-u-valpovu-2026-kuglice-dobrih-zelja/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-kuglice-dobrih-zelja-01.jpg"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – VEČER KLASIČNE GLAZBE",
-      "datum": "pro 03, 2026",
-      "datum_iso": "2026-12-03",
-      "kratki_opis": "Sinoć je u sklopu Adventa u Valpovu, u posebnom ambijentu kapelice Sv. Trojstva dvorca Prandau-Normann, održan koncert „Europski suputnici Petrice Kerempuha“. Mezzosopranistica Sofija Cingula ...",
-      "link": "https://tz.valpovo.hr/2026/12/03/advent-u-valpovu-2026-vecer-klasicne-glazbe/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-vecer-klasicne-glazbe-01.jpg"
     }
   ],
   "novosti_grad": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – KVIZ ZNANJA „KVIZKO“",
+      "datum": "12. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/12/advent-u-valpovu-2026-kviz-znanja-kvizko/"
+    },
+    {
+      "naslov": "ADVENT U VALPOVU 2026.: ADVENT ZA UMIROVLJENIKE",
+      "datum": "12. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/12/advent-u-valpovu-2026-advent-za-umirovljenike/"
+    },
+    {
+      "naslov": "Poziv 15. sj. G.V.2026.",
+      "datum": "11. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/11/poziv-15-sj-g-v-2026/"
+    },
     {
       "naslov": "Godišnji plan obavljanja civilne službe za 2027. godinu za Grad Valpovo",
       "datum": "11. 12. 2026.",
@@ -129,18 +147,6 @@ export const scrapedContent = {
       "datum": "09. 12. 2026.",
       "kratki_opis": "",
       "link": "https://valpovo.hr/2026/12/09/advent-u-valpovu-2026-vanilla-band-rasplesao-valpovcane-i-njihove-goste/"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – NEDJELJNO PREDVEČERJE NA ADVENTU U VALPOVU",
-      "datum": "07. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/07/advent-u-valpovu-2026-nedjeljno-predvecerje-na-adventu-u-valpovu/"
-    },
-    {
-      "naslov": "Otvorena godišnja izložba Fotokluba Valpovo „Kad svjetlo promijeni priču – IC”",
-      "datum": "07. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/07/otvorena-godisnja-izlozba-fotokluba-valpovo-kad-svjetlo-promijeni-pricu-ic/"
     }
   ],
   "manifestacije_aktualne": [
@@ -237,28 +243,6 @@ export const scrapedContent = {
     }
   ],
   "dogadanja": [
-    {
-      "naziv": "OBILJEŽAVANJE MEĐUNARODNOG DANA RIJEKE DRAVE NA ODMORIŠTU LABOV U NARDU",
-      "datum_od": "2026-10-03",
-      "datum_do": "2026-10-03",
-      "datum_tekst": "3. listopada 2026",
-      "vrijeme": "",
-      "opis": "Udruga Labov Nard, Turistička zajednica Grada Valpova i Grad Valpovo pozivaju sve građane i posjetitelje na obilježavanje Međunarodnog dana rijeke Drave koje će se održati u subotu, 3. listopada 2026. godine od 11:00 sati na Odmorištu Labov u Nardu. Posjetitel",
-      "link": "https://tz.valpovo.hr/2026/09/29/obiljezavanje-medunarodnog-dana-rijeke-drave-na-odmoristu-labov-u-nardu/",
-      "izvor": "tz.valpovo.hr",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/09/828311736_1430978402325187_5496990021114614856_n.jpg"
-    },
-    {
-      "naziv": "OBITELJSKA PREDSTAVA: „ LUKA MODRIĆ: MOJA IGRA “",
-      "datum_od": "2026-10-20",
-      "datum_do": "2026-10-20",
-      "datum_tekst": "20.10.2026",
-      "vrijeme": "",
-      "opis": "Ustanova za kulturne djelatnosti „Ante Evetović Miroljub“ Valpovo i BOSS TEATAR Vam donose OBITELJSKU PREDSTAVU: „ LUKA MODRIĆ: MOJA IGRA “ Vrijeme: Utorak, 20.10.2026. u 19:30 sati Mjesto: Centar kulture „Matija Petar Katančić“ Valpovo Pretprodaja ulaznica: E",
-      "link": "https://tz.valpovo.hr/2026/09/29/obiteljska-predstava-luka-modric-moja-igra/",
-      "izvor": "tz.valpovo.hr",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/09/LUKA-MODRIC-FB.jpg"
-    },
     {
       "naziv": "KONCERT: ANTE MILIĆ / klavir",
       "datum_od": "2026-10-23",
@@ -474,6 +458,13 @@ export const scrapedContent = {
   ],
   "valpovstina": [
     {
+      "naslov": "NEDJELJA CARITASA",
+      "objavljeno": "2026-12-12",
+      "vrijedi_do": "2026-12-24",
+      "link": "https://valpovstina.info/2026/12/12/nedjelja-caritasa/",
+      "tekst": "VALPOVO Zvonko Mrak, župnik župe Bezgrešnog začeća Blažene Djevice Marije objavio je župne oglase i misao za 3. nedjelju došašća, 13. prosinca 2026. godine.. ŽUPA BEZGREŠNOG ZAČEĆA BDM VALPOVO. ŽUPNI OGLASI. 13.prosinca 2026.. 3. nedjelja došašća – B –. NEDJELJA CARITASA. Nedjeljne mise su u 8:00, 9:30 i 18:30.. Župni ured je otvoren od ponedjeljka do petka od 9:00 do 11:00 i od 17:00 do 18:00.. OTVORENA CRKVA je od 9:00 do 12:00 s dežurstvom i sat vremena prije mise.. Marijina legija ima sastanak svakog utorka u 17:00.. Laička muška m olitvena zajednica “Vojska Kristova” ima susrete svakog četvrtka u 19:30 u pastoralnom centru, a 4. četvrtka u mjesecu sudjeluje na župnom klanjanju.. Dječji župni zbor Mirjam, 1. do 8. razred, ima pjevanje petkom u 12:30.. Ministranti OŠ, 1. do 8. razred, imaju sastanak petkom u 12:30.. Župna kateheza za krizmanike je u utorak u 19:30 ili u 20:30.. Župna kateheza za prvopričesnike je utorkom u 9:00 ili 15:00.. Župna kateheza za 2. r. osnovne škole je ponedjeljkom u 15:30.. Župna kateheza 1. razred srednje škole je srijedom u 19:30.. Paljenje adventske svijeće je subotom , uoči nedjelja došašća pred župnom crkvom u Valpovu u 17:30.. Mise zornice u župnoj crkvi u Valpovu su radnim danom, od 9. do 24. prosinca u 6:30. Ispovijed je pola sata prije zornice. Večernje mise radnim danom nema. Poslije zornice će biti ponuđen čaj i pecivo za djecu. Pozivamo sve na dolaske na zornice, a posebno djecu.. Danas, na 3. nedjelju došašća je nedjelja caritasa. Milostinja je za caritas.. Župni susret obitelji danas, od 16:30, s misom u 18:30, molitva za obitelj, klanjanje, ispovijed, druženje, čuvanje djece. Predvoditelj je vlč. Filip Sertić, župnik u Duboševici i Nadbiskupijski povjerenika za pastoral mladih.. Župni caritas skuplja hranu i higijenske potrepštine. Svoje darove ostavite kod oltara sv. Antuna.. Božićna ispovijed bolesnika u Valpovu: za bolesnike, koji mogu doći u crkvu, 14. prosinca, ponedjeljak, od 10:00, misa u 11:00, s bolesničkim pomazanjem za one koji imaju uvjeta. Božićna ispovijed bolesnika u Valpovu: po kućama, uz prijavu u župnom uredu, 16. prosinca, srijeda, od 9:00.. Božićna ispovijed za sve u župi Bocanjevci i filijali Gorica i Vinogradci, u utorak 15. prosinca, od 16:00 dok ima vjernika za ispovijed.. Božićna ispovijed za sve u filijali Šag i Nard, u četvrtak, 17. prosinca od 16:00, dok ima vjernika za ispovijed. Bistrinci od 17:00. Božićna ispovijed za sve u Valpovu je u petak, 18. prosin"
+    },
+    {
       "naslov": "Božićno izdanje Buvljaka bez novca u Valpovu",
       "objavljeno": "2026-12-11",
       "vrijedi_do": "2026-12-12",
@@ -486,13 +477,6 @@ export const scrapedContent = {
       "vrijedi_do": "2026-12-12",
       "link": "https://valpovstina.info/2026/12/11/otvorenje-izlozbe-valpovacki-sahovski-potezi-u-muzeju-valpovstine/",
       "tekst": "VALPOVO U Muzeju Valpovštine će u Dvorcu Prandau – Norman 12. prosinca 2026. godine s početkom u 10:00 sati biti otvorena nova izložba „Valpovački šahovski potezi“.. Izložba je priređena u suradnji sa Šahovskim klubom „Hrvatska čitaonica“ iz Valpova povodom obilježavanja 75 godina od osnutka kluba i 144 godine od prvog zabilježenog spomena organiziranog igranja šaha u Valpovu.. Na izložbi će se posjetitelji moći upoznati sa dugogodišnjom poviješću igranja ove plemenite igre u Valpovu kao i sa istaknutim pojedincima koji su nastupali za valpovački klub od njegovog osnutka do današnjih dana.. Nakon svečanog otvorenja izložbe za posjetitelje će biti odigrana i simultanka na kojoj će se najboljoj hrvatskoj igračici i međunarodnoj šahovskoj majstorici Eni Cvitan suprotstaviti 20 igrača s područja Valpova i Valpovštine.. Radujemo se vašem dolasku!."
-    },
-    {
-      "naslov": "PRIPREMITE SE: Prekidi u isporuci električne energije",
-      "objavljeno": "2026-12-10",
-      "vrijedi_do": "2026-12-11",
-      "link": "https://valpovstina.info/2026/12/10/pripremite-se-prekidi-u-isporuci-elektricne-energije-82/",
-      "tekst": "VALPOVŠTINA Prema obavijesti HEP ODS-a, u petak, 11. prosinca 2026. godine, najavljeni su prekidi u isporuci električne energije zbog planiranih radova.. Radovi će se obavljati u :. BELIŠĆU , u ulicama ANTUNA MATIJE RELJKOVIĆA 3/A, 5, IVANE BRLIĆ-MAŽURANIĆ 2-12 par, 1-13 nep, TINA UJEVIĆA 2-38 par, 1-21 nep, ULICA KRALJA TOMISLAVA 114-130 par, ULICA PETRA ZRINSKOG 34-132 par. INTERVENTNO ISKLJUČENJE, u vremenu od 8:30 – 11:30 sati.."
     },
     {
       "naslov": "„Bajkovita knjižnica” u suradnji s EDUKIDO Valpovo",
