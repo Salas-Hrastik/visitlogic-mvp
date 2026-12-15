@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-14 07:08 UTC
+// Zadnje skrapanje: 2026-12-15 01:04 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,7 +9,7 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-14T07:08:59.090Z",
+    "zadnje_azuriranje": "2026-12-15T01:04:40.930Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
@@ -18,6 +18,14 @@ export const scrapedContent = {
     "broj_dogadanja": 9
   },
   "novosti_tz": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – RADOST MUZICIRANJA NAJMLAĐIH",
+      "datum": "pro 14, 2026",
+      "datum_iso": "2026-12-14",
+      "kratki_opis": "Glazbeni program Adventa u Valpovu sinoć je obogaćen još jednim nastupom lokalnih snaga – talentiranih najmlađih glazbenika. Pred brojnom publikom u adventskom seocetu na ...",
+      "link": "https://tz.valpovo.hr/2026/12/14/advent-u-valpovu-2026-radost-muziciranja-najmladih/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-radost-muziciranja-najmladih-01.jpg"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – RADOST I VESELJE VALPOVAČKE ZIMSKE ČAROLIJE",
       "datum": "pro 13, 2026",
@@ -89,17 +97,15 @@ export const scrapedContent = {
       "kratki_opis": "Prohladna subotnja večer u stiliziranom seocetu na središnjem gradskom trgu u Valpovu i oko njega donijela je obilje radosti i zadovoljstva posjetiteljima. Nakon što ...",
       "link": "https://tz.valpovo.hr/2026/12/06/advent-u-valpovu-veselje-medu-adventskim-kucicama-i-oko-njih/",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-veselje-medu-adventskim-kucicama-01.jpg"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – UPALJENA DRUGA ADVENTSKA SVIJEĆA",
-      "datum": "pro 06, 2026",
-      "datum_iso": "2026-12-06",
-      "kratki_opis": "Sinoć je u sklopu Adventa u Valpovu, ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije, upaljena druga adventska svijeća – svijeća mira. Upalili su ...",
-      "link": "https://tz.valpovo.hr/2026/12/06/advent-u-valpovu-2026-upaljena-druga-adventska-svijeca/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-druga-adventska-svijeca-01.jpg"
     }
   ],
   "novosti_grad": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – RADOST MUZICIRANJA NAJMLAĐIH",
+      "datum": "14. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/14/advent-u-valpovu-2026-radost-muziciranja-najmladih/"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – RADOST I VESELJE VALPOVAČKE ZIMSKE ČAROLIJE",
       "datum": "13. 12. 2026.",
@@ -141,12 +147,6 @@ export const scrapedContent = {
       "datum": "09. 12. 2026.",
       "kratki_opis": "",
       "link": "https://valpovo.hr/2026/12/09/valpovo-proslavilo-dan-grada-novi-prijatelji-investicije-i-javna-priznanja/"
-    },
-    {
-      "naslov": "Dan Grada Valpova 2026. (VIDEO)",
-      "datum": "09. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/09/dan-grada-valpova-2026-video/"
     }
   ],
   "manifestacije_aktualne": [
@@ -458,18 +458,32 @@ export const scrapedContent = {
   ],
   "valpovstina": [
     {
+      "naslov": "I valpovački izviđači donijeli Betlehemsko svjetlo mira",
+      "objavljeno": "2026-12-14",
+      "vrijedi_do": "2026-12-19",
+      "link": "https://valpovstina.info/2026/12/14/i-valpovacki-izvidaci-donijeli-betlehemsko-svjetlo-mira/",
+      "tekst": "VALPOVO Nastavljajući dugu tradiciju donošenja Betlehemskog svjetla u Valpovštinu, članovi odreda izviđača „Darko Tivanovac“ proteklog su vikenda boravili u Beču, Zagrebu i Đakovu.. Savez izviđača Hrvatske ove godine 34. put organizira donošenju Betlehemskog svjetla mira u Hrvatsku. Svjetlo upaljeno u špilji Isusova rođenja u Betlehemu izviđači su ponijeli u svoje gradove i općine te će ga podijeliti sa sugrađanima, župama, ustanovama, a ovogodišnji moto glasi „Postanite djeca svjetlosti“.. Valpovački izviđači-istraživači: Frederik Gebaj , Ema Mihaljević , Noel Birović, Viktor Perak i Dorijan Lovrečić u petak su vlakom krenuli put Zagreba kako bi sa izviđačima iz drugih hrvatskih gradova u subotnje rano jutro otputovali u Beč. Na svečanost u katedralu sv. Stjepana u Beču pristiglo je preko 1500 skauta iz mnogih Europskih zemalja, a naša Ema Mihaljević imala je čast čitati poruku Hrvatskih izviđača.. U nedjelju 13.12. u ranim jutarnjim satima, oko 40 izviđača i roditelja krenulo je autobusom iz Valpova prema Zagrebu, kako bi sudjelovali na svečanosti donošenja Betlehemskog svjetla mira u Zagrebačku katedralu. Nakon svete mise i podjele Svjetla, uslijedila je šetnja zagrebačkim Adventom i uživanje u blagdanskom ozračju našega glavnog grada.. Istoga dana na svetoj misi u Đakovačkoj katedrali izviđači Osječko-baranjske županije donijeli su Betlehemsko svjetlo u slavonsku prvostolnicu, a naše izviđače predstavljale su pčelice Hana i Lana, te Marina i Dario. Nakon misnog slavlja, predstavnike izviđačkih udruga primio je i nadbiskup đakovačko-osječki mons. Đuro Hranić i zadržao se s njima u dužem srdačnom razgovoru. Pritom je posebno naglasio svoju zahvalnost izviđačima što donose Svjetlo u Hrvatsku i raznose ga po našim biskupijama i župama.. Kući smo se vratili bogatiji za prekrasno iskustvo, lijepe uspomene i poruku koju Betlehemsko svjetlo nosi – poruku mira, ljubavi, prijateljstva i zajedništva među ljudima, poruku koju ćemo uz darivanje Betlehemskog svjetla prenijeti i našoj Valpovštini…. Betlehemsko svjetlo naši će izviđači darivati u:. utorak 12. u 10 sati u Gradskoj upravi Gradonačelniku Valpova. utorak 15.12. u 17.30 sati u Centru kulture na Božićnoj akademiji dječjih vrtića „Maza“ i „Moj Bambi“ Valpovo. petak 18.12. u 19 sati na Božićnoj priredbi osnovne škole Valpovo. subota 12. u 17 sati na Trgu Ante Starčevića u Belišću na svečanosti paljenja četvrte adventske svijeće ljubavi. subota 19.12. u 17.30 ispred crkve Bezgrešnog začeća Blažen"
+    },
+    {
+      "naslov": "BOŽIĆNO VASHARENJE: Humanitarni koncert za djecu udruge Breza",
+      "objavljeno": "2026-12-14",
+      "vrijedi_do": "2026-12-26",
+      "link": "https://valpovstina.info/2026/12/14/bozicno-vasharenje-humanitarni-koncert-za-djecu-udruge-breza/",
+      "tekst": "VALPOVO Udruga Vashar iz Valpova u subotu, 26. prosinca, organizira humanitarni koncert „Božićno Vasharenje – sviramo za njih”.. Sav prihod od ulaznica namijenjen je djeci i mladima o kojima skrbi udruga Breza u jednoj od kuća za djecu bez roditeljske skrbi.. Na eventu će na gornjem flooru odnosno Tavan stageu nastupiti metal i rock bendovi Crni Petar, Zen, Pozeri, Extroft i Kymera, a na donjem odnosno Podrum stageu slušamo mix electro žanrova i izvođače Jhix, Maedhros, Synth Error i Minimalist.. Event se održava u Dvorcu Prandau-Normann u Valpovu, vrata se otvaraju u 19 sati, a program počinje u 20 sati na Tavan stageu i u 22 na Podrum stageu. Ulaznica odnosno donacija za djecu stoji 10 eura, a za članove udruge 8 eura.. U kući udruge Breza trenutno žive djeca u dobi od 3 do 15 godina. Organizatori žele da i oni ove blagdane dočekaju uz darove ispod bora i osjećaj da misli na njih cijela zajednica. Mnogi od njih nisu odrasli u sigurnom domu te su odvojeni od roditelja, a većina njih je proživjela puno više nego što bi ijedno dijete trebalo. Novac prikupljen od ulaznica utrošit će se na stvari koje su djeci potrebne za svakodnevni život, ali i na sitnice koje će ih razveseliti za blagdane.. -Od odgajateljica dobili smo popis stvari koje djeci zaista trebaju, čizmice, jaknice itd., ali nismo htjeli da Božićni pokloni budu samo ono što im je potrebno. Zato smo u subotu, 12. prosinca, otišli u posjet djeci, zajedno s Djeda Mrazom i pitali svako dijete za jednu želju za Božić. Ne nešto što je potreba, nego “luksuz”. A svakom djetetu izradili smo i posebnu potvrdu da se nađe na Djedovoj listi dobre djece.”. Pomoći mogu i oni koji neće prisustvovati koncertu. Ispred ulaza (26.12.) bit će postavljena kutija za donacije u koju se mogu ostaviti odjeća, igračke, higijenske potrepštine, školski pribor, slatkiši i slične stvari.. Uz kutiju će se nalaziti i škrabica za novčane donacije. Budući da su obje smještene ispred ulaza, za donaciju nije potrebno kupiti ulaznicu. Donacije u stvarima i novcu mogu se ostaviti i na ulazu Filozofskog fakulteta u Osijeku od 14.12. do 23.12., a u istom periodu možete ostaviti novčanu donaciju u caffe baru Viridi, punk rock caffeu Crna Ovca i klubu Exit.. Udruga Breza osnovana je u svibnju 2001. godine s namjerom pružanja pomoći i podrške djeci i mladima koji su odrastali bez odgovarajuće roditeljske skrbi. Njezino djelovanje je usmjereno na osnaživanje pojedinaca, razvoj životnih i socijalnih kompetencija, ponovno uključivanje"
+    },
+    {
+      "naslov": "Prijave za božićnu radionicu za djecu",
+      "objavljeno": "2026-12-14",
+      "vrijedi_do": "2026-12-17",
+      "link": "https://valpovstina.info/2026/12/14/prijave-za-bozicnu-radionicu-za-djecu/",
+      "tekst": "BELIŠĆE Gradska knjižnica i čitaonica Belišće i ovoga prosinca priprema prigodno kreativno druženje za svoje najmlađe korisnike.. U četvrtak, 17. prosinca 2026. godine, u 15:30 sati održat će se nova božićna kreativna radionica namijenjena djeci osnovnoškolskog uzrasta.. Radionicu će voditi učiteljica Marija Šimić iz Valpova, koja će ovoga puta malim kreativcima pokazati kako izraditi prigodne božićne ukrase u obliku bora. Uz malo mašte, kreativnosti i spretnosti, djeca će imati priliku izraditi vlastite ukrase kojima će uljepšati blagdanski ugođaj u svojim domovima.. Posebno iznenađenje na ovoj radionici bit će proglašenje sretnog dobitnika ili dobitnice bogatog poklona u sklopu božićne nagradne igre koju je organizirala Knjižnica Belišće.. Za sudjelovanje na radionici prijava je obvezna, a svi zainteresirani mogu se prijaviti telefonom na broj 099 241 0000, porukom na e-mail knjiznica@belisce.hr , putem knjižnične Facebook stranice ili osobnim dolaskom u Knjižnicu.."
+    },
+    {
       "naslov": "NEDJELJA CARITASA",
       "objavljeno": "2026-12-12",
       "vrijedi_do": "2026-12-24",
       "link": "https://valpovstina.info/2026/12/12/nedjelja-caritasa/",
       "tekst": "VALPOVO Zvonko Mrak, župnik župe Bezgrešnog začeća Blažene Djevice Marije objavio je župne oglase i misao za 3. nedjelju došašća, 13. prosinca 2026. godine.. ŽUPA BEZGREŠNOG ZAČEĆA BDM VALPOVO. ŽUPNI OGLASI. 13.prosinca 2026.. 3. nedjelja došašća – B –. NEDJELJA CARITASA. Nedjeljne mise su u 8:00, 9:30 i 18:30.. Župni ured je otvoren od ponedjeljka do petka od 9:00 do 11:00 i od 17:00 do 18:00.. OTVORENA CRKVA je od 9:00 do 12:00 s dežurstvom i sat vremena prije mise.. Marijina legija ima sastanak svakog utorka u 17:00.. Laička muška m olitvena zajednica “Vojska Kristova” ima susrete svakog četvrtka u 19:30 u pastoralnom centru, a 4. četvrtka u mjesecu sudjeluje na župnom klanjanju.. Dječji župni zbor Mirjam, 1. do 8. razred, ima pjevanje petkom u 12:30.. Ministranti OŠ, 1. do 8. razred, imaju sastanak petkom u 12:30.. Župna kateheza za krizmanike je u utorak u 19:30 ili u 20:30.. Župna kateheza za prvopričesnike je utorkom u 9:00 ili 15:00.. Župna kateheza za 2. r. osnovne škole je ponedjeljkom u 15:30.. Župna kateheza 1. razred srednje škole je srijedom u 19:30.. Paljenje adventske svijeće je subotom , uoči nedjelja došašća pred župnom crkvom u Valpovu u 17:30.. Mise zornice u župnoj crkvi u Valpovu su radnim danom, od 9. do 24. prosinca u 6:30. Ispovijed je pola sata prije zornice. Večernje mise radnim danom nema. Poslije zornice će biti ponuđen čaj i pecivo za djecu. Pozivamo sve na dolaske na zornice, a posebno djecu.. Danas, na 3. nedjelju došašća je nedjelja caritasa. Milostinja je za caritas.. Župni susret obitelji danas, od 16:30, s misom u 18:30, molitva za obitelj, klanjanje, ispovijed, druženje, čuvanje djece. Predvoditelj je vlč. Filip Sertić, župnik u Duboševici i Nadbiskupijski povjerenika za pastoral mladih.. Župni caritas skuplja hranu i higijenske potrepštine. Svoje darove ostavite kod oltara sv. Antuna.. Božićna ispovijed bolesnika u Valpovu: za bolesnike, koji mogu doći u crkvu, 14. prosinca, ponedjeljak, od 10:00, misa u 11:00, s bolesničkim pomazanjem za one koji imaju uvjeta. Božićna ispovijed bolesnika u Valpovu: po kućama, uz prijavu u župnom uredu, 16. prosinca, srijeda, od 9:00.. Božićna ispovijed za sve u župi Bocanjevci i filijali Gorica i Vinogradci, u utorak 15. prosinca, od 16:00 dok ima vjernika za ispovijed.. Božićna ispovijed za sve u filijali Šag i Nard, u četvrtak, 17. prosinca od 16:00, dok ima vjernika za ispovijed. Bistrinci od 17:00. Božićna ispovijed za sve u Valpovu je u petak, 18. prosin"
-    },
-    {
-      "naslov": "„Bajkovita knjižnica” u suradnji s EDUKIDO Valpovo",
-      "objavljeno": "2026-12-10",
-      "vrijedi_do": "2026-12-14",
-      "link": "https://valpovstina.info/2026/12/10/bajkovita-knjiznica-u-suradnji-s-edukido-valpovo/",
-      "tekst": "VALPOVO Gradska knjižnica i čitaonica Valpovo u suradnji s EDUKIDO – Edukacija s Legićima organizira posebnu radionicu/pričaonicu „Bajkovite knjižnice”.. Radikonica je namijenjena djeci od 5 do 11 godina, koja će se održati u ponedjeljak, 14. prosinca 2026., od 16: 30 do 17: 30 sati.. Očekuje nas sat vremena ispunjen pričama, maštom, kreativnošću i igrom!. Sudjelovanje na radionici je besplatno, a prijave su obavezne.. Roditelji svoju djecu mogu prijaviti na broj telefona 651-499, putem Facebooka i Instagrama Knjižnice ili e-mailom na gradska_knjiznica_valpovo@yahoo.com.. Veselimo se druženju s malim kreativcima!."
     },
     {
       "naslov": "Mons. Antun Škvorčević, biskup požeški u miru predvodi svečanu misu na crkveni god 8. prosinca",
