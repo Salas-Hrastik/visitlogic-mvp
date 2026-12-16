@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-16 02:04 UTC
+// Zadnje skrapanje: 2026-12-16 16:54 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,7 +9,7 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-16T02:04:50.261Z",
+    "zadnje_azuriranje": "2026-12-16T16:54:47.646Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
@@ -101,6 +101,12 @@ export const scrapedContent = {
   ],
   "novosti_grad": [
     {
+      "naslov": "Božićni sajam u Agroparku",
+      "datum": "16. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/16/bozicni-sajam-u-agroparku/"
+    },
+    {
       "naslov": "ADVENT U VALPOVU 2026. – RADOST MUZICIRANJA NAJMLAĐIH",
       "datum": "14. 12. 2026.",
       "kratki_opis": "",
@@ -141,12 +147,6 @@ export const scrapedContent = {
       "datum": "10. 12. 2026.",
       "kratki_opis": "",
       "link": "https://valpovo.hr/2026/12/10/advent-u-valpovu-2026-tradicija-je-nastavljena/"
-    },
-    {
-      "naslov": "Valpovo proslavilo Dan grada: Novi prijatelji, investicije i javna priznanja",
-      "datum": "09. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/09/valpovo-proslavilo-dan-grada-novi-prijatelji-investicije-i-javna-priznanja/"
     }
   ],
   "manifestacije_aktualne": [
@@ -457,6 +457,41 @@ export const scrapedContent = {
     }
   ],
   "valpovstina": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026.: Koncert filmske glazbe",
+      "objavljeno": "2026-12-16",
+      "vrijedi_do": "2026-12-20",
+      "link": "https://valpovstina.info/2026/12/16/advent-u-valpovu-2026-koncert-filmske-glazbe/",
+      "tekst": "VALPOVO Valpovački tamburaški orkestar priprema nam posebnu glazbenu večer u sklopu ovogodišnjeg Adventa u Valpovu!. Poznate melodije iz svijeta filmske glazbe u tamburaškoj izvedbi očekuju nas ove nedjelje u Centru kulture „Matija Petar Katančić“ Valpovo.. NEDJELJA, 20.12.2026. 20:00 sati. Centar kulture „Matija Petar Katančić“ Valpovo. Pozivamo vas da svojim dolaskom podržite naše glazbenike i uživate u večeri filmske glazbe!. Doživite valpovačku zimsku čaroliju!. https://valpovstina.info/wp-content/uploads/2026/12/VID-20261216-WA0006.mp4"
+    },
+    {
+      "naslov": "ADVENT U VALPOVU 2026. –Spektakl na otvorenom- žive božićne jaslice",
+      "objavljeno": "2026-12-16",
+      "vrijedi_do": "2026-12-28",
+      "link": "https://valpovstina.info/2026/12/16/advent-u-valpovu-2026-spektakl-na-otvorenom-zive-bozicne-jaslice/",
+      "tekst": "VALPOVO I ove godine u sklopu Adventa u Valpovu očekuje nas tradicionalno uprizorenje živih božićnih jaslica na Trgu kralja Tomislava.. Brojne valpovačke udruge, ustanove, učenici i volonteri zajednički će uprizoriti priču o Isusovu rođenju te nas podsjetiti na istinske vrijednosti Božića.. SUDIONICI ŽIVIH BOŽIĆNIH JASLICA: Udruga osoba s invaliditetom „MI“ Valpovo, Župa Bezgrešnog začeća BDM Valpovo – Zajednica Vjera i svjetlo „Dva srca“ Valpovo, Učenici Srednje škole Valpovo, Zbor Srednje škole Valpovo, OŠ Matije Petra Katančića Valpovo, Odred izviđača „Darko Tivanovac“ Valpovo, DVD Valpovo i Gradsko društvo Crvenog križa Valpovo.. Nakon uprizorenja živih jaslica očekuje nas druženje uz slatki stol s kolačićima i pjesmu. Pozivamo vas da nam se pridružite i zajedno s nama uživate u ovom tradicionalnom božićnom događanju koje njeguje zajedništvo, vjeru i blagdanske običaje našega grada.. PONEDJELJAK, 28.12.2026. Početak u 17:00 sati. Doživite valpovačku zimsku čaroliju!."
+    },
+    {
+      "naslov": "„Šokačka baština“ u Osijeku u sklopu međunarodnog projekta",
+      "objavljeno": "2026-12-16",
+      "vrijedi_do": "2026-12-19",
+      "link": "https://valpovstina.info/2026/12/16/sokacka-bastina-u-osijeku-u-sklopu-medunarodnog-projekta/",
+      "tekst": "OSIJEK U okviru projekta CHP TWO (HUHR/2401/5.2/095), koji se provodi kroz Interreg VI-A Program Mađarska – Hrvatska, održat će se kulturna priredba „Šokačka baština“.. Priredbu u subotu, 19. prosinca 2026. godine, u Koncertnoj dvorani Franjo Krežma u Osijeku organizira Hrvatsko kulturno-umjetničko društvo „Osijek 1862.“, uz sudjelovanje projektnih partnera – Plesne skupine Čitaonice mohačkih Šokaca, KUD-a Tanac iz Pečuha i HKUD-a „Valpovo 1905.“.. Projekt CHP TWO okuplja četiri kulturno-umjetnička društva iz Hrvatske i Mađarske s ciljem očuvanja, promicanja i popularizacije šokačke kulturne baštine u prekograničnom području kroz zajedničke kulturne aktivnosti i razmjenu tradicijske baštine.. Program priredbe započinje u 19:00 sati, a kroz nastupe projektnih partnera predstavit će se bogatstvo tradicijske kulture, folklora, pjesme i plesa šokačkog kraja.. Događanje je prilika za predstavljanje zajedničke kulturne baštine i jačanje suradnje između kulturno-umjetničkih društava iz Hrvatske i Mađarske.. O ovoj smo temi pisali:. https://valpovstina.info/2026/09/05/sokacka-bastina-u-valpovu/. https://valpovstina.info/2026/06/01/22744-sokacka-bastina-u-mohacu/. https://valpovstina.info/2026/09/08/ocuvana-tradicija-u-dvorcu-prandau-normann-oko-250-posjetitelja-na-medunarodnoj-manifestaciji-sokacka-bastina/. Priredba je sufinancirana sredstvima Europske unije kroz Interreg VI-A Program Mađarska – Hrvatska. Za sadržaj ovog događaja isključivu odgovornost snosi HKUD „Osijek 1862.“ te se ni pod kojim okolnostima ne može smatrati da odražava stajalište Europske unije."
+    },
+    {
+      "naslov": "GLASAJTE ZA ADVENT U VALPOVU: Biramo najljepši advent u hrvatskoj!",
+      "objavljeno": "2026-12-16",
+      "vrijedi_do": "2026-12-22",
+      "link": "https://valpovstina.info/2026/12/16/glasajte-za-advent-u-valpovu-biramo-najljepsi-advent-u-hrvatskoj/",
+      "tekst": "VALPOVO Advent u Valpovu 2026. sudjeluje u 6. izboru najljepšeg Adventa u Hrvatskoj, koji organizira portal gradonačelnik.hr pod pokroviteljstvom Ministarstva turizma i sporta.. Pozivamo sve Valpovčane, prijatelje našega grada i posjetitelje ovogodišnjeg Adventa da nas podrže svojim glasom!. GLASOVANJE TRAJE:. Od 16. prosinca u 10:00 sati do 22. prosinca u 12:00 sati.. GLASAJTE ZA ADVENT U VALPOVU NA POVEZNICI:. https://shorturl.at/WOATB. VAŽNO: U obzir se uzimaju isključivo glasovi zabilježeni na službenoj platformi za glasovanje. Lajkovi, komentari i dijeljenja na društvenim mrežama ne broje se kao glasovi.. Podijelite ovu objavu, pozovite svoje prijatelje, obitelj i poznanike da glasaju te zajedno pokažimo ljepotu valpovačke zimske čarolije!. PODRŽIMO NAŠ ADVENT, PODRŽIMO NAŠE VALPOVO!. Srce je uvijek u Valpovu!. Doživite valpovačku zimsku čaroliju!."
+    },
+    {
+      "naslov": "Božićni sajam pun iznenađenja vas očekuje",
+      "objavljeno": "2026-12-16",
+      "vrijedi_do": "2026-12-19",
+      "link": "https://valpovstina.info/2026/12/16/bozicni-sajam-pun-iznenadenja-vas-ocekuje/",
+      "tekst": "VALPOVO U sklopu manifestacije „Advent u Valpovu 2026.“ Valpovački poduzetnički centar u suradnji sa Gradom Valpovom i Turističkom zajednicom organizira Božićni sajam.. Božićni sajam će se održati u subotu, 19. prosinca 2026. godine u Agroparku s početkom u 8:00 s kavom za umirovljenike.. Od 10:00 početak sajma uz nastup tamburaškog sastava Čuvari noći i predstavljanje sudionika sajma, a u 12:00 dolazak Moto mrazova i podjelu poklona najmlađim sugrađanima!."
+    },
     {
       "naslov": "PRIPREMITE SE: Prekidi u isporuci električne energije",
       "objavljeno": "2026-12-15",
