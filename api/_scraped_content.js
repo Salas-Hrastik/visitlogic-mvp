@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-15 01:04 UTC
+// Zadnje skrapanje: 2026-12-16 02:04 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,7 +9,7 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-15T01:04:40.930Z",
+    "zadnje_azuriranje": "2026-12-16T02:04:50.261Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
@@ -18,6 +18,14 @@ export const scrapedContent = {
     "broj_dogadanja": 9
   },
   "novosti_tz": [
+    {
+      "naslov": "* BOŽIĆNO-NOVOGODIŠNJI KONCERT * OPERNOG ORKESTRA HNK-a OSIJEK",
+      "datum": "pro 15, 2026",
+      "datum_iso": "2026-12-15",
+      "kratki_opis": "U sklopu manifestacije „Advent u Valpovu 2026.“ Ustanova za kulturne djelatnosti „Ante Evetović Miroljub“ Valpovo Vam s ponosom donosi: * BOŽIĆNO-NOVOGODIŠNJI KONCERT * OPERNOG ...",
+      "link": "https://tz.valpovo.hr/2026/12/15/bozicno-novogodisnji-koncert-opernog-orkestra-hnk-a-osijek-4/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/novogodisnji-koncert-novogodisnji-koncert-hnk-osijek-2026-plakat.jpg"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – RADOST MUZICIRANJA NAJMLAĐIH",
       "datum": "pro 14, 2026",
@@ -89,14 +97,6 @@ export const scrapedContent = {
       "kratki_opis": "Mnoštvo najmlađih Valpovčana s veseljem se okupilo danas u Župnoj crkvi Bezgrešnog začeća Blažene Djevice Marije. Mnogi od njih u pratnji roditelja, baka, djedova, ...",
       "link": "https://tz.valpovo.hr/2026/12/06/advent-u-valpovu-2026-sveti-nikola-darivao-najmlade-valpovcane/",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-sveti-nikola-darivao-najmladje-01.jpg"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU: VESELJE MEĐU ADVENTSKIM KUĆICAMA I OKO NJIH",
-      "datum": "pro 06, 2026",
-      "datum_iso": "2026-12-06",
-      "kratki_opis": "Prohladna subotnja večer u stiliziranom seocetu na središnjem gradskom trgu u Valpovu i oko njega donijela je obilje radosti i zadovoljstva posjetiteljima. Nakon što ...",
-      "link": "https://tz.valpovo.hr/2026/12/06/advent-u-valpovu-veselje-medu-adventskim-kucicama-i-oko-njih/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-veselje-medu-adventskim-kucicama-01.jpg"
     }
   ],
   "novosti_grad": [
@@ -244,17 +244,6 @@ export const scrapedContent = {
   ],
   "dogadanja": [
     {
-      "naziv": "KONCERT: ANTE MILIĆ / klavir",
-      "datum_od": "2026-10-23",
-      "datum_do": "2026-10-23",
-      "datum_tekst": "23. listopada 2026",
-      "vrijeme": "",
-      "opis": "Ustanova za kulturne djelatnosti „Ante Evetović Miroljub“ Valpovo Vam donosi: KONCERT ANTE MILIĆ klavir Vrijeme: Petak, 23. listopada 2026. godine u 19:30 sati Mjesto: Kapelica Sv. Trojstva dvorca Prandau-Normann, Valpovo BESPLATAN ULAZ! PROGRAM: Mozart minore",
-      "link": "https://tz.valpovo.hr/2026/10/15/koncert-ante-milic-klavir-2/",
-      "izvor": "tz.valpovo.hr",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/10/2.-Plakat-Ante-Milic.jpg"
-    },
-    {
       "naziv": "HIT KOMEDIJA: „ VRATA DO “",
       "datum_od": "2026-11-10",
       "datum_do": "2026-11-10",
@@ -342,6 +331,17 @@ export const scrapedContent = {
       "link": "https://tz.valpovo.hr/2026/12/05/advent-u-valpovu-2026-odrzan-8-memorijal-stjepana-dzebica/",
       "izvor": "tz.valpovo.hr",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-memorijal-stjepana-dzebica-01.jpg"
+    },
+    {
+      "naziv": "* BOŽIĆNO-NOVOGODIŠNJI KONCERT * OPERNOG ORKESTRA HNK-a OSIJEK",
+      "datum_od": "2026-12-23",
+      "datum_do": "2026-12-23",
+      "datum_tekst": "23.12.2026",
+      "vrijeme": "",
+      "opis": "U sklopu manifestacije „Advent u Valpovu 2026.“ Ustanova za kulturne djelatnosti „Ante Evetović Miroljub“ Valpovo Vam s ponosom donosi: * BOŽIĆNO-NOVOGODIŠNJI KONCERT * OPERNOG ORKESTRA HNK-a OSIJEK Vrijeme: Srijeda, 23.12.2026. godine u 20:00 sati Mjesto: Cen",
+      "link": "https://tz.valpovo.hr/2026/12/15/bozicno-novogodisnji-koncert-opernog-orkestra-hnk-a-osijek-4/",
+      "izvor": "tz.valpovo.hr",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/novogodisnji-koncert-novogodisnji-koncert-hnk-osijek-2026-plakat.jpg"
     }
   ],
   "zupa": [
@@ -458,6 +458,13 @@ export const scrapedContent = {
   ],
   "valpovstina": [
     {
+      "naslov": "PRIPREMITE SE: Prekidi u isporuci električne energije",
+      "objavljeno": "2026-12-15",
+      "vrijedi_do": "2026-12-16",
+      "link": "https://valpovstina.info/2026/12/15/pripremite-se-prekidi-u-isporuci-elektricne-energije-83/",
+      "tekst": "VALPOVŠTINA Prema obavijesti HEP ODS-a, u srijedu, 16. prosinca 2026. godine, najavljeni su prekidi u isporuci električne energije zbog planiranih radova.. Radovi će se obavljati u :. VALPOVU, u ulicama MATIJE ANTUNA RELJKOVIĆA 2-14/A par, MATIJE GUPCA 1-25 nep, MATIJE PETRA KATANČIĆA 4-16 par, 1-13 nep. u vremenu od 08:30 – 14:00 sati.. U slučaju lošeg vremena radovi se odgađaju.."
+    },
+    {
       "naslov": "I valpovački izviđači donijeli Betlehemsko svjetlo mira",
       "objavljeno": "2026-12-14",
       "vrijedi_do": "2026-12-19",
@@ -507,13 +514,6 @@ export const scrapedContent = {
       "tekst": "Učenici Osnovne škole Matije Petra Katančića Valpovo uključili su se u aktivnosti međunarodnog projekta STEAMbrace, vrijednog gotovo 2,9 milijuna eura, koji donosi inovativne pristupe obrazovanju generacija budućnosti.. Kako umjetnu inteligenciju pretvoriti u saveznika u učenju? Kako povezati znanost, tehnologiju i umjetnost te običnu učionicu pretvoriti u prostor kreativnosti, istraživanja i inovacija? Odgovore na ova pitanja učenici valpovačke osnovne škole otkrivali su sudjelovanjem u aktivnostima međunarodnog europskog projekta STEAMbrace- međunarodni projekt financiran sredstvima Europske unije u okviru programa Obzor Europa (Horizon Europe), koji se provodi od 1. siječnja 2024. do 31. prosinca 2026. godine. Projekt okuplja deset partnerskih organizacija iz pet europskih zemalja – Španjolske, Portugala, Švedske, Rumunjske i Hrvatske, među kojima je i Ekonomski fakultet Sveučilišta u Zagrebu. Temeljna je ideja projekta povezivanje znanosti, tehnologije, inženjerstva, umjetnosti i matematike, odnosno STEAM područja, s ciljem razvoja suvremenog, kreativnog, održivog i uključivog obrazovanja. Poseban naglasak stavljen je na smanjivanje rodne neravnoteže u STEM područjima, poticanje interesa djevojčica i djevojaka za znanstvena i tehnološka zanimanja te stvaranje jednakih obrazovnih mogućnosti. Projekt pridonosi i razvoju europske mreže STEAM obrazovanja – STEAM Alliance for Europe, koja povezuje obrazovne, znanstvene i druge relevantne institucije u stvaranju inovativnih obrazovnih pristupa. Uključivanje valpovačke osnovne škole u aktivnosti ove međunarodne inicijative predstavlja vrijedan iskorak u povezivanju lokalne obrazovne zajednice s europskim obrazovnim prostorom. Učiteljice Valentina Škorvaga i Božana Mijatov, uz potporu ravnateljice Sanje Birović , zajednički su provele edukativnu radionicu „Shematizirano”, pripremljenu u okviru projekta, približavajući učenicima mogućnosti interdisciplinarnog učenja, kreativnog izražavanja i primjene suvremenih tehnologija.. Radionica „Shematizirano” bila je usmjerena na primjenu umjetne inteligencije i suvremenih digitalnih alata u organizaciji, sistematizaciji i vizualizaciji znanja, uz poseban naglasak na razvoj viših kognitivnih sposobnosti darovitih učenika. Učenici su istraživali mogućnosti umjetne inteligencije, oblikovali precizne upite, analizirali dobivene informacije te ih pretvarali u pregledne digitalne umne mape. Naglasak nije bio samo na korištenju tehnologije, nego i na razumijevanju njezini"
     },
     {
-      "naslov": "MARKO GLAVICA NA SVEČANOM BOŽIĆNOM KONCERTU: Europska 3 baritona u osječkoj Konkatedrali",
-      "objavljeno": "2026-12-04",
-      "vrijedi_do": "2026-12-15",
-      "link": "https://valpovstina.info/2026/12/04/marko-glavica-na-svecanom-bozicnom-koncertu-europska-3-baritona-u-osjeckoj-konkatedrali/",
-      "tekst": "OSIJEK/VALPOVO – Valpovo će imati svog predstavnika na jednom od najljepših adventskih koncerata u Slavoniji.. Međunarodni operni trio EUROPSKA 3 BARITONA održat će svečani božićni koncert u utorak, 15. prosinca 2026. u 20 sati u Konkatedrali sv. Petra i Pavla u Osijeku. A uz tri baritona – na gitari će ih pratiti naš Marko Glavica, voditelj Music Art Incubatora u Valpovu. Uz osnivača projekta, prvaka osječke Opere Dalibora Hanzaleka , pred domaću publiku stižu češki bariton Robin Červinek i poljski solist Dariusz Perczak. Glazbena pratnja će im biti Marko Glavica – gitara i Igor Valeri – orgulje i klavijature.. Marko Glavica je Valpovčanima dobro poznat kao voditelj Music Art Incubatora u Valpovu – mjesta gdje mladi glazbenici uče, vježbaju i rastu. Sada će ga publika moći čuti u potpuno drugačijem, svečanom ambijentu – u Konkatedrali, uz tri europska baritona.. To je još jedna potvrda koliko Valpovo ima glazbenika koji ravnopravno staju uz bok velikim europskim imenima.. Nakon ljetnog nastupa na Osječkom ljetu kulture, trio u adventskom izdanju spaja tradicionalne hrvatske i klasične božićne pjesme sa sakralnim pjesmama i prelijepim svjetskim evergreenima poput Caruso od L. Dalle i Vivo per lei. „Konkatedrala ima specifičnu akustiku i težinu koja traži drugačiji pristup od kazališne pozornice ili ljetnog nastupa na otvorenom. Nakon odličnog prijema na Osječkom ljetu kulture, željeli smo Osječanima u prosincu ponuditi večer u kojoj se domaća publika može opustiti uz poznate melodije, božićni ugođaj i tri različita baritonska temperamenta iz triju europskih tradicija“, poručio je uoči koncerta Dalibor Hanzalek.. Sva trojica solista imaju bogate međunarodne karijere na europskim opernim pozornicama – Beč, Prag, Varšava, Graz, Trst, Budimpešta, Tokyo – a zajednički su projekt u proteklih godinu dana predstavili od Opatije i Zadra do Slavonije.. Ulaznice: 25 EUR – u prodaji online (Koncert.hr; Eventim.hr) i fizički u Osijeku na prodajnim mjestima Eventima. Europska 3 Baritona i Valpovština info vas vode na koncert beslatno!. Organizator koncerta daruje dvije besplatne ulaznice sretnom dobitniku kojeg odabiremo računalno.. Ako želite besplatno otići na koncert i nekoga povesti sa sobom, JEDNOSTAVO SE PRIJAVITE !. PRIJAVE ZA BESPLATNE ULAZNICE – KLIK!. Sretnog dobitnika izabrat ćemo na Dan Grada Valpova, 8. prosinca u 12 sati!. Sretni dobitnik dvije ulaznice za koncert Tri baritona je :. Davor Forgić. Svi sudionici:. Katica Komaro"
-    },
-    {
       "naslov": "Obavijest o privremenom zatvaranju ceste",
       "objavljeno": "2026-12-03",
       "vrijedi_do": "2026-12-19",
@@ -554,13 +554,6 @@ export const scrapedContent = {
       "vrijedi_do": "2027-01-01",
       "link": "https://valpovstina.info/2026/11/17/advent-u-valpovu-2026/",
       "tekst": "Doživite valpovačku zimsku čaroliju!. U organizaciji Grada Valpova, Turističke zajednice Grada Valpova, Ustanove za kulturne djelatnosti „Ante Evetović Miroljub“ Valpovo i Valpovačkog poduzetničkog centra, od 28. studenoga 2026. do 01. siječnja 2027. godine održat će se programom bogata manifestacija „Advent u Valpovu 2026.“. SUBOTA, 28.11.2026.. Trg kralja Tomislava, Valpovo. 10:00 sati: CHRISTMAS GRAFFITI JAM. Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije. 17:30 sati: PALJENJE 1. ADVENTSKE SVIJEĆE (SVIJEĆA NADE). PONEDJELJAK, 30.11.2026.. Centar kulture „Matija Petar Katančić“ Valpovo. 19:30 sati: PREDSTAVA: USPJEŠNA.HR. SRIJEDA, 02.12.226.. Kapelica Sv. Trojstva dvorca Prandau-Normann Valpovo. 19:00 sati: KONCERT: EUROPSKI SUPUTNICI PETRICE KEREMPUHA. PETAK, 4.12.2026.. Centar kulture „Matija Petar Katančić“ Valpovo. 19:00 sati: „KAPELNIČE, HVALA TI ZA SVE“ – SJEĆANJE NA STJEPANA DŽEBIĆA – KONCERT PUHAČKOG ORKESTRA DVD-a VALPOVO I OSJEČKOG PUHAČKOG ORKESTRA. SUBOTA, 5.12.2026.. Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije. 17:30 sati: PALJENJE 2. ADVENTSKE SVIJEĆE (SVIJEĆA MIRA). Edukacijsko – interpretacijski centar Matije Petra Katančića, Valpovo. 18:00 sati: RADIONICA „LEGO MISIJA: SV. NIKOLA TREBA POMOĆ“ („EDUKIDO“ VALPOVO). Trg kralja Tomislava, Valpovo. 20:00 sati: JOVALIUS. NEDJELJA, 6.12.2026.. Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije, Valpovo. 10:30 sati: DOLAZAK SV. NIKOLE. Trg kralja Tomislava, Valpovo. 17:00 sati: DJ FLEKA XMAS EDITION. UTORAK, 8.12.2026.. Trg kralja Tomislava, Valpovo. 20:00 sati: ALLEGRO BAND OSIJEK. SRIJEDA, 9.12.2026.. Centar kulture „Matija Petar Katančić“ Valpovo. 20:00 sati: ZLATNI DEČKI ELEKTRIČNIH NOTA GRADU VALPOVU. PETAK, 11.12.2026.. Edukacijsko – interpretacijski centar Matije Petra Katančića, Valpovo. 18:00 sati: ADVENT ZA UMIROVLJENIKE – POSJET IZLOŽBAMA. Trg kralja Tomislava, Valpovo. 19:00 sati: CAPPUCCINO LIGHT BAND. Gradska kavana „Katančić“ Valpovo. 20:00 sati: KVIZ ZNANJA „KVIZKO“ (Od 15 do 30 godina). SUBOTA, 12.12.2026.. Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije, Valpovo. 17:30 sati: PALJENJE 3. ADVENTSKE SVIJEĆE (SVIJEĆA RADOSTI). Edukacijsko – interpretacijski centar Matije Petra Katančića, Valpovo. 18:00 sati: RADIONICA „SJEVERNI POL“ („EDUKIDO“ VALPOVO). Trg kralja Tomislava, Valpovo. 20:00 sati: GLAZBENI ODGOJ. NEDJELJA, 13.12.2026.. Trg kralja Tomislava, Valpovo. 18:00 sati: KONCERT"
-    },
-    {
-      "naslov": "Održan 6. „Memorijal Željko Vuksanić – Crnko“",
-      "objavljeno": "2026-11-15",
-      "vrijedi_do": "2026-12-19",
-      "link": "https://valpovstina.info/2026/11/15/odrzan-6-memorijal-zeljko-vuksanic-crnko/",
-      "tekst": "BOCANJEVCI Jučer je u Hrvatskom domu u Bocanjevcima održano 6. druženje pjevačkih skupina i folklornih društava pod nazivom „Memorijal Željko Vuksanić – Crnko“.. Sudionici ovogodišnjeg druženja, njih više od 100, bili su MPS Biđani Bicko Selo, KUD Kolo Nard, MPS Stari bećari Zadubravlje, Zavičajna udruga Ličana Vila Velebita Belišće, KUD Šokadija Bocanjevci i domaćini MPD Bocanjevački pajdaši.. Skupu se na samom početku obratio tajnik Bocanjevačke družine Bojan Vuksanić koji je gostima poželio dobrodošlicu te naglasio kako se ovo druženje pjevačkih skupina održava u spomen na prvog predsjednika Bocanjevačkih pajdaša Željka Vuksanića, ali i na sve preminule pajdaše i podupirajuće članove koji su ostavili neizbrisiv trag u djelovanju udruge.. Predsjednik Bocanjevačkih pajdaša je, uz izraze dobrodošlice, rekao da je siguran da bi oni kojima je ova večer posvećena danas bili ponosni na nas jer je njihov doprinos udruzi ono što nikada ne smijemo zaboraviti.. Nakon zajedničke večere koju su domaćini pripremili, uslijedila je zajednička pjesma koja se orila do dugo u noć u kojoj su svi sudionici u opuštenoj atmosferi pokazali dio tradicije koje marljivo njeguju i čuvaju.. Muška pjevačka družina Bocanjevački pajdaši se nakon organizacije 6.druženja, okreće novoj organizaciji, jer najavljuju i organizaciju 8. večernjeg koncerta „Božića u etno selu“ koji će se održati 19.prosinca 2026 sa početkom u 18:00 sati.."
     }
   ]
 };
