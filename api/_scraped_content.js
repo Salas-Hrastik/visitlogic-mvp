@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-18 12:17 UTC
+// Zadnje skrapanje: 2026-12-19 11:43 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,7 +9,7 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-18T12:17:34.850Z",
+    "zadnje_azuriranje": "2026-12-19T11:43:25.145Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
@@ -277,6 +277,17 @@ export const scrapedContent = {
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/961468478_1167696059583952_4592468619893389393_n-advent-u-valpovu-2026-najljepsi-advent-kolaz.jpg"
     },
     {
+      "naziv": "ADVENT U VALPOVU 2026. – ODRŽAN 8. MEMORIJAL STJEPANA DŽEBIĆA",
+      "datum_od": "2026-12-18",
+      "datum_do": "2026-12-18",
+      "datum_tekst": "18. prosinca",
+      "vrijeme": "",
+      "opis": "Sinoć je u Centru kulture „Matija Petar Katančić“ Valpovo, u sklopu ovogodišnjeg Adventa i obilježavanja Dana grada Valpova, održan 8. Memorijal Stjepana Džebića pod nazivom „Kapelniče, hvala ti za sve“, posvećen dugogodišnjem kapelniku Puhačkog orkestra DVD-a",
+      "link": "https://tz.valpovo.hr/2026/12/05/advent-u-valpovu-2026-odrzan-8-memorijal-stjepana-dzebica/",
+      "izvor": "tz.valpovo.hr",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-memorijal-stjepana-dzebica-01.jpg"
+    },
+    {
       "naziv": "ADVENT U VALPOVU 2026. (28.11.2026. – 01.01.2027.)",
       "datum_od": "2026-11-28",
       "datum_do": "2027-01-01",
@@ -287,17 +298,6 @@ export const scrapedContent = {
       "izvor": "tz.valpovo.hr",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/11/fb-cover-advent-u-valpovu-2026-banner.jpg",
       "program": "ADVENT U VALPOVU 2026. (28.11.2026. – 01.01.2027.) U organizaciji Grada Valpova, Turističke zajednice Grada Valpova, Ustanove za kulturne djelatnosti „Ante Evetović Miroljub“ Valpovo i Valpovačkog poduzetničkog centra, od 28. studenoga 2026. do 01. siječnja 2027. godine održat će se programom bogata manifestacija „Advent u Valpovu 2026.“ Doživite valpovačku zimsku čaroliju! SUBOTA, 28.11.2026. Trg kralja Tomislava, Valpovo 10:00 sati: CHRISTMAS GRAFFITI JAM Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije 17:30 sati: PALJENJE 1. ADVENTSKE SVIJEĆE (SVIJEĆA NADE) PONEDJELJAK, 30.11.2026. Centar kulture „Matija Petar Katančić“ Valpovo 19:30 sati: PREDSTAVA: USPJEŠNA.HR – ODGOĐENO SRIJEDA, 02.12.2026. Kapelica Sv. Trojstva dvorca Prandau-Normann Valpovo 19:00 sati: KONCERT: EUROPSKI SUPUTNICI PETRICE KEREMPUHA PETAK, 04.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 19:00 sati: „KAPELNIČE, HVALA TI ZA SVE“ – SJEĆANJE NA STJEPANA DŽEBIĆA – KONCERT PUHAČKOG ORKESTRA DVD-a VALPOVO I OSJEČKOG PUHAČKOG ORKESTRA SUBOTA, 05.12.2026. Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije 17:30 sati: PALJENJE 2. ADVENTSKE SVIJEĆE (SVIJEĆA MIRA) Edukacijsko – interpretacijski centar Matije Petra Katančića, Valpovo 18:00 sati: RADIONICA „LEGO MISIJA: SV. NIKOLA TREBA POMOĆ“ („EDUKIDO“ VALPOVO) Trg kralja Tomislava, Valpovo 20:00 sati: JOVALIUS NEDJELJA, 06.12.2026. Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije, Valpovo 10:30 sati: DOLAZAK SV. NIKOLE Trg kralja Tomislava, Valpovo 17:00 sati: DJ FLEKA XMAS EDITION UTORAK, 08.12.2026. Trg kralja Tomislava, Valpovo 20:00 sati: ALLEGRO BAND OSIJEK SRIJEDA, 09.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 20:00 sati: ZLATNI DEČKI ELEKTRIČNIH NOTA GRADU VALPOVU PETAK, 11.12.2026. Edukacijsko – interpretacijski centar Matije Petra Katančića, Valpovo 18:00 sati: ADVENT ZA UMIROVLJENIKE – POSJET IZLOŽBAMA Trg kralja Tomislava, Valpovo 19:00 sati: CAPPUCCINO LIGHT BAND Gradska kavana „Katančić“ Valpovo 20:00 sati: KVIZ ZNANJA „KVIZKO“ (Od 15 do 30 godina) SUBOTA, 12.12.2026. Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije, Valpovo 17:30 sati: PALJENJE 3. ADVENTSKE SVIJEĆE (SVIJEĆA RADOSTI) Edukacijsko – interpretacijski centar Matije Petra Katančića, Valpovo 18:00 sati: RADIONICA „SJEVERNI POL“ („EDUKIDO“ VALPOVO) Trg kralja Tomislava, Valpovo 20:00 sati: GLAZBENI ODGOJ NEDJELJA, 13.12.2026. Trg kralja Tomislava, Valpovo 18:00 sati: KONCERT ZBOROVA: DJEČJI ZBOR OŠ VALPOVO, DJEČJI ZBOR & UČENICI GLAZBENE ŠKOLE M. P. KATANČIĆA VALPOVO PONEDJELJAK, 14.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 11:30 sati: PROJEKCIJA ANIMIRANOG FILMA „ZABORAVLJENI OTOK“ (Za učenike razredne nastave OŠ Valpovo) UTORAK, 15.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 17:30 sati: BOŽIĆNA AKADEMIJA DJEČJIH VRTIĆA „MAZA“ I „MOJ BAMBI“ VALPOVO SRIJEDA, 16.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 19:00 sati: BOŽIĆNI KONCERT OSNOVNE GLAZBENE ŠKOLE M.P. KATANČIĆA VALPOVO ČETVRTAK, 17.12.2026. Trg kralja Tomislava, Valpovo 10:00 sati: DJEČJI ADVENT (Animatorski program za djecu vrtićkog uzrasta) PETAK, 18.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 11:00 sati: DJEČJA BOŽIĆNA PREDSTAVA „KRALJICA BOŽIĆA“ ( za djecu od 3 do 10 godina) 19:00 sati: BOŽIĆNA PRIREDBA OSNOVNE ŠKOLE VALPOVO Trg kralja Tomislava, Valpovo 19:00 sati: I WONDER DISCO SOUL & FUNK SHOWBAND SUBOTA, 19.12.2026. Agropark, Valpovo 10:00 sati: BOŽIĆNI SAJAM – NASTUP ČUVARI NOĆI 12:00 sati: DOLAZAK MOTO MRAZOVA – MOTO KLUB 2 GRADA Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije 17:30 sati: PALJENJE 4. ADVENTSKE SVIJEĆE (SVIJEĆA LJUBAVI) Trg kralja Tomislava, Valpovo 20:00 sati: BLACKOUT BAND NEDJELJA, 20.12.2026. Trg kralja Tomislava, Valpovo 17:00 sati: BOŽIĆNI KONCERT MAI VALPOVO Centar kulture „Matija Petar Katančić“ Valpovo 20:00 sati: VALPOVAČKI TAMBURAŠKI ORKESTAR: KONCERT FILMSKE GLAZBE PONEDJELJAK, 21.12.2026. Ispred dvorca Prandau-Normann, Valpovo 18:00 sati: LAMPIONADA (Zajednica tehničke kulture Valpovo-Belišće) SRIJEDA, 23.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 20:00 sati: BOŽIĆNO – NOVOGODIŠNJI KONCERT OPERNOG ORKESTRA HNK OSIJEK ČETVRTAK, 24.12.2026. Agropark, Valpovo 11:30 sati: KUHANJE FIŠA I PODJELA GRAĐANIMA – MAJSTORI KOTLIĆA ŽELJKO TURALIJA & DIMNI SIGNALI VIKEND BAND SUBOTA, 26.12.2026. Trg kralja Tomislava, Valpovo 20:00 sati: AURA BAND NEDJELJA, 27.12.2026. Trg kralja Tomislava, Valpovo 17:00 sati: DJ FLEKA XMAS EDITION Župna crkva Bezgrešnog začeća Blažene Djevice Marije 19:30 sati: BOŽIĆNI KONCERT: HPD MATIJA PETAR KATANČIĆ Valpovo CPD MIR Belišće HPD DAVOR Slavonski Brod PONEDJELJAK, 28.12.2026. Trg kralja Tomislava, Valpovo 17:00 sati ŽIVE BOŽIĆNE JASLICE ČETVRTAK, 31.12.2026. Trg kralja Tomislava, Valpovo DOČEK NOVE 2027. GODINE UZ BONUS BAND OSIJEK NOVOGODIŠNJI VATROMET AUTOBUS DJEDA BOŽIĆNJAKA: 17:00 – 20:00h START@ ISPRED ŽUPNE CRKVE: UTORAK 08.12. SUBOTA 5.12., 12.12., 19.12., 26.12. NEDJELJA: 6.12., 13.12., 20.12., 27.12. GASTRO PONUDA ADVENTSKE KUĆICE NA TRGU! Plakat – Advent u Valpovu 2026. (PDF)"
-    },
-    {
-      "naziv": "ADVENT U VALPOVU 2026. – ODRŽAN 8. MEMORIJAL STJEPANA DŽEBIĆA",
-      "datum_od": "2026-12-18",
-      "datum_do": "2026-12-18",
-      "datum_tekst": "18. prosinca",
-      "vrijeme": "",
-      "opis": "Sinoć je u Centru kulture „Matija Petar Katančić“ Valpovo, u sklopu ovogodišnjeg Adventa i obilježavanja Dana grada Valpova, održan 8. Memorijal Stjepana Džebića pod nazivom „Kapelniče, hvala ti za sve“, posvećen dugogodišnjem kapelniku Puhačkog orkestra DVD-a",
-      "link": "https://tz.valpovo.hr/2026/12/05/advent-u-valpovu-2026-odrzan-8-memorijal-stjepana-dzebica/",
-      "izvor": "tz.valpovo.hr",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-memorijal-stjepana-dzebica-01.jpg"
     },
     {
       "naziv": "* BOŽIĆNO-NOVOGODIŠNJI KONCERT * OPERNOG ORKESTRA HNK-a OSIJEK",
@@ -443,13 +443,6 @@ export const scrapedContent = {
       "tekst": "VALPOVO U sklopu programa Advent u Valpovu, Zajednica tehničke kulture Valpovo-Belišće organizira LAMPIONADU povodom nadolazećih blagdana.. Dođite u ponedjeljak 21. prosinca 2026. u 18 sati, pustite svoj lampion i uživajte u blagdanskom spektaklu na nebu ispred dvorca u Valpovu.. I ove godine organizator je pripremio sve za vaše neposredno sudjelovanje u zanimljivom događaju!."
     },
     {
-      "naslov": "PRIPREMITE SE: Obavijest o prekidu isporuke električne enrgije",
-      "objavljeno": "2026-12-17",
-      "vrijedi_do": "2026-12-18",
-      "link": "https://valpovstina.info/2026/12/17/41798/",
-      "tekst": "VALPOVŠTINA Prema obavijesti HEP ODS-a, u petak, 18. prosinca 2026. godine, najavljeni su prekidi u isporuci električne energije zbog planiranih radova.. Radovi će se obavljati u :. BELIŠĆU , u Ulici MATIJE GUPCA 88-136 par., u vremenu od 8:30 – 10:00 sati,. GATU, u ulicama GUVNO 2-4 par, 3-5 nep, KOD KANALA 2-4 par, 1, KOLODVORSKA ULICA 48/A-63/A nep, MATIJE GUPCA 2-4 par, 3-33 nep, PREČKA 2-26 par, 1-21 nep, STJEPANA RADIĆA 2-76 par, 1-53 nep, ULICA 30. SVIBNJA 2-40 par, 1-49 nep, ŠKOLSKA 2-24 par, 1/A-19 nep.. u vremenu od 8:30 – 12:00 sati.. U slučaju lošeg vremena radovi se odgađaju.."
-    },
-    {
       "naslov": "S NAMA U KINO BESPLATNO: Raspored filmskih predstava",
       "objavljeno": "2026-12-17",
       "vrijedi_do": "2026-12-20",
@@ -518,13 +511,6 @@ export const scrapedContent = {
       "vrijedi_do": "2026-12-24",
       "link": "https://valpovstina.info/2026/12/05/mons-antun-skvorcevic-biskup-pozeski-u-miru-predvodi-svecanu-misu-na-crkveni-god-8-prosinca/",
       "tekst": "VALPOVO Zvonko Mrak, župnik župe Bezgrešnog začeća Blažene Djevice Marije objavio je župne oglase i misao za 2. nedjelju došašća, 6. prosincaa 2026. godine.. ŽUPA BEZGREŠNOG ZAČEĆA BDM VALPOVO. ŽUPNI OGLASI. 6.prosinca 2026.. 2. nedjelja došašća – B –. Nedjeljne mise su u 8:00, 9:30 i 18:30.. Župni ured je otvoren od ponedjeljka do petka od 9:00 do 11:00 i od 17:00 do 18:00.. OTVORENA CRKVA je od 9:00 do 12:00 s dežurstvom i sat vremena prije mise.. Marijina legija ima sastanak svakog utorka u 17:00.. Laička muška m olitvena zajednica “Vojska Kristova” ima susrete svakog četvrtka u 19:30 u pastoralnom centru, a 4. četvrtka u mjesecu sudjeluje na župnom klanjanju.. Dječji župni zbor Mirjam, 1. do 8. razred, ima pjevanje petkom u 12:30.. Ministranti OŠ, 1. do 8. razred, imaju sastanak petkom u 12:30.. Župna kateheza za krizmanike je u utorak u 19:30 ili u 20:30.. Župna kateheza za prvopričesnike je utorkom u 9:00 ili 15:00.. Župna kateheza za 2. r. osnovne škole je ponedjeljkom u 15:30.. Župna kateheza 1. razred srednje škole je srijedom u 19:30.. Paljenje adventske svijeće je subotom , uoči nedjelja došašća pred župnom crkvom u Valpovu u 17:30.. Nikola dolazi u nedjelju u 10:30.. Devetnica Bezgrešnom začeću BDM je do 7. prosinca.. 12. 2026. nedjelja, u 8:00, u 9:30, predvodi vlč. Zvonko Mrak, župnik. i u 18:30 vlč. Gutenberg Sourou Hounye, župni vikar,. 12. 2026. ponedjeljak, predvodi fra Marko Neretljak, gvardijan i župnik u Belišću.. Na crkveni god u utorak, 8. prosinca svečanu misu u 17:00 predvodi mons. Antun Škvorčević, biskup požeški u miru.. Na crkveni god je misa i u 9:30 koju predvodi vlč. Gutenberg Sourou Hounye, župni vikar.. Mise zornice u župnoj crkvi u Valpovu su radnim danom, od 9. do 24. prosinca u 6:30. Ispovijed je pola sata prije zornice. Večernje mise radnim danom nema. Poslije zornice će biti ponuđen čaj i pecivo za djecu. Pozivamo sve na dolaske na zornice, a posebno djecu.. Čašćenje bl. Marije Propetog Isusa Petković s litanijama, molitvom i čašćenjem relikvija je 9. u mjesecu.. Sastanak roditelja prvopričesnika je u srijedu, 9. prosinca u 19:30.. Sastanak roditelja krizmanika je u četvrtak 10. prosinca u 19:30. Božićna ispovijed bolesnika u Šagu i Nardu je u četvrtak, 10. prosinca od 9:00.. Božićna ispovijed bolesnika, u petak, 11. prosinca, na filijalama Vinogradci od 9:00, Bocanjevci i Gorica od 10:00.. Kateheza za odrasle je (treći i četvrti) petak u mjesecu u 19:00.. Božićna ispovijed za školsku dje"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026.: Održan 8. Memorijal Stjepana Džebića",
-      "objavljeno": "2026-12-05",
-      "vrijedi_do": "2026-12-18",
-      "link": "https://valpovstina.info/2026/12/05/advent-u-valpovu-2026-odrzan-8-memorijal-stjepana-dzebica/",
-      "tekst": "VALPOVO – Sinoć je u valpovačkom Centru kulture „Matija Petar Katančić“, u sklopu obilježavanja Dana Grada Valpova, održan 8. Memorijal Stjepana Džebića , dugogodišnjeg kapelnika Puhačkog orkestra DVD-a Valpovo.. Koncert pod nazivom „Kapelniče, hvala ti za sve“ okupio je domaćine – Puhački orkestar DVD-a Valpovo – i drage goste, Osječki puhački orkestar , koji su sinoć nastupili zajedno s njima.. U ime domaćina publiku je pozdravio voditelj, a posebno su pozdravljeni članovi obitelji Stjepana Džebića, gosti iz Osijeka, te svi nazočni.. U ime Grada s publikom je bio ravnatelj Ustanove za kulturne djelatnosti „Ante Evetović Miroljub“ Zvonko Barišić , koji su se obratili s nekoliko riječi.. Gosti iz Osijeka otvorili večer. Na početku koncerta predstavili su se gosti iz Osječkog puhačkog orkestra, koji često surađuje s valpovačkim puhačima, a Osječane je predvodila dirigentica Anđela Ćaćić. Osječki puhački orkestar osnovan je 22. rujna 2019. godine kao jedini puhački orkestar u gradu Osijeku i jedan od najmlađih takvih sastava u Republici Hrvatskoj. Udruga okuplja tridesetak aktivnih glazbenika različitih generacija – učenike glazbenih škola, studente, profesore i glazbene entuzijaste iz Osijeka i okolice – s ciljem poticanja, razvoja i popularizacije amaterske puhačke glazbe.. Unatoč kratkom razdoblju djelovanja, orkestar bilježi zapažene nastupe diljem Hrvatske.. Mlade nade Valpova. Uslijedio je nastup mladih nada Valpovačkih puhača na koje su jako ponosni, jer već sviraju u orkestru ili sviraju u malom orkestru te se pripremaju ući u veliki orkestar koji postoji već 136 godina. Posebna zahvala ide i Glazbenoj školi pri OŠ M. P. Katančića, Valpovo, koja kroz sustav redovite nastave poučava mlade glazbenike koji kasnije sviraju i u puhačkom orkestru.. Za koncert su izdvojene dvije mlade glazbenice – Nera Torjanac , klarinetistica iz orkestra, i Iva Perak , koje već godinama postižu izvanredne rezultate na regionalnim, državnim i međunarodnim natjecanjima, od kojih su najznačajnije prve nagrade na natjecanju u Budimpešti i Beču.. Najnoviji uspjeh postigle su prošli mjesec na regionalnom natjecanju u Opatiji gdje su osvojile prvu nagradu i drugo mjesto te su prošle na državno natjecanje koje će se održati 18. prosinca. U nastavku koncerta, uz Puhački orkestar DVD-a, pjesmu „Valpovo“ otpjevala je mlada valpovačka pjevačka nada Vita Jugović. Glazbu i tekst pjesme napisao je dirigent Dalibor Košutić, a ovom pjesmom, posvećenom našem lijepom"
     },
     {
       "naslov": "BUDUĆNOST SE STVARA U VALPOVU! Osnovnoškolci uz umjetnu inteligenciju, znanost i kreativnost ruše granice tradicionalne nastave!",
