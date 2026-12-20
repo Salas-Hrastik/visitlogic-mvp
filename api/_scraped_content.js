@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-19 11:43 UTC
+// Zadnje skrapanje: 2026-12-20 11:50 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,7 +9,7 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-19T11:43:25.145Z",
+    "zadnje_azuriranje": "2026-12-20T11:50:57.699Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
@@ -18,6 +18,30 @@ export const scrapedContent = {
     "broj_dogadanja": 7
   },
   "novosti_tz": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – SJAJAN POČETAK VALPOVAČKE GLAZBENE AVANTURE",
+      "datum": "pro 19, 2026",
+      "datum_iso": "2026-12-19",
+      "kratki_opis": "Program Adventa u Valpovu sinoć je nastavljen još jednom blistavom sekvencom koju je Valpovčanima i njihovim gostima darovao I WONDER – DISCO, SOUL & ...",
+      "link": "https://tz.valpovo.hr/2026/12/19/advent-u-valpovu-2026-sjajan-pocetak-valpovacke-glazbene-avanture/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-i-wonder-showband-37.jpg"
+    },
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – VEDRO, VESELO I RAZIGRANO",
+      "datum": "pro 19, 2026",
+      "datum_iso": "2026-12-19",
+      "kratki_opis": "Pod motom „Ljubav u srcu, dobrota na dlanu – Božić u nama“ sinoć je u Centru kulture „Matija Petar Katančić“ održana božićna priredba Osnovne ...",
+      "link": "https://tz.valpovo.hr/2026/12/19/advent-u-valpovu-2026-vedro-veselo-i-razigrano/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-bozicna-priredba-osnovne-skole-36.jpg"
+    },
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – DJEČJA BOŽIĆNA PREDSTAVA „KRALJICA BOŽIĆA“",
+      "datum": "pro 19, 2026",
+      "datum_iso": "2026-12-19",
+      "kratki_opis": "Danas je u Centru kulture „Matija Petar Katančić“ Valpovo održana dječja božićna predstava „Kraljica Božića“, namijenjena djeci od 3 do 10 godina. Radnja predstave ...",
+      "link": "https://tz.valpovo.hr/2026/12/19/advent-u-valpovu-2026-djecja-bozicna-predstava-kraljica-bozica/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-djecja-bozicna-predstava-kraljica-bozica-09.jpg"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – DJEČJI ADVENT",
       "datum": "pro 17, 2026",
@@ -73,33 +97,27 @@ export const scrapedContent = {
       "kratki_opis": "Glazbeni program Adventa u Valpovu sinoć je obogaćen još jednim nastupom lokalnih snaga – talentiranih najmlađih glazbenika. Pred brojnom publikom u adventskom seocetu na ...",
       "link": "https://tz.valpovo.hr/2026/12/14/advent-u-valpovu-2026-radost-muziciranja-najmladih/",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-radost-muziciranja-najmladih-01.jpg"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – RADOST I VESELJE VALPOVAČKE ZIMSKE ČAROLIJE",
-      "datum": "pro 13, 2026",
-      "datum_iso": "2026-12-13",
-      "kratki_opis": "Sinoć je nastavljen program Adventa u Valpovu paljenjem treće adventske svijeće, svijeće radosti, u stiliziranom adventskom vijencu ispred župne crkve. Pred okupljenim građanima kratku ...",
-      "link": "https://tz.valpovo.hr/2026/12/13/advent-u-valpovu-2026-radost-i-veselje-valpovacke-zimske-carolije/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-treca-adventska-svijeca-01.jpg"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – KVIZ ZNANJA „KVIZKO“",
-      "datum": "pro 12, 2026",
-      "datum_iso": "2026-12-12",
-      "kratki_opis": "Ovogodišnji program Adventa u Valpovu nedvojbeno pokazuje da je sastavljen za sve generacije. Glavni organizatori, Grad Valpovo i Turistička zajednica Grada Valpova, i ove ...",
-      "link": "https://tz.valpovo.hr/2026/12/12/advent-u-valpovu-2026-kviz-znanja-kvizko/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-kviz-znanja-kvizko-01.jpg"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026.: ADVENT ZA UMIROVLJENIKE",
-      "datum": "pro 12, 2026",
-      "datum_iso": "2026-12-12",
-      "kratki_opis": "Grad Valpovo i Turistička zajednica Grada Valpova i ove su godine u program Adventa uvrstili posebnu večer za umirovljenike. Između ostaloga, i to je ...",
-      "link": "https://tz.valpovo.hr/2026/12/12/advent-u-valpovu-2026-advent-za-umirovljenike/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-advent-za-umirovljenike-01.jpg"
     }
   ],
   "novosti_grad": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – SJAJAN POČETAK VALPOVAČKE GLAZBENE AVANTURE",
+      "datum": "19. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/19/advent-u-valpovu-2026-sjajan-pocetak-valpovacke-glazbene-avanture/"
+    },
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – VEDRO, VESELO I RAZIGRANO",
+      "datum": "19. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/19/advent-u-valpovu-2026-vedro-veselo-i-razigrano/"
+    },
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – DJEČJA BOŽIĆNA PREDSTAVA „KRALJICA BOŽIĆA“",
+      "datum": "19. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/19/advent-u-valpovu-2026-djecja-bozicna-predstava-kraljica-bozica/"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – DJEČJI ADVENT",
       "datum": "17. 12. 2026.",
@@ -129,24 +147,6 @@ export const scrapedContent = {
       "datum": "16. 12. 2026.",
       "kratki_opis": "",
       "link": "https://valpovo.hr/2026/12/16/bozicni-sajam-u-agroparku/"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – RADOST MUZICIRANJA NAJMLAĐIH",
-      "datum": "14. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/14/advent-u-valpovu-2026-radost-muziciranja-najmladih/"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – RADOST I VESELJE VALPOVAČKE ZIMSKE ČAROLIJE",
-      "datum": "13. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/13/advent-u-valpovu-2026-radost-i-veselje-valpovacke-zimske-carolije/"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – KVIZ ZNANJA „KVIZKO“",
-      "datum": "12. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/12/advent-u-valpovu-2026-kviz-znanja-kvizko/"
     }
   ],
   "manifestacije_aktualne": [
@@ -288,16 +288,15 @@ export const scrapedContent = {
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-memorijal-stjepana-dzebica-01.jpg"
     },
     {
-      "naziv": "ADVENT U VALPOVU 2026. (28.11.2026. – 01.01.2027.)",
-      "datum_od": "2026-11-28",
-      "datum_do": "2027-01-01",
-      "datum_tekst": "28.11.2026. – 01.01.2027",
+      "naziv": "ADVENT U VALPOVU 2026. – SJAJAN POČETAK VALPOVAČKE GLAZBENE AVANTURE",
+      "datum_od": "2026-12-19",
+      "datum_do": "2026-12-19",
+      "datum_tekst": "19.12.2026",
       "vrijeme": "",
-      "opis": "ADVENT U VALPOVU 2026. (28.11.2026. – 01.01.2027.) U organizaciji Grada Valpova, Turističke zajednice Grada Valpova, Ustanove za kulturne djelatnosti „Ante Evetović Miroljub“ Valpovo i Valpovačkog poduzetničkog centra, od 28. studenoga 2026. do 01. siječnja 20",
-      "link": "https://tz.valpovo.hr/2026/11/17/advent-u-valpovu-2026-28-11-2026-01-01-2027/",
+      "opis": "Program Adventa u Valpovu sinoć je nastavljen još jednom blistavom sekvencom koju je Valpovčanima i njihovim gostima darovao I WONDER – DISCO, SOUL & FUNK SHOWBAND iz Valpova. S jedanaest članova ovaj novoosnovani glazbeni sastav donosi puni koncertni zvuk i p",
+      "link": "https://tz.valpovo.hr/2026/12/19/advent-u-valpovu-2026-sjajan-pocetak-valpovacke-glazbene-avanture/",
       "izvor": "tz.valpovo.hr",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/11/fb-cover-advent-u-valpovu-2026-banner.jpg",
-      "program": "ADVENT U VALPOVU 2026. (28.11.2026. – 01.01.2027.) U organizaciji Grada Valpova, Turističke zajednice Grada Valpova, Ustanove za kulturne djelatnosti „Ante Evetović Miroljub“ Valpovo i Valpovačkog poduzetničkog centra, od 28. studenoga 2026. do 01. siječnja 2027. godine održat će se programom bogata manifestacija „Advent u Valpovu 2026.“ Doživite valpovačku zimsku čaroliju! SUBOTA, 28.11.2026. Trg kralja Tomislava, Valpovo 10:00 sati: CHRISTMAS GRAFFITI JAM Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije 17:30 sati: PALJENJE 1. ADVENTSKE SVIJEĆE (SVIJEĆA NADE) PONEDJELJAK, 30.11.2026. Centar kulture „Matija Petar Katančić“ Valpovo 19:30 sati: PREDSTAVA: USPJEŠNA.HR – ODGOĐENO SRIJEDA, 02.12.2026. Kapelica Sv. Trojstva dvorca Prandau-Normann Valpovo 19:00 sati: KONCERT: EUROPSKI SUPUTNICI PETRICE KEREMPUHA PETAK, 04.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 19:00 sati: „KAPELNIČE, HVALA TI ZA SVE“ – SJEĆANJE NA STJEPANA DŽEBIĆA – KONCERT PUHAČKOG ORKESTRA DVD-a VALPOVO I OSJEČKOG PUHAČKOG ORKESTRA SUBOTA, 05.12.2026. Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije 17:30 sati: PALJENJE 2. ADVENTSKE SVIJEĆE (SVIJEĆA MIRA) Edukacijsko – interpretacijski centar Matije Petra Katančića, Valpovo 18:00 sati: RADIONICA „LEGO MISIJA: SV. NIKOLA TREBA POMOĆ“ („EDUKIDO“ VALPOVO) Trg kralja Tomislava, Valpovo 20:00 sati: JOVALIUS NEDJELJA, 06.12.2026. Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije, Valpovo 10:30 sati: DOLAZAK SV. NIKOLE Trg kralja Tomislava, Valpovo 17:00 sati: DJ FLEKA XMAS EDITION UTORAK, 08.12.2026. Trg kralja Tomislava, Valpovo 20:00 sati: ALLEGRO BAND OSIJEK SRIJEDA, 09.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 20:00 sati: ZLATNI DEČKI ELEKTRIČNIH NOTA GRADU VALPOVU PETAK, 11.12.2026. Edukacijsko – interpretacijski centar Matije Petra Katančića, Valpovo 18:00 sati: ADVENT ZA UMIROVLJENIKE – POSJET IZLOŽBAMA Trg kralja Tomislava, Valpovo 19:00 sati: CAPPUCCINO LIGHT BAND Gradska kavana „Katančić“ Valpovo 20:00 sati: KVIZ ZNANJA „KVIZKO“ (Od 15 do 30 godina) SUBOTA, 12.12.2026. Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije, Valpovo 17:30 sati: PALJENJE 3. ADVENTSKE SVIJEĆE (SVIJEĆA RADOSTI) Edukacijsko – interpretacijski centar Matije Petra Katančića, Valpovo 18:00 sati: RADIONICA „SJEVERNI POL“ („EDUKIDO“ VALPOVO) Trg kralja Tomislava, Valpovo 20:00 sati: GLAZBENI ODGOJ NEDJELJA, 13.12.2026. Trg kralja Tomislava, Valpovo 18:00 sati: KONCERT ZBOROVA: DJEČJI ZBOR OŠ VALPOVO, DJEČJI ZBOR & UČENICI GLAZBENE ŠKOLE M. P. KATANČIĆA VALPOVO PONEDJELJAK, 14.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 11:30 sati: PROJEKCIJA ANIMIRANOG FILMA „ZABORAVLJENI OTOK“ (Za učenike razredne nastave OŠ Valpovo) UTORAK, 15.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 17:30 sati: BOŽIĆNA AKADEMIJA DJEČJIH VRTIĆA „MAZA“ I „MOJ BAMBI“ VALPOVO SRIJEDA, 16.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 19:00 sati: BOŽIĆNI KONCERT OSNOVNE GLAZBENE ŠKOLE M.P. KATANČIĆA VALPOVO ČETVRTAK, 17.12.2026. Trg kralja Tomislava, Valpovo 10:00 sati: DJEČJI ADVENT (Animatorski program za djecu vrtićkog uzrasta) PETAK, 18.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 11:00 sati: DJEČJA BOŽIĆNA PREDSTAVA „KRALJICA BOŽIĆA“ ( za djecu od 3 do 10 godina) 19:00 sati: BOŽIĆNA PRIREDBA OSNOVNE ŠKOLE VALPOVO Trg kralja Tomislava, Valpovo 19:00 sati: I WONDER DISCO SOUL & FUNK SHOWBAND SUBOTA, 19.12.2026. Agropark, Valpovo 10:00 sati: BOŽIĆNI SAJAM – NASTUP ČUVARI NOĆI 12:00 sati: DOLAZAK MOTO MRAZOVA – MOTO KLUB 2 GRADA Ispred Župne crkve Bezgrešnog začeća Blažene Djevice Marije 17:30 sati: PALJENJE 4. ADVENTSKE SVIJEĆE (SVIJEĆA LJUBAVI) Trg kralja Tomislava, Valpovo 20:00 sati: BLACKOUT BAND NEDJELJA, 20.12.2026. Trg kralja Tomislava, Valpovo 17:00 sati: BOŽIĆNI KONCERT MAI VALPOVO Centar kulture „Matija Petar Katančić“ Valpovo 20:00 sati: VALPOVAČKI TAMBURAŠKI ORKESTAR: KONCERT FILMSKE GLAZBE PONEDJELJAK, 21.12.2026. Ispred dvorca Prandau-Normann, Valpovo 18:00 sati: LAMPIONADA (Zajednica tehničke kulture Valpovo-Belišće) SRIJEDA, 23.12.2026. Centar kulture „Matija Petar Katančić“ Valpovo 20:00 sati: BOŽIĆNO – NOVOGODIŠNJI KONCERT OPERNOG ORKESTRA HNK OSIJEK ČETVRTAK, 24.12.2026. Agropark, Valpovo 11:30 sati: KUHANJE FIŠA I PODJELA GRAĐANIMA – MAJSTORI KOTLIĆA ŽELJKO TURALIJA & DIMNI SIGNALI VIKEND BAND SUBOTA, 26.12.2026. Trg kralja Tomislava, Valpovo 20:00 sati: AURA BAND NEDJELJA, 27.12.2026. Trg kralja Tomislava, Valpovo 17:00 sati: DJ FLEKA XMAS EDITION Župna crkva Bezgrešnog začeća Blažene Djevice Marije 19:30 sati: BOŽIĆNI KONCERT: HPD MATIJA PETAR KATANČIĆ Valpovo CPD MIR Belišće HPD DAVOR Slavonski Brod PONEDJELJAK, 28.12.2026. Trg kralja Tomislava, Valpovo 17:00 sati ŽIVE BOŽIĆNE JASLICE ČETVRTAK, 31.12.2026. Trg kralja Tomislava, Valpovo DOČEK NOVE 2027. GODINE UZ BONUS BAND OSIJEK NOVOGODIŠNJI VATROMET AUTOBUS DJEDA BOŽIĆNJAKA: 17:00 – 20:00h START@ ISPRED ŽUPNE CRKVE: UTORAK 08.12. SUBOTA 5.12., 12.12., 19.12., 26.12. NEDJELJA: 6.12., 13.12., 20.12., 27.12. GASTRO PONUDA ADVENTSKE KUĆICE NA TRGU! Plakat – Advent u Valpovu 2026. (PDF)"
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-i-wonder-showband-37.jpg"
     },
     {
       "naziv": "* BOŽIĆNO-NOVOGODIŠNJI KONCERT * OPERNOG ORKESTRA HNK-a OSIJEK",
@@ -436,6 +435,13 @@ export const scrapedContent = {
   ],
   "valpovstina": [
     {
+      "naslov": "Božićni koncert u župnoj crkvi u Valpovu",
+      "objavljeno": "2026-12-19",
+      "vrijedi_do": "2026-12-28",
+      "link": "https://valpovstina.info/2026/12/19/bozicni-koncert-u-zupnoj-crkvi-u-valpovu/",
+      "tekst": "VALPOVO Zvonko Mrak, župnik župe Bezgrešnog začeća Blažene Djevice Marije objavio je župne oglase i misao za 4. nedjelju došašća, 20. prosinca 2026. godine.. ŽUPA BEZGREŠNOG ZAČEĆA BDM VALPOVO. ŽUPNI OGLASI. 20.prosinca 2026.. 4. nedjelja došašća – B –. Nedjeljne mise su u 8:00, 9:30 i 18:30.. Župni ured je otvoren od ponedjeljka do petka od 9:00 do 11:00 i od 17:00 do 18:00.. OTVORENA CRKVA je od 9:00 do 12:00 s dežurstvom i sat vremena prije mise.. Marijina legija ima sastanak svakog utorka u 17:00.. Laička muška m olitvena zajednica “Vojska Kristova” ima susrete svakog četvrtka u 19:30 u pastoralnom centru, a 4. četvrtka u mjesecu sudjeluje na župnom klanjanju.. Dječji župni zbor Mirjam, 1. do 8. razred, ima pjevanje petkom u 12:30.. Ministranti OŠ, 1. do 8. razred, imaju sastanak petkom u 12:30.. Župna kateheza nastavlja se u drugom polugodištu, u siječnju 2027.. Mise zornice u župnoj crkvi u Valpovu su radnim danom, do 24. prosinca u 6:30. Ispovijed je pola sata prije zornice. Večernje mise radnim danom nema.. Božićna ispovijed za mlade i sve koji se nisu još ispovijedali u Valpovu je u ponedjeljak od 19:00 do 20:00.. Božićna ispovijed za mlade u Belišću je u utorak od 20:00 do 21:00.. Jedna obitelj u župi s teško bolesnim djetetom treba našu pomoć. Svoj dar pomoći može se predati danas poslije mise.. Župni ured nije otvoren na Badnjak i na Božić.. Ispovijed prije Božića je do srijede.. BADNJAK je u četvrtak, 24. prosinca 2026.. U Valpovu: misa zornica u 6:30 i blagoslov jabuka poslije mise.. U Valpovu: mala polnoćka u 19:00, polnoćka u 24:00. Božićna misa: Šag u 21:00, Nard u 22:00,. Vinogradci u 22:00, Bocanjevci u 23:00. BOŽIĆ je u petak, 25. prosinca 2026.. U Valpovu mise: polnoćka u 0:00, 8:00, 9:30 i 18:30. Nard u 9:30, Šag u 10:30,. Vinogradci u 9:30, Bocanjevci u 10:30.. Stjepan je u subotu, 26. prosinca 2026.. Mise u Valpovu: 9:30 i 18:30. Filijale: Šag u 10:30, Nard u 9:30, Gorica u 9:30.. SVETA OBITELJ i sveti Ivan, ap. i ev. je u nedjelju, 27. prosinca 2026.. Mise u Valpovu: u 8:00, 9:30, 18:30. Filijale: Šag u 9:30, Nard u 10:30, Vinogradci u 9:30, Bocanjevci u 10:30.. Božićni koncert u župnoj crkvi u Valpovu bit će u nedjelju, 27. prosinca u 19:30. Nastupaju HPD Matija Petar Katančić Valpovo, CPD Mir Belišće i HPD Davor Slavonski Brod ( i Luka Ćosić ).. Žive Božićne jaslice bit će prikazane u drugi ponedjeljak, 28. prosinca 2026. u 17:00 pred župnom crkvom.. Listić s rasporedom misa za Božić možete"
+    },
+    {
       "naslov": "Lampionada u Valpovu",
       "objavljeno": "2026-12-18",
       "vrijedi_do": "2026-12-21",
@@ -464,32 +470,11 @@ export const scrapedContent = {
       "tekst": "VALPOVO I ove godine u sklopu Adventa u Valpovu očekuje nas tradicionalno uprizorenje živih božićnih jaslica na Trgu kralja Tomislava.. Brojne valpovačke udruge, ustanove, učenici i volonteri zajednički će uprizoriti priču o Isusovu rođenju te nas podsjetiti na istinske vrijednosti Božića.. SUDIONICI ŽIVIH BOŽIĆNIH JASLICA: Udruga osoba s invaliditetom „MI“ Valpovo, Župa Bezgrešnog začeća BDM Valpovo – Zajednica Vjera i svjetlo „Dva srca“ Valpovo, Učenici Srednje škole Valpovo, Zbor Srednje škole Valpovo, OŠ Matije Petra Katančića Valpovo, Odred izviđača „Darko Tivanovac“ Valpovo, DVD Valpovo i Gradsko društvo Crvenog križa Valpovo.. Nakon uprizorenja živih jaslica očekuje nas druženje uz slatki stol s kolačićima i pjesmu. Pozivamo vas da nam se pridružite i zajedno s nama uživate u ovom tradicionalnom božićnom događanju koje njeguje zajedništvo, vjeru i blagdanske običaje našega grada.. PONEDJELJAK, 28.12.2026. Početak u 17:00 sati. Doživite valpovačku zimsku čaroliju!."
     },
     {
-      "naslov": "„Šokačka baština“ u Osijeku u sklopu međunarodnog projekta",
-      "objavljeno": "2026-12-16",
-      "vrijedi_do": "2026-12-19",
-      "link": "https://valpovstina.info/2026/12/16/sokacka-bastina-u-osijeku-u-sklopu-medunarodnog-projekta/",
-      "tekst": "OSIJEK U okviru projekta CHP TWO (HUHR/2401/5.2/095), koji se provodi kroz Interreg VI-A Program Mađarska – Hrvatska, održat će se kulturna priredba „Šokačka baština“.. Priredbu u subotu, 19. prosinca 2026. godine, u Koncertnoj dvorani Franjo Krežma u Osijeku organizira Hrvatsko kulturno-umjetničko društvo „Osijek 1862.“, uz sudjelovanje projektnih partnera – Plesne skupine Čitaonice mohačkih Šokaca, KUD-a Tanac iz Pečuha i HKUD-a „Valpovo 1905.“.. Projekt CHP TWO okuplja četiri kulturno-umjetnička društva iz Hrvatske i Mađarske s ciljem očuvanja, promicanja i popularizacije šokačke kulturne baštine u prekograničnom području kroz zajedničke kulturne aktivnosti i razmjenu tradicijske baštine.. Program priredbe započinje u 19:00 sati, a kroz nastupe projektnih partnera predstavit će se bogatstvo tradicijske kulture, folklora, pjesme i plesa šokačkog kraja.. Događanje je prilika za predstavljanje zajedničke kulturne baštine i jačanje suradnje između kulturno-umjetničkih društava iz Hrvatske i Mađarske.. O ovoj smo temi pisali:. https://valpovstina.info/2026/09/05/sokacka-bastina-u-valpovu/. https://valpovstina.info/2026/06/01/22744-sokacka-bastina-u-mohacu/. https://valpovstina.info/2026/09/08/ocuvana-tradicija-u-dvorcu-prandau-normann-oko-250-posjetitelja-na-medunarodnoj-manifestaciji-sokacka-bastina/. Priredba je sufinancirana sredstvima Europske unije kroz Interreg VI-A Program Mađarska – Hrvatska. Za sadržaj ovog događaja isključivu odgovornost snosi HKUD „Osijek 1862.“ te se ni pod kojim okolnostima ne može smatrati da odražava stajalište Europske unije."
-    },
-    {
       "naslov": "GLASAJTE ZA ADVENT U VALPOVU: Biramo najljepši advent u hrvatskoj!",
       "objavljeno": "2026-12-16",
       "vrijedi_do": "2026-12-22",
       "link": "https://valpovstina.info/2026/12/16/glasajte-za-advent-u-valpovu-biramo-najljepsi-advent-u-hrvatskoj/",
       "tekst": "VALPOVO Advent u Valpovu 2026. sudjeluje u 6. izboru najljepšeg Adventa u Hrvatskoj, koji organizira portal gradonačelnik.hr pod pokroviteljstvom Ministarstva turizma i sporta.. Pozivamo sve Valpovčane, prijatelje našega grada i posjetitelje ovogodišnjeg Adventa da nas podrže svojim glasom!. GLASOVANJE TRAJE:. Od 16. prosinca u 10:00 sati do 22. prosinca u 12:00 sati.. GLASAJTE ZA ADVENT U VALPOVU NA POVEZNICI:. https://shorturl.at/WOATB. VAŽNO: U obzir se uzimaju isključivo glasovi zabilježeni na službenoj platformi za glasovanje. Lajkovi, komentari i dijeljenja na društvenim mrežama ne broje se kao glasovi.. Podijelite ovu objavu, pozovite svoje prijatelje, obitelj i poznanike da glasaju te zajedno pokažimo ljepotu valpovačke zimske čarolije!. PODRŽIMO NAŠ ADVENT, PODRŽIMO NAŠE VALPOVO!. Srce je uvijek u Valpovu!. Doživite valpovačku zimsku čaroliju!."
-    },
-    {
-      "naslov": "Božićni sajam pun iznenađenja vas očekuje",
-      "objavljeno": "2026-12-16",
-      "vrijedi_do": "2026-12-19",
-      "link": "https://valpovstina.info/2026/12/16/bozicni-sajam-pun-iznenadenja-vas-ocekuje/",
-      "tekst": "VALPOVO U sklopu manifestacije „Advent u Valpovu 2026.“ Valpovački poduzetnički centar u suradnji sa Gradom Valpovom i Turističkom zajednicom organizira Božićni sajam.. Božićni sajam će se održati u subotu, 19. prosinca 2026. godine u Agroparku s početkom u 8:00 s kavom za umirovljenike.. Od 10:00 početak sajma uz nastup tamburaškog sastava Čuvari noći i predstavljanje sudionika sajma, a u 12:00 dolazak Moto mrazova i podjelu poklona najmlađim sugrađanima!."
-    },
-    {
-      "naslov": "I valpovački izviđači donijeli Betlehemsko svjetlo mira",
-      "objavljeno": "2026-12-14",
-      "vrijedi_do": "2026-12-19",
-      "link": "https://valpovstina.info/2026/12/14/i-valpovacki-izvidaci-donijeli-betlehemsko-svjetlo-mira/",
-      "tekst": "VALPOVO Nastavljajući dugu tradiciju donošenja Betlehemskog svjetla u Valpovštinu, članovi odreda izviđača „Darko Tivanovac“ proteklog su vikenda boravili u Beču, Zagrebu i Đakovu.. Savez izviđača Hrvatske ove godine 34. put organizira donošenju Betlehemskog svjetla mira u Hrvatsku. Svjetlo upaljeno u špilji Isusova rođenja u Betlehemu izviđači su ponijeli u svoje gradove i općine te će ga podijeliti sa sugrađanima, župama, ustanovama, a ovogodišnji moto glasi „Postanite djeca svjetlosti“.. Valpovački izviđači-istraživači: Frederik Gebaj , Ema Mihaljević , Noel Birović, Viktor Perak i Dorijan Lovrečić u petak su vlakom krenuli put Zagreba kako bi sa izviđačima iz drugih hrvatskih gradova u subotnje rano jutro otputovali u Beč. Na svečanost u katedralu sv. Stjepana u Beču pristiglo je preko 1500 skauta iz mnogih Europskih zemalja, a naša Ema Mihaljević imala je čast čitati poruku Hrvatskih izviđača.. U nedjelju 13.12. u ranim jutarnjim satima, oko 40 izviđača i roditelja krenulo je autobusom iz Valpova prema Zagrebu, kako bi sudjelovali na svečanosti donošenja Betlehemskog svjetla mira u Zagrebačku katedralu. Nakon svete mise i podjele Svjetla, uslijedila je šetnja zagrebačkim Adventom i uživanje u blagdanskom ozračju našega glavnog grada.. Istoga dana na svetoj misi u Đakovačkoj katedrali izviđači Osječko-baranjske županije donijeli su Betlehemsko svjetlo u slavonsku prvostolnicu, a naše izviđače predstavljale su pčelice Hana i Lana, te Marina i Dario. Nakon misnog slavlja, predstavnike izviđačkih udruga primio je i nadbiskup đakovačko-osječki mons. Đuro Hranić i zadržao se s njima u dužem srdačnom razgovoru. Pritom je posebno naglasio svoju zahvalnost izviđačima što donose Svjetlo u Hrvatsku i raznose ga po našim biskupijama i župama.. Kući smo se vratili bogatiji za prekrasno iskustvo, lijepe uspomene i poruku koju Betlehemsko svjetlo nosi – poruku mira, ljubavi, prijateljstva i zajedništva među ljudima, poruku koju ćemo uz darivanje Betlehemskog svjetla prenijeti i našoj Valpovštini…. Betlehemsko svjetlo naši će izviđači darivati u:. utorak 12. u 10 sati u Gradskoj upravi Gradonačelniku Valpova. utorak 15.12. u 17.30 sati u Centru kulture na Božićnoj akademiji dječjih vrtića „Maza“ i „Moj Bambi“ Valpovo. petak 18.12. u 19 sati na Božićnoj priredbi osnovne škole Valpovo. subota 12. u 17 sati na Trgu Ante Starčevića u Belišću na svečanosti paljenja četvrte adventske svijeće ljubavi. subota 19.12. u 17.30 ispred crkve Bezgrešnog začeća Blažen"
     },
     {
       "naslov": "BOŽIĆNO VASHARENJE: Humanitarni koncert za djecu udruge Breza",
@@ -520,25 +505,11 @@ export const scrapedContent = {
       "tekst": "Učenici Osnovne škole Matije Petra Katančića Valpovo uključili su se u aktivnosti međunarodnog projekta STEAMbrace, vrijednog gotovo 2,9 milijuna eura, koji donosi inovativne pristupe obrazovanju generacija budućnosti.. Kako umjetnu inteligenciju pretvoriti u saveznika u učenju? Kako povezati znanost, tehnologiju i umjetnost te običnu učionicu pretvoriti u prostor kreativnosti, istraživanja i inovacija? Odgovore na ova pitanja učenici valpovačke osnovne škole otkrivali su sudjelovanjem u aktivnostima međunarodnog europskog projekta STEAMbrace- međunarodni projekt financiran sredstvima Europske unije u okviru programa Obzor Europa (Horizon Europe), koji se provodi od 1. siječnja 2024. do 31. prosinca 2026. godine. Projekt okuplja deset partnerskih organizacija iz pet europskih zemalja – Španjolske, Portugala, Švedske, Rumunjske i Hrvatske, među kojima je i Ekonomski fakultet Sveučilišta u Zagrebu. Temeljna je ideja projekta povezivanje znanosti, tehnologije, inženjerstva, umjetnosti i matematike, odnosno STEAM područja, s ciljem razvoja suvremenog, kreativnog, održivog i uključivog obrazovanja. Poseban naglasak stavljen je na smanjivanje rodne neravnoteže u STEM područjima, poticanje interesa djevojčica i djevojaka za znanstvena i tehnološka zanimanja te stvaranje jednakih obrazovnih mogućnosti. Projekt pridonosi i razvoju europske mreže STEAM obrazovanja – STEAM Alliance for Europe, koja povezuje obrazovne, znanstvene i druge relevantne institucije u stvaranju inovativnih obrazovnih pristupa. Uključivanje valpovačke osnovne škole u aktivnosti ove međunarodne inicijative predstavlja vrijedan iskorak u povezivanju lokalne obrazovne zajednice s europskim obrazovnim prostorom. Učiteljice Valentina Škorvaga i Božana Mijatov, uz potporu ravnateljice Sanje Birović , zajednički su provele edukativnu radionicu „Shematizirano”, pripremljenu u okviru projekta, približavajući učenicima mogućnosti interdisciplinarnog učenja, kreativnog izražavanja i primjene suvremenih tehnologija.. Radionica „Shematizirano” bila je usmjerena na primjenu umjetne inteligencije i suvremenih digitalnih alata u organizaciji, sistematizaciji i vizualizaciji znanja, uz poseban naglasak na razvoj viših kognitivnih sposobnosti darovitih učenika. Učenici su istraživali mogućnosti umjetne inteligencije, oblikovali precizne upite, analizirali dobivene informacije te ih pretvarali u pregledne digitalne umne mape. Naglasak nije bio samo na korištenju tehnologije, nego i na razumijevanju njezini"
     },
     {
-      "naslov": "Obavijest o privremenom zatvaranju ceste",
-      "objavljeno": "2026-12-03",
-      "vrijedi_do": "2026-12-19",
-      "link": "https://valpovstina.info/2026/12/03/obavijest-o-privremenom-zatvaranju-ceste-4/",
-      "tekst": "VALPOVO Grad Valpovo obavještava o privremenom zatvaranju dijela ceste u Valpovu.. U subotu, 19. prosinca 2026. godine, u vremenu od 10:00 do 14:00 sati, privremeno će biti zatvoren dio ceste kod tržnice AGROPARK u ulici Vijenac Hrvatske Republike, i to u dionici od Osječke ulice do križanja cesta u Vijencu Hrvatske Republike kod kućnog broja 7.."
-    },
-    {
       "naslov": "Mobilna ambulanta na području Grada Valpova – prosinac 2026.",
       "objavljeno": "2026-11-27",
       "vrijedi_do": "2026-12-29",
       "link": "https://valpovstina.info/2026/11/27/mobilna-ambulanta-na-podrucju-grada-valpova-prosinac-2026/",
       "tekst": "VALPOVŠTINA Mobilna ambulanta Doma zdravlja Osječko-baranjske županije tijekom prosinca dolazit će u naselja na području Grada Valpova sukladno iskazanom interesu Grada i rasporedu.. U nastavku donosimo raspored i lokacije dolazaka mobilne ambulante Doma zdravlja Osječko-baranjske županije za prosinac 2026.. 📍 Lokacija u svim navedenim naseljima: društveni dom. 📅 Utorak, 1. prosinca • Harkanovci – 8:00–9:00 • Zelčin – 9:15–11:00 • Marjančaci – 11:45–14:00. 📅 Utorak, 8. prosinca • Nard – 8:00–10:00 • Šag – 12:00–14:00. 📅 Utorak, 15. prosinca • Harkanovci – 8:00–9:00 • Zelčin – 9:15–10:00 • Ivanovci – 10:45–12:15. 📅 Utorak, 22. prosinca • Nard – 8:00–10:00 • Ladimirevci – 12:45–14:00. 📅 Utorak, 29. prosinca • Harkanovci – 8:00–9:00 • Zelčin – 9:15–11:00 • Marjančaci – 11:15–14:00."
-    },
-    {
-      "naslov": "PRIJAVE ZA BOŽIĆNI SAJAM",
-      "objavljeno": "2026-11-26",
-      "vrijedi_do": "2026-12-19",
-      "link": "https://valpovstina.info/2026/11/26/prijave-za-bozicni-sajam/",
-      "tekst": "VALPOVO U sklopu manifestacije „Advent u Valpovu 2026.“ Valpovački poduzetnički centar u suradnji s Gradom Valpovom i Turističkom zajednicom organizira Božićni sajam koji će se održati u subotu, 19. prosinca u Agroparku.. Svi zainteresirani se mogu prijaviti ma broj telefona 099 162 4947 ili na mail adresu martina.skelac@vpc.hr. Zakup štandova provodit će se sukladno Odluci o određivanju cijena Agroparka.."
     },
     {
       "naslov": "Obavijest o privremenom zatvaranju ceste",
