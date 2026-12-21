@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-20 11:50 UTC
+// Zadnje skrapanje: 2026-12-21 14:41 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,7 +9,7 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-20T11:50:57.699Z",
+    "zadnje_azuriranje": "2026-12-21T14:41:09.258Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
@@ -18,6 +18,30 @@ export const scrapedContent = {
     "broj_dogadanja": 7
   },
   "novosti_tz": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – NASTAVLJENO BLJEŠTAVILO ZIMSKE ČAROLIJE U VALPOVU",
+      "datum": "pro 20, 2026",
+      "datum_iso": "2026-12-20",
+      "kratki_opis": "Kratkim prigodnim programom pred župnom crkvom sinoć je upaljena i četvrta adventska svijeća – svijeća ljubavi, čime je nastavljen program Adventa u Valpovu. Dječji ...",
+      "link": "https://tz.valpovo.hr/2026/12/20/advent-u-valpovu-2026-nastavljeno-bljestavilo-zimske-carolije-u-valpovu/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-cetvrta-svijeca-blackout-band-22.jpg"
+    },
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – MOTO MRAZOVI POHODILI I DAROVIMA RAZVESELILI MALE VALPOVČANE",
+      "datum": "pro 20, 2026",
+      "datum_iso": "2026-12-20",
+      "kratki_opis": "Stotine razdraganih i nestrpljivih mališana iščekivalo je i dočekalo Moto Mrazove danas na platou ispred Agroparka u Valpovu. Motoriziranom je spektaklu pogodovalo toplo i ...",
+      "link": "https://tz.valpovo.hr/2026/12/20/advent-u-valpovu-2026-moto-mrazovi-pohodili-i-darovima-razveselili-male-valpovcane/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-moto-mrazovi-49.jpg"
+    },
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – BOŽIĆNI SAJAM U AGROPARKU: BOGATA I RAZNOVRSNA PONUDA LOKALNIH IZLAGAČA",
+      "datum": "pro 20, 2026",
+      "datum_iso": "2026-12-20",
+      "kratki_opis": "Današnji je bogat i raznolik program Adventa u Valpovu započeo druženjem umirovljenika u Agroparku, pod pokroviteljstvom organizatora – Valpovačkog poduzetničkog centra. Ondje su ih ...",
+      "link": "https://tz.valpovo.hr/2026/12/20/advent-u-valpovu-2026-bozicni-sajam-u-agroparku-bogata-i-raznovrsna-ponuda-lokalnih-izlagaca/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-bozicni-sajam-agropark-24.jpg"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – SJAJAN POČETAK VALPOVAČKE GLAZBENE AVANTURE",
       "datum": "pro 19, 2026",
@@ -73,33 +97,27 @@ export const scrapedContent = {
       "kratki_opis": "I ove godine u sklopu Adventa u Valpovu očekuje nas tradicionalno uprizorenje živih božićnih jaslica na Trgu kralja Tomislava. Brojne valpovačke udruge, ustanove, učenici ...",
       "link": "https://tz.valpovo.hr/2026/12/16/advent-u-valpovu-2026-zive-bozicne-jaslice/",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/961468914_1906961477324633_6078210231108034572_n-advent-u-valpovu-2026-zive-bozicne-jaslice-plakat.jpg"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – VESELO I RAZIGRANO NA BOŽIĆNOJ AKADEMIJI VRTIĆARACA",
-      "datum": "pro 16, 2026",
-      "datum_iso": "2026-12-16",
-      "kratki_opis": "Do posljednjeg mjesta roditelji, djedovi i bake i brojna ostala rodbina ispunili su veliku dvoranu Centra kulture „Matija Petar Katančić“ kako bi pozdravili najmlađe ...",
-      "link": "https://tz.valpovo.hr/2026/12/16/advent-u-valpovu-2026-veselo-i-razigrano-na-bozicnoj-akademiji-vrticaraca/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-bozicna-akademija-vrticaraca-01.jpg"
-    },
-    {
-      "naslov": "* BOŽIĆNO-NOVOGODIŠNJI KONCERT * OPERNOG ORKESTRA HNK-a OSIJEK",
-      "datum": "pro 15, 2026",
-      "datum_iso": "2026-12-15",
-      "kratki_opis": "U sklopu manifestacije „Advent u Valpovu 2026.“ Ustanova za kulturne djelatnosti „Ante Evetović Miroljub“ Valpovo Vam s ponosom donosi: * BOŽIĆNO-NOVOGODIŠNJI KONCERT * OPERNOG ...",
-      "link": "https://tz.valpovo.hr/2026/12/15/bozicno-novogodisnji-koncert-opernog-orkestra-hnk-a-osijek-4/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/novogodisnji-koncert-novogodisnji-koncert-hnk-osijek-2026-plakat.jpg"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – RADOST MUZICIRANJA NAJMLAĐIH",
-      "datum": "pro 14, 2026",
-      "datum_iso": "2026-12-14",
-      "kratki_opis": "Glazbeni program Adventa u Valpovu sinoć je obogaćen još jednim nastupom lokalnih snaga – talentiranih najmlađih glazbenika. Pred brojnom publikom u adventskom seocetu na ...",
-      "link": "https://tz.valpovo.hr/2026/12/14/advent-u-valpovu-2026-radost-muziciranja-najmladih/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-radost-muziciranja-najmladih-01.jpg"
     }
   ],
   "novosti_grad": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – NASTAVLJENO BLJEŠTAVILO ZIMSKE ČAROLIJE U VALPOVU",
+      "datum": "20. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/20/advent-u-valpovu-2026-nastavljeno-bljestavilo-zimske-carolije-u-valpovu/"
+    },
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – MOTO MRAZOVI POHODILI I DAROVIMA RAZVESELILI MALE VALPOVČANE",
+      "datum": "20. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/20/advent-u-valpovu-2026-moto-mrazovi-pohodili-i-darovima-razveselili-male-valpovcane/"
+    },
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – BOŽIĆNI SAJAM U AGROPARKU: BOGATA I RAZNOVRSNA PONUDA LOKALNIH IZLAGAČA",
+      "datum": "20. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/20/advent-u-valpovu-2026-bozicni-sajam-u-agroparku-bogata-i-raznovrsna-ponuda-lokalnih-izlagaca/"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – SJAJAN POČETAK VALPOVAČKE GLAZBENE AVANTURE",
       "datum": "19. 12. 2026.",
@@ -123,30 +141,6 @@ export const scrapedContent = {
       "datum": "17. 12. 2026.",
       "kratki_opis": "",
       "link": "https://valpovo.hr/2026/12/17/advent-u-valpovu-2026-djecji-advent/"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – ODRŽAN TRADICIONALNI BOŽIĆNI KONCERT GLAZBENE ŠKOLE",
-      "datum": "17. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/17/advent-u-valpovu-2026-odrzan-tradicionalni-bozicni-koncert-glazbene-skole/"
-    },
-    {
-      "naslov": "GLASAJTE ZA ADVENT U VALPOVU – BIRAMO NAJLJEPŠI ADVENT U HRVATSKOJ!",
-      "datum": "16. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/16/glasajte-za-advent-u-valpovu-biramo-najljepsi-advent-u-hrvatskoj/"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – VESELO I RAZIGRANO NA BOŽIĆNOJ AKADEMIJI VRTIĆARACA",
-      "datum": "16. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/16/advent-u-valpovu-2026-veselo-i-razigrano-na-bozicnoj-akademiji-vrticaraca/"
-    },
-    {
-      "naslov": "Božićni sajam u Agroparku",
-      "datum": "16. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/16/bozicni-sajam-u-agroparku/"
     }
   ],
   "manifestacije_aktualne": [
@@ -244,17 +238,6 @@ export const scrapedContent = {
   ],
   "dogadanja": [
     {
-      "naziv": "ODGODA KAZALIŠNE PREDSTAVE „USPJEŠNA.HR“",
-      "datum_od": "2026-11-30",
-      "datum_do": "2026-11-30",
-      "datum_tekst": "30. studenoga 2026",
-      "vrijeme": "",
-      "opis": "Obavještavamo javnost da se zbog bolesti glumice ODGAĐA kazališna predstava „USPJEŠNA.HR“ Kazališta Moruzgva, koja se u sklopu manifestacije „Advent u Valpovu 2026.“ trebala održati danas, 30. studenoga 2026. godine, u 19:30 sati u Centru kulture „Matija Petar",
-      "link": "https://tz.valpovo.hr/2026/11/30/odgoda-kazalisne-predstave-uspjesna-hr/",
-      "izvor": "tz.valpovo.hr",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/11/928771551_2209199579705357_6187551286881289055_n-advent-u-valpovu-2026-predstava-uspjesna-hr-odgodjeno.jpg"
-    },
-    {
       "naziv": "OTVORENJE IZLOŽBE „VALPOVAČKI ŠAHOVSKI POTEZI“ U MUZEJU VALPOVŠTINE",
       "datum_od": "2026-12-12",
       "datum_do": "2026-12-12",
@@ -297,6 +280,17 @@ export const scrapedContent = {
       "link": "https://tz.valpovo.hr/2026/12/19/advent-u-valpovu-2026-sjajan-pocetak-valpovacke-glazbene-avanture/",
       "izvor": "tz.valpovo.hr",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-i-wonder-showband-37.jpg"
+    },
+    {
+      "naziv": "ADVENT U VALPOVU 2026. – NASTAVLJENO BLJEŠTAVILO ZIMSKE ČAROLIJE U VALPOVU",
+      "datum_od": "2026-12-20",
+      "datum_do": "2026-12-20",
+      "datum_tekst": "20.12.2026",
+      "vrijeme": "",
+      "opis": "Kratkim prigodnim programom pred župnom crkvom sinoć je upaljena i četvrta adventska svijeća – svijeća ljubavi, čime je nastavljen program Adventa u Valpovu. Dječji župni zbor otpjevao je prigodni glazbeni repertoar, a vlč. Stjepan Kuharić, đakon, uz pomoć vlč",
+      "link": "https://tz.valpovo.hr/2026/12/20/advent-u-valpovu-2026-nastavljeno-bljestavilo-zimske-carolije-u-valpovu/",
+      "izvor": "tz.valpovo.hr",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-cetvrta-svijeca-blackout-band-22.jpg"
     },
     {
       "naziv": "* BOŽIĆNO-NOVOGODIŠNJI KONCERT * OPERNOG ORKESTRA HNK-a OSIJEK",
@@ -447,20 +441,6 @@ export const scrapedContent = {
       "vrijedi_do": "2026-12-21",
       "link": "https://valpovstina.info/2026/12/18/lampionada-u-valpovu/",
       "tekst": "VALPOVO U sklopu programa Advent u Valpovu, Zajednica tehničke kulture Valpovo-Belišće organizira LAMPIONADU povodom nadolazećih blagdana.. Dođite u ponedjeljak 21. prosinca 2026. u 18 sati, pustite svoj lampion i uživajte u blagdanskom spektaklu na nebu ispred dvorca u Valpovu.. I ove godine organizator je pripremio sve za vaše neposredno sudjelovanje u zanimljivom događaju!."
-    },
-    {
-      "naslov": "S NAMA U KINO BESPLATNO: Raspored filmskih predstava",
-      "objavljeno": "2026-12-17",
-      "vrijedi_do": "2026-12-20",
-      "link": "https://valpovstina.info/2026/12/17/41763/",
-      "tekst": "VALPOVO Kino korner Centra za kulturu Matija Petar Katančić u Valpovu, našim vjernim čitateljima i ove će kino sezone poklanjati po tri besplatne ulaznice za kino predstavu.. Da biste postali dobitnikom besplatne ulaznice, potrebno je popuniti prijavu i imati malo sreće, jer imena dobitnika se izvlače programom Random.org.. RASPORED PRIKAZIVANJA FILMOVA ZA VIKEND 18.-20. PROSINCA. U PETAK I NEDJELJU KINO NE RADI!. Subota u 16:00 sati. „Asterix: Kraljevstvo Nubije“. Žanr: Animirani, SINKRONIZIRANO!. U kinima od: 10.12.2026.. Trajanje: 86 minuta. Uloge : David Vurdelja, Krunoslav Klabučar, Neon Kovač, Ranko Zidarić, Mario Petreković, Magdalena Zatko, Igor Mirković, Jadranka Đokić, Lucija Šerbedžija, Pero Juričić…. Sadržaj: Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu!. Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli protuotrov i spasili svoje selo, Asterix i Obelix kreću na urnebesno putovanje u daleko Kraljevstvo Nubije. Pred njima je pustolovina ispunjena opasnostima, neočekivanim susretima i prepoznatljivim galskim humorom za cijelu obitelj.. Subota u 18:00 sati. Osvetnici: Uspon doktora Dooma. Žanr: Fantazija, Akcija, Avantura. U kinima od: 17.12.2026.. Trajanje: 151 min. Uloge: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby. Sadržaj: Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma!. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada nisu iskusili. Ovaj epski film postavit će temelje budućnosti Marvelova filmskog svemira.. Film sadrži nekoliko sekvenci s treperavim svjetlosnim efektima koji mogu utjecati na osobe sklone fotosenzitivnoj epilepsiji ili osobe s drugim oblicima fotosenzitivnosti.. Važna obavijest prijaviteljima:. Uvažavamo samo jednu prijavu po prijavitelju. Dakle, nije potrebno višekratno prijavljivanje, dapače, sve prijavitelje koji se budu prijavljivali više puta, diskvalificirat ćemo.. Prijava za besplatne ulaznice: klik. Dobitnici besplatnih ulaznica su:. Lidija Modrić. Dorijan Brkić. Matea Kovačević. Sve prijave: Marko Antolović Dorijan Brkić Lidija Modrić Domagoj Modrić Nikolina Kovacevic Maja Gardilo Anita Gardilo Matea Kovačević An"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026.: Koncert filmske glazbe",
-      "objavljeno": "2026-12-16",
-      "vrijedi_do": "2026-12-20",
-      "link": "https://valpovstina.info/2026/12/16/advent-u-valpovu-2026-koncert-filmske-glazbe/",
-      "tekst": "VALPOVO Valpovački tamburaški orkestar priprema nam posebnu glazbenu večer u sklopu ovogodišnjeg Adventa u Valpovu!. Poznate melodije iz svijeta filmske glazbe u tamburaškoj izvedbi očekuju nas ove nedjelje u Centru kulture „Matija Petar Katančić“ Valpovo.. NEDJELJA, 20.12.2026. 20:00 sati. Centar kulture „Matija Petar Katančić“ Valpovo. Pozivamo vas da svojim dolaskom podržite naše glazbenike i uživate u večeri filmske glazbe!. Doživite valpovačku zimsku čaroliju!. https://valpovstina.info/wp-content/uploads/2026/12/VID-20261216-WA0006.mp4"
     },
     {
       "naslov": "ADVENT U VALPOVU 2026. –Spektakl na otvorenom- žive božićne jaslice",
