@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-21 14:41 UTC
+// Zadnje skrapanje: 2026-12-22 13:44 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,15 +9,31 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-21T14:41:09.258Z",
+    "zadnje_azuriranje": "2026-12-22T13:44:24.953Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
       "https://zupavalpo.wixsite.com/zupa-valpovo"
     ],
-    "broj_dogadanja": 7
+    "broj_dogadanja": 6
   },
   "novosti_tz": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – FILMSKA GLAZBA U IZVEDBI VALPOVAČKOG TAMBURAŠKOG ORKESTRA ODUŠEVILA VALPOVČANE",
+      "datum": "pro 22, 2026",
+      "datum_iso": "2026-12-22",
+      "kratki_opis": "S nestrpljenjem se iščekivao novi koncert Valpovačkog tamburaškog orkestra. Stoga ne čudi što je velika dvorana Centra kulture „Matija Petar Katančić“ bila ispunjena do ...",
+      "link": "https://tz.valpovo.hr/2026/12/22/advent-u-valpovu-2026-filmska-glazba-u-izvedbi-valpovackog-tamburaskog-orkestra-odusevila-valpovcane/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-filmska-glazba-valpovacki-tamburaski-orkestar-57.jpg"
+    },
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – BOŽIĆNI KONCERT GLAZBENOG RAZVOJNOG CENTRA MAI VALPOVO",
+      "datum": "pro 22, 2026",
+      "datum_iso": "2026-12-22",
+      "kratki_opis": "Radost, druženje, glazba i blagdanska čarolija u srcu Valpova nastavljeni su jučer u popodnevnim satima na božićnom koncertu Glazbenog razvojnog centra MAI Valpovo. Okosnica ...",
+      "link": "https://tz.valpovo.hr/2026/12/22/advent-u-valpovu-2026-bozicni-koncert-glazbenog-razvojnog-centra-mai-valpovo/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-bozicni-koncert-mai-valpovo-71.jpg"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – NASTAVLJENO BLJEŠTAVILO ZIMSKE ČAROLIJE U VALPOVU",
       "datum": "pro 20, 2026",
@@ -81,25 +97,21 @@ export const scrapedContent = {
       "kratki_opis": "Sinoć je u Centru kulture „Matija Petar Katančić“ Valpovo održan tradicionalni božićni koncert Osnovne glazbene škole Matije Petra Katančića Valpovo. Kroz 34 glazbene točke ...",
       "link": "https://tz.valpovo.hr/2026/12/17/advent-u-valpovu-2026-odrzan-tradicionalni-bozicni-koncert-glazbene-skole/",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-bozicni-koncert-glazbene-skole-61.jpg"
-    },
-    {
-      "naslov": "GLASAJTE ZA ADVENT U VALPOVU – BIRAMO NAJLJEPŠI ADVENT U HRVATSKOJ!",
-      "datum": "pro 16, 2026",
-      "datum_iso": "2026-12-16",
-      "kratki_opis": "Advent u Valpovu 2026. sudjeluje u 6. izboru najljepšeg Adventa u Hrvatskoj, koji organizira portal gradonačelnik.hr pod pokroviteljstvom Ministarstva turizma i sporta. Pozivamo sve ...",
-      "link": "https://tz.valpovo.hr/2026/12/16/glasajte-za-advent-u-valpovu-biramo-najljepsi-advent-u-hrvatskoj/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/961468478_1167696059583952_4592468619893389393_n-advent-u-valpovu-2026-najljepsi-advent-kolaz.jpg"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – ŽIVE BOŽIĆNE JASLICE",
-      "datum": "pro 16, 2026",
-      "datum_iso": "2026-12-16",
-      "kratki_opis": "I ove godine u sklopu Adventa u Valpovu očekuje nas tradicionalno uprizorenje živih božićnih jaslica na Trgu kralja Tomislava. Brojne valpovačke udruge, ustanove, učenici ...",
-      "link": "https://tz.valpovo.hr/2026/12/16/advent-u-valpovu-2026-zive-bozicne-jaslice/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/961468914_1906961477324633_6078210231108034572_n-advent-u-valpovu-2026-zive-bozicne-jaslice-plakat.jpg"
     }
   ],
   "novosti_grad": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – FILMSKA GLAZBA U IZVEDBI VALPOVAČKOG TAMBURAŠKOG ORKESTRA ODUŠEVILA VALPOVČANE",
+      "datum": "22. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/22/advent-u-valpovu-2026-filmska-glazba-u-izvedbi-valpovackog-tamburaskog-orkestra-odusevila-valpovcane/"
+    },
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – BOŽIĆNI KONCERT GLAZBENOG RAZVOJNOG CENTRA MAI VALPOVO",
+      "datum": "22. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/22/advent-u-valpovu-2026-bozicni-koncert-glazbenog-razvojnog-centra-mai-valpovo/"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – NASTAVLJENO BLJEŠTAVILO ZIMSKE ČAROLIJE U VALPOVU",
       "datum": "20. 12. 2026.",
@@ -123,24 +135,6 @@ export const scrapedContent = {
       "datum": "19. 12. 2026.",
       "kratki_opis": "",
       "link": "https://valpovo.hr/2026/12/19/advent-u-valpovu-2026-sjajan-pocetak-valpovacke-glazbene-avanture/"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – VEDRO, VESELO I RAZIGRANO",
-      "datum": "19. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/19/advent-u-valpovu-2026-vedro-veselo-i-razigrano/"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – DJEČJA BOŽIĆNA PREDSTAVA „KRALJICA BOŽIĆA“",
-      "datum": "19. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/19/advent-u-valpovu-2026-djecja-bozicna-predstava-kraljica-bozica/"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – DJEČJI ADVENT",
-      "datum": "17. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/17/advent-u-valpovu-2026-djecji-advent/"
     }
   ],
   "manifestacije_aktualne": [
@@ -258,17 +252,6 @@ export const scrapedContent = {
       "link": "https://tz.valpovo.hr/2026/12/16/glasajte-za-advent-u-valpovu-biramo-najljepsi-advent-u-hrvatskoj/",
       "izvor": "tz.valpovo.hr",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/961468478_1167696059583952_4592468619893389393_n-advent-u-valpovu-2026-najljepsi-advent-kolaz.jpg"
-    },
-    {
-      "naziv": "ADVENT U VALPOVU 2026. – ODRŽAN 8. MEMORIJAL STJEPANA DŽEBIĆA",
-      "datum_od": "2026-12-18",
-      "datum_do": "2026-12-18",
-      "datum_tekst": "18. prosinca",
-      "vrijeme": "",
-      "opis": "Sinoć je u Centru kulture „Matija Petar Katančić“ Valpovo, u sklopu ovogodišnjeg Adventa i obilježavanja Dana grada Valpova, održan 8. Memorijal Stjepana Džebića pod nazivom „Kapelniče, hvala ti za sve“, posvećen dugogodišnjem kapelniku Puhačkog orkestra DVD-a",
-      "link": "https://tz.valpovo.hr/2026/12/05/advent-u-valpovu-2026-odrzan-8-memorijal-stjepana-dzebica/",
-      "izvor": "tz.valpovo.hr",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-memorijal-stjepana-dzebica-01.jpg"
     },
     {
       "naziv": "ADVENT U VALPOVU 2026. – SJAJAN POČETAK VALPOVAČKE GLAZBENE AVANTURE",
@@ -429,18 +412,18 @@ export const scrapedContent = {
   ],
   "valpovstina": [
     {
+      "naslov": "ADVENT U VALPOVU 2026.: Održana tradicionalna lampionada u Valpovu",
+      "objavljeno": "2026-12-22",
+      "vrijedi_do": "2026-12-24",
+      "link": "https://valpovstina.info/2026/12/22/advent-u-valpovu-2026-odrzana-tradicionalna-lampionada-u-valpovu/",
+      "tekst": "VALPOVO Sinoć je prostor ispred valpovačkog dvorca ponovno postao središte blagdanske zimske čarolije i zajedništva.. Održana je još jedna tradicionalna lampionada koja je i ove godine okupila velik broj sugrađana i gostiju svih generacija.. Događaj je organizirala Zajednica tehničke kulture Valpovo-Belišće, čime je na poseban i simboličan način obilježila velikih 80 godina uspješnog rada Hrvatske zajednice tehničke kulture.. Večer je protekla u idealnim uvjetima za ovakvu manifestaciju na otvorenom. Vrijeme je bilo savršeno, bez daška vjetra i neuobičajeno ugodno za prosinac, što je dodatno potaknulo brojne obitelji na dolazak. Prostor ispred dvorca ispunilo je mnoštvo ljudi, a posebno je veselilo vidjeti velik broj djece i mladih koji su s nestrpljenjem iščekivali trenutak puštanja lampiona.. Uz zajedničko veselo raspoloženje, prema vedrom večernjem nebu vinulo se više od 120 svjetlećih lampiona. Prizor stotina toplih svjetala koja polako lebde iznad vizure dvorca stvorio je nezaboravnu i bajkovitu atmosferu. Svaki je lampion sa sobom ponio neku tihu želju, nadu i blagdansku poruku, pa je u zraku bilo mnogo više dobrih želja i iskrene radosti nego samih svjetiljki.. Okupljeni su s oduševljenjem pratili let lampiona, bilježeći ove trenutke fotoaparatima i uživajući u druženju. Ovakva događanja iznova potvrđuju koliko zajedništvo i jednostavne, tople geste mogu uljepšati blagdansko vrijeme. Organizatori iz ZTK Valpovo-Belišće mogu biti iznimno zadovoljni odazivom i atmosferom kojom su na najljepši mogući način zaokružili ovu veliku obljetnicu. Valpovo je još jednom pokazalo veliko srce i poslalo najljepšu blagdansku sliku u svijet.. Na uspješnoj realizaciji Zajednica Tehničke kulture Valpovo-Belišće zahvaljuje Turističkoj zajednici Grada Valpova vatrogascima DVD Valpova, a sugrađane pozivaju na sudjelovanje u nagradnoj igri.. NAGRADNA IGRA. Pozivamo sve građane koji su fotografirali lampionadu da sudjeluju u nagradnoj igri.. Svojih pet (5) fotgrafija možete poslati na mail: ztk.valpovo.belisce@gmail.com do 24. prosinca 2026.. Uz fotografije dostavite svoje ime i prezime, godinu rođenja i broj mobitela. Propozicije:. Dob fotografa nije bitna. Tehnika snimanja nije bitna. Uređaj s kojim se snima nije bitan. Stručno povjerenstvo Fotokluba Valpovo odabrati će 3 (tri) najbolje fotografije i dodijeliti tri nagrade autorima fotografija.. Učitaj još (22 slika)"
+    },
+    {
       "naslov": "Božićni koncert u župnoj crkvi u Valpovu",
       "objavljeno": "2026-12-19",
       "vrijedi_do": "2026-12-28",
       "link": "https://valpovstina.info/2026/12/19/bozicni-koncert-u-zupnoj-crkvi-u-valpovu/",
       "tekst": "VALPOVO Zvonko Mrak, župnik župe Bezgrešnog začeća Blažene Djevice Marije objavio je župne oglase i misao za 4. nedjelju došašća, 20. prosinca 2026. godine.. ŽUPA BEZGREŠNOG ZAČEĆA BDM VALPOVO. ŽUPNI OGLASI. 20.prosinca 2026.. 4. nedjelja došašća – B –. Nedjeljne mise su u 8:00, 9:30 i 18:30.. Župni ured je otvoren od ponedjeljka do petka od 9:00 do 11:00 i od 17:00 do 18:00.. OTVORENA CRKVA je od 9:00 do 12:00 s dežurstvom i sat vremena prije mise.. Marijina legija ima sastanak svakog utorka u 17:00.. Laička muška m olitvena zajednica “Vojska Kristova” ima susrete svakog četvrtka u 19:30 u pastoralnom centru, a 4. četvrtka u mjesecu sudjeluje na župnom klanjanju.. Dječji župni zbor Mirjam, 1. do 8. razred, ima pjevanje petkom u 12:30.. Ministranti OŠ, 1. do 8. razred, imaju sastanak petkom u 12:30.. Župna kateheza nastavlja se u drugom polugodištu, u siječnju 2027.. Mise zornice u župnoj crkvi u Valpovu su radnim danom, do 24. prosinca u 6:30. Ispovijed je pola sata prije zornice. Večernje mise radnim danom nema.. Božićna ispovijed za mlade i sve koji se nisu još ispovijedali u Valpovu je u ponedjeljak od 19:00 do 20:00.. Božićna ispovijed za mlade u Belišću je u utorak od 20:00 do 21:00.. Jedna obitelj u župi s teško bolesnim djetetom treba našu pomoć. Svoj dar pomoći može se predati danas poslije mise.. Župni ured nije otvoren na Badnjak i na Božić.. Ispovijed prije Božića je do srijede.. BADNJAK je u četvrtak, 24. prosinca 2026.. U Valpovu: misa zornica u 6:30 i blagoslov jabuka poslije mise.. U Valpovu: mala polnoćka u 19:00, polnoćka u 24:00. Božićna misa: Šag u 21:00, Nard u 22:00,. Vinogradci u 22:00, Bocanjevci u 23:00. BOŽIĆ je u petak, 25. prosinca 2026.. U Valpovu mise: polnoćka u 0:00, 8:00, 9:30 i 18:30. Nard u 9:30, Šag u 10:30,. Vinogradci u 9:30, Bocanjevci u 10:30.. Stjepan je u subotu, 26. prosinca 2026.. Mise u Valpovu: 9:30 i 18:30. Filijale: Šag u 10:30, Nard u 9:30, Gorica u 9:30.. SVETA OBITELJ i sveti Ivan, ap. i ev. je u nedjelju, 27. prosinca 2026.. Mise u Valpovu: u 8:00, 9:30, 18:30. Filijale: Šag u 9:30, Nard u 10:30, Vinogradci u 9:30, Bocanjevci u 10:30.. Božićni koncert u župnoj crkvi u Valpovu bit će u nedjelju, 27. prosinca u 19:30. Nastupaju HPD Matija Petar Katančić Valpovo, CPD Mir Belišće i HPD Davor Slavonski Brod ( i Luka Ćosić ).. Žive Božićne jaslice bit će prikazane u drugi ponedjeljak, 28. prosinca 2026. u 17:00 pred župnom crkvom.. Listić s rasporedom misa za Božić možete"
-    },
-    {
-      "naslov": "Lampionada u Valpovu",
-      "objavljeno": "2026-12-18",
-      "vrijedi_do": "2026-12-21",
-      "link": "https://valpovstina.info/2026/12/18/lampionada-u-valpovu/",
-      "tekst": "VALPOVO U sklopu programa Advent u Valpovu, Zajednica tehničke kulture Valpovo-Belišće organizira LAMPIONADU povodom nadolazećih blagdana.. Dođite u ponedjeljak 21. prosinca 2026. u 18 sati, pustite svoj lampion i uživajte u blagdanskom spektaklu na nebu ispred dvorca u Valpovu.. I ove godine organizator je pripremio sve za vaše neposredno sudjelovanje u zanimljivom događaju!."
     },
     {
       "naslov": "ADVENT U VALPOVU 2026. –Spektakl na otvorenom- žive božićne jaslice",
