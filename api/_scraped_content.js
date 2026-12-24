@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-22 13:44 UTC
+// Zadnje skrapanje: 2026-12-24 13:32 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,15 +9,39 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-22T13:44:24.953Z",
+    "zadnje_azuriranje": "2026-12-24T13:32:03.772Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
       "https://zupavalpo.wixsite.com/zupa-valpovo"
     ],
-    "broj_dogadanja": 6
+    "broj_dogadanja": 8
   },
   "novosti_tz": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – ODUŠEVLJENO I VIRTUOZNO",
+      "datum": "pro 24, 2026",
+      "datum_iso": "2026-12-24",
+      "kratki_opis": "Tradicionalnim božićno-novogodišnjim koncertom Opernog orkestra HNK Osijek ovogodišnji je glazbeni program Adventa u Valpovu doživio svoj vrhunac. Solisti i orkestar HNK-a pod ravnanjem maestra ...",
+      "link": "https://tz.valpovo.hr/2026/12/24/advent-u-valpovu-2026-odusevljeno-i-virtuozno/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-bozicno-novogodisnji-koncert-operni-orkestar-hnk-osijek-30.jpg"
+    },
+    {
+      "naslov": "DODIJELJENE NAGRADE ZA NAJUREĐENIJU OKUĆNICU, BALKONSKI PROSTOR I PRIGRADSKO NASELJE NA PODRUČJU GRADA VALPOVA U 2026. G",
+      "datum": "pro 22, 2026",
+      "datum_iso": "2026-12-22",
+      "kratki_opis": "Turistička zajednica Grada Valpova i ove je godine, u sklopu akcije „VOLIM HRVATSKU“, provela izbor najuređenijih prostora na području Grada Valpova i prigradskih naselja. ...",
+      "link": "https://tz.valpovo.hr/2026/12/22/dodijeljene-nagrade-za-najuredeniju-okucnicu-balkonski-prostor-i-prigradsko-naselje-na-podrucju-grada-valpova-u-2026-godini/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/najuredenija-okucnica-balkon-prigradsko-naselje-valpovo-2026-09.jpg"
+    },
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – ODRŽANA TRADICIONALNA LAMPIONADA U VALPOVU",
+      "datum": "pro 22, 2026",
+      "datum_iso": "2026-12-22",
+      "kratki_opis": "Sinoć je prostor ispred valpovačkog dvorca ponovno postao središte blagdanske zimske čarolije i zajedništva. Održana je još jedna tradicionalna lampionada koja je i ove ...",
+      "link": "https://tz.valpovo.hr/2026/12/22/advent-u-valpovu-2026-odrzana-tradicionalna-lampionada-u-valpovu/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-lampionada-10.jpg"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – FILMSKA GLAZBA U IZVEDBI VALPOVAČKOG TAMBURAŠKOG ORKESTRA ODUŠEVILA VALPOVČANE",
       "datum": "pro 22, 2026",
@@ -73,68 +97,50 @@ export const scrapedContent = {
       "kratki_opis": "Pod motom „Ljubav u srcu, dobrota na dlanu – Božić u nama“ sinoć je u Centru kulture „Matija Petar Katančić“ održana božićna priredba Osnovne ...",
       "link": "https://tz.valpovo.hr/2026/12/19/advent-u-valpovu-2026-vedro-veselo-i-razigrano/",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-bozicna-priredba-osnovne-skole-36.jpg"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – DJEČJA BOŽIĆNA PREDSTAVA „KRALJICA BOŽIĆA“",
-      "datum": "pro 19, 2026",
-      "datum_iso": "2026-12-19",
-      "kratki_opis": "Danas je u Centru kulture „Matija Petar Katančić“ Valpovo održana dječja božićna predstava „Kraljica Božića“, namijenjena djeci od 3 do 10 godina. Radnja predstave ...",
-      "link": "https://tz.valpovo.hr/2026/12/19/advent-u-valpovu-2026-djecja-bozicna-predstava-kraljica-bozica/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-djecja-bozicna-predstava-kraljica-bozica-09.jpg"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – DJEČJI ADVENT",
-      "datum": "pro 17, 2026",
-      "datum_iso": "2026-12-17",
-      "kratki_opis": "Danas je na Trgu kralja Tomislava u sklopu Adventa u Valpovu održan Dječji Advent koji je okupio oko 140 djece vrtićkog uzrasta. Djeca su ...",
-      "link": "https://tz.valpovo.hr/2026/12/17/advent-u-valpovu-2026-djecji-advent/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-djecji-advent-58.jpg"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – ODRŽAN TRADICIONALNI BOŽIĆNI KONCERT GLAZBENE ŠKOLE",
-      "datum": "pro 17, 2026",
-      "datum_iso": "2026-12-17",
-      "kratki_opis": "Sinoć je u Centru kulture „Matija Petar Katančić“ Valpovo održan tradicionalni božićni koncert Osnovne glazbene škole Matije Petra Katančića Valpovo. Kroz 34 glazbene točke ...",
-      "link": "https://tz.valpovo.hr/2026/12/17/advent-u-valpovu-2026-odrzan-tradicionalni-bozicni-koncert-glazbene-skole/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-bozicni-koncert-glazbene-skole-61.jpg"
     }
   ],
   "novosti_grad": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – ODUŠEVLJENO I VIRTUOZNO",
+      "datum": "24. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/24/advent-u-valpovu-2026-odusevljeno-i-virtuozno/"
+    },
+    {
+      "naslov": "„Valpovo – najčišći grad u Hrvatskoj“: Uvodni dio uspješno priveden kraju, nova godina donosi velike terenske akcije",
+      "datum": "24. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/24/valpovo-najcisci-grad-u-hrvatskoj-uvodni-dio-uspjesno-priveden-kraju-nova-godina-donosi-velike-terenske-akcije/"
+    },
+    {
+      "naslov": "Božićna čestitka gradonačelnika",
+      "datum": "23. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/23/bozicna-cestitka-gradonacelnika-4/"
+    },
+    {
+      "naslov": "Obavijest o privremenom zatvaranju ceste",
+      "datum": "23. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/23/obavijest-o-privremenom-zatvaranju-ceste-3/"
+    },
+    {
+      "naslov": "DODIJELJENE NAGRADE ZA NAJUREĐENIJU OKUĆNICU, BALKONSKI PROSTOR I PRIGRADSKO NASELJE NA PODRUČJU GRADA VALPOVA U 2026. G",
+      "datum": "22. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/22/dodijeljene-nagrade-za-najuredeniju-okucnicu-balkonski-prostor-i-prigradsko-naselje-na-podrucju-grada-valpova-u-2026-godini/"
+    },
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – ODRŽANA TRADICIONALNA LAMPIONADA U VALPOVU",
+      "datum": "22. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/22/advent-u-valpovu-2026-odrzana-tradicionalna-lampionada-u-valpovu/"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – FILMSKA GLAZBA U IZVEDBI VALPOVAČKOG TAMBURAŠKOG ORKESTRA ODUŠEVILA VALPOVČANE",
       "datum": "22. 12. 2026.",
       "kratki_opis": "",
       "link": "https://valpovo.hr/2026/12/22/advent-u-valpovu-2026-filmska-glazba-u-izvedbi-valpovackog-tamburaskog-orkestra-odusevila-valpovcane/"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – BOŽIĆNI KONCERT GLAZBENOG RAZVOJNOG CENTRA MAI VALPOVO",
-      "datum": "22. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/22/advent-u-valpovu-2026-bozicni-koncert-glazbenog-razvojnog-centra-mai-valpovo/"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – NASTAVLJENO BLJEŠTAVILO ZIMSKE ČAROLIJE U VALPOVU",
-      "datum": "20. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/20/advent-u-valpovu-2026-nastavljeno-bljestavilo-zimske-carolije-u-valpovu/"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – MOTO MRAZOVI POHODILI I DAROVIMA RAZVESELILI MALE VALPOVČANE",
-      "datum": "20. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/20/advent-u-valpovu-2026-moto-mrazovi-pohodili-i-darovima-razveselili-male-valpovcane/"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – BOŽIĆNI SAJAM U AGROPARKU: BOGATA I RAZNOVRSNA PONUDA LOKALNIH IZLAGAČA",
-      "datum": "20. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/20/advent-u-valpovu-2026-bozicni-sajam-u-agroparku-bogata-i-raznovrsna-ponuda-lokalnih-izlagaca/"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – SJAJAN POČETAK VALPOVAČKE GLAZBENE AVANTURE",
-      "datum": "19. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/19/advent-u-valpovu-2026-sjajan-pocetak-valpovacke-glazbene-avanture/"
     }
   ],
   "manifestacije_aktualne": [
@@ -276,6 +282,17 @@ export const scrapedContent = {
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-cetvrta-svijeca-blackout-band-22.jpg"
     },
     {
+      "naziv": "DODIJELJENE NAGRADE ZA NAJUREĐENIJU OKUĆNICU, BALKONSKI PROSTOR I PRIGRADSKO NASELJE NA PODRUČJU GRADA VALPOVA U 2026. GODINI",
+      "datum_od": "2026-12-22",
+      "datum_do": "2026-12-22",
+      "datum_tekst": "22. prosinca 2026",
+      "vrijeme": "",
+      "opis": "Turistička zajednica Grada Valpova i ove je godine, u sklopu akcije „VOLIM HRVATSKU“, provela izbor najuređenijih prostora na području Grada Valpova i prigradskih naselja. Nagrade su se dodjeljivale u tri kategorije: Najuređenija okućnica, Najuređeniji balkons",
+      "link": "https://tz.valpovo.hr/2026/12/22/dodijeljene-nagrade-za-najuredeniju-okucnicu-balkonski-prostor-i-prigradsko-naselje-na-podrucju-grada-valpova-u-2026-godini/",
+      "izvor": "tz.valpovo.hr",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/najuredenija-okucnica-balkon-prigradsko-naselje-valpovo-2026-09.jpg"
+    },
+    {
       "naziv": "* BOŽIĆNO-NOVOGODIŠNJI KONCERT * OPERNOG ORKESTRA HNK-a OSIJEK",
       "datum_od": "2026-12-23",
       "datum_do": "2026-12-23",
@@ -285,6 +302,17 @@ export const scrapedContent = {
       "link": "https://tz.valpovo.hr/2026/12/15/bozicno-novogodisnji-koncert-opernog-orkestra-hnk-a-osijek-4/",
       "izvor": "tz.valpovo.hr",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/novogodisnji-koncert-novogodisnji-koncert-hnk-osijek-2026-plakat.jpg"
+    },
+    {
+      "naziv": "ADVENT U VALPOVU 2026. – ODRŽANA TRADICIONALNA LAMPIONADA U VALPOVU",
+      "datum_od": "2026-12-24",
+      "datum_do": "2026-12-24",
+      "datum_tekst": "24. prosinca 2026",
+      "vrijeme": "",
+      "opis": "Sinoć je prostor ispred valpovačkog dvorca ponovno postao središte blagdanske zimske čarolije i zajedništva. Održana je još jedna tradicionalna lampionada koja je i ove godine okupila velik broj sugrađana i gostiju svih generacija. Događanje je organizirala Za",
+      "link": "https://tz.valpovo.hr/2026/12/22/advent-u-valpovu-2026-odrzana-tradicionalna-lampionada-u-valpovu/",
+      "izvor": "tz.valpovo.hr",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-lampionada-10.jpg"
     },
     {
       "naziv": "ADVENT U VALPOVU 2026. – ŽIVE BOŽIĆNE JASLICE",
@@ -412,6 +440,20 @@ export const scrapedContent = {
   ],
   "valpovstina": [
     {
+      "naslov": "S NAMA U KINO BESPLATNO: Raspored filmskih predstava",
+      "objavljeno": "2026-12-24",
+      "vrijedi_do": "2026-12-27",
+      "link": "https://valpovstina.info/2026/12/24/43033/",
+      "tekst": "VALPOVO Kino korner Centra za kulturu Matija Petar Katančić u Valpovu, našim vjernim čitateljima i ove će kino sezone poklanjati po tri besplatne ulaznice za kino predstavu.. Da biste postali dobitnikom besplatne ulaznice, potrebno je popuniti prijavu i imati malo sreće, jer imena dobitnika se izvlače programom Random.org.. RASPORED PRIKAZIVANJA FILMOVA ZA VIKEND 25.-27. PROSINCA. U PETAK I SUBOTU KINO NE RADI!. Nedjelja u 16:00 sati. „Pepeljuga: Tri želje“. Žanr: Animirani, SINKRONIZIRANO!. U kinima od: 2026.. Trajanje: 86 minuta. Uloge : Bojan Jambrošić, Dora Trogrlić, Karlo Mrkša, Dora Jakobović, Sandra Hrenar Matić, Marina Kristić Radić. Sadržaj: Kada zla maćeha i hrpa posla zaprijete Pepeljuginoj večeri iz snova, u pomoć joj uskače najbolji prijatelj Severin – drvosječa kojeg je čarobno drvo Vječni Sherman pretvorilo u vjevericu. Začarani orasi, balska haljina koja nestaje i kraljevska otmica samo su neke od stvari s kojima će se morati nositi naša osebujna heroina. A kad prinčev šarm izblijedi, Pepeljuga će biti prisiljena izabrati između bajkovite iluzije i prave ljubavi.. Pepeljuga: Tri želje sasvim je nova i neobična inačica poznate bajke. Ova duhovita i topla animirana avantura priča je o ljubavi, odanosti i pronalasku vlastitog glasa – čak i kad ste zaglavili u kostimu vjeverice.. Nedjelja u 18:00 sati. Osvetnici: Uspon doktora Dooma. Žanr: Fantazija, Akcija, Avantura. U kinima od: 17.12.2026.. Trajanje: 151 min. Uloge: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby. Sadržaj: Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma!. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada nisu iskusili. Ovaj epski film postavit će temelje budućnosti Marvelova filmskog svemira.. Film sadrži nekoliko sekvenci s treperavim svjetlosnim efektima koji mogu utjecati na osobe sklone fotosenzitivnoj epilepsiji ili osobe s drugim oblicima fotosenzitivnosti.. Važna obavijest prijaviteljima:. Uvažavamo samo jednu prijavu po prijavitelju. Dakle, nije potrebno višekratno prijavljivanje, dapače, sve prijavitelje koji se budu prijavljivali više puta, diskvalificirat ćemo.. Prijava za besplatne ulaznice: klik. Ulaznice po cijeni od 3,50 EUR za predstave u 16:00 sati (2D i 3D) te 3,50 EUR za večernje predstave (3D predstave 4,00 EUR) u prodaji na blagajn"
+    },
+    {
+      "naslov": "„VALPOVO – NAJČIŠĆI GRAD U HRVATSKOJ“: Uvodni dio uspješno priveden kraju, nova godina donosi velike terenske akcije",
+      "objavljeno": "2026-12-24",
+      "vrijedi_do": "2027-01-09",
+      "link": "https://valpovstina.info/2026/12/24/valpovo-najcisci-grad-u-hrvatskoj-uvodni-dio-uspjesno-priveden-kraju-nova-godina-donosi-velike-terenske-akcije/",
+      "tekst": "VALPOVO Nakon nekoliko mjeseci uvodnih aktivnosti koje su okupile najmlađe Valpovčane, srednjoškolce i brojne građane, projekt „Valpovo – najčišći grad u Hrvatskoj“ u novoj godini ulazi u svoju glavnu i najopsežniju fazu.. Dosadašnji rad poslužio je kao svojevrsno zagrijavanje i priprema terena, dok idućih šest mjeseci donosi niz terenskih akcija, novih murala, ekoloških manifestacija i natjecanja u kojima će moći sudjelovati cijela zajednica.. Edukacije, mural i četiri buvljaka obilježili početak. Tijekom druge polovice ove godine naglasak je bio na podizanju svijesti među mlađim generacijama te na uvođenju novih navika u svakodnevicu građana. U valpovačkim je vrtićima održano šest radionica kroz koje su djeca, u ulozi malih eko-detektiva, učila pravilno razvrstavati otpad. Srednjoškolci su pak sudjelovali na dvjema radionicama posvećenima takozvanom greenwashingu , odnosno obmanjujućem ekološkom oglašavanju, gdje su kroz kratko predavanje i kviz učili prepoznavati lažne tvrdnje na ambalaži proizvoda.. Projekt je ostavio i vidljiv trag u gradskom prostoru oslikavanjem fasade u samome središtu Valpova, čime je dotrajali zid pretvoren u prepoznatljiv mural u obliku kazetofona odavajući na taj način počast Valpovu kao glazbenom gradu. Uz to, u prostoru Agroparka održana su četiri „Buvljaka bez novca“ na kojima su građani razmjenjivali odjeću, obuću i blagdanske ukrase, potvrdivši da u gradu postoji zanimanje za ponovnu uporabu stvari i smanjenje otpada.. Mjesečni buvljaci se nastavljaju, a zima donosi nove edukacije. „Buvljak bez novca“ nastavlja se i u 2027. godini ostaje redovita mjesečna aktivnost s novim temama. Prvo izdanje u novoj godini održat će se već druge subote u siječnju, 9.1.2027., a građani će ovoga puta moći razmjenjivati knjige, društvene igre te neiskorištene, takozvane „promašene“ blagdanske poklone koji bi inače ostali zaboravljeni u ormarima.. Iako su zimski mjeseci nepovoljniji za radove na otvorenom, projekt u tom razdoblju nastavlja s redovitim ciklusom edukacija u osnovnim i srednjim školama. Paralelno će se okupiti i povjerenstvo Turističke zajednice Grada Valpova kako bi utvrdilo mjerila za bodovanje u izboru najuređenije ulice koja je novost u ovom projektu.. Proljeće u znaku velikih akcija, novog murala i manifestacija bez plastike. S dolaskom ljepšega vremena projekt izlazi na gradske ulice i u prirodu. Proljetni dio donosi nova oslikavanja fasada te inicijativu „Treće poluvrijeme“ sa sportskim klubovima. Jedan od najop"
+    },
+    {
       "naslov": "ADVENT U VALPOVU 2026.: Održana tradicionalna lampionada u Valpovu",
       "objavljeno": "2026-12-22",
       "vrijedi_do": "2026-12-24",
@@ -431,13 +473,6 @@ export const scrapedContent = {
       "vrijedi_do": "2026-12-28",
       "link": "https://valpovstina.info/2026/12/16/advent-u-valpovu-2026-spektakl-na-otvorenom-zive-bozicne-jaslice/",
       "tekst": "VALPOVO I ove godine u sklopu Adventa u Valpovu očekuje nas tradicionalno uprizorenje živih božićnih jaslica na Trgu kralja Tomislava.. Brojne valpovačke udruge, ustanove, učenici i volonteri zajednički će uprizoriti priču o Isusovu rođenju te nas podsjetiti na istinske vrijednosti Božića.. SUDIONICI ŽIVIH BOŽIĆNIH JASLICA: Udruga osoba s invaliditetom „MI“ Valpovo, Župa Bezgrešnog začeća BDM Valpovo – Zajednica Vjera i svjetlo „Dva srca“ Valpovo, Učenici Srednje škole Valpovo, Zbor Srednje škole Valpovo, OŠ Matije Petra Katančića Valpovo, Odred izviđača „Darko Tivanovac“ Valpovo, DVD Valpovo i Gradsko društvo Crvenog križa Valpovo.. Nakon uprizorenja živih jaslica očekuje nas druženje uz slatki stol s kolačićima i pjesmu. Pozivamo vas da nam se pridružite i zajedno s nama uživate u ovom tradicionalnom božićnom događanju koje njeguje zajedništvo, vjeru i blagdanske običaje našega grada.. PONEDJELJAK, 28.12.2026. Početak u 17:00 sati. Doživite valpovačku zimsku čaroliju!."
-    },
-    {
-      "naslov": "GLASAJTE ZA ADVENT U VALPOVU: Biramo najljepši advent u hrvatskoj!",
-      "objavljeno": "2026-12-16",
-      "vrijedi_do": "2026-12-22",
-      "link": "https://valpovstina.info/2026/12/16/glasajte-za-advent-u-valpovu-biramo-najljepsi-advent-u-hrvatskoj/",
-      "tekst": "VALPOVO Advent u Valpovu 2026. sudjeluje u 6. izboru najljepšeg Adventa u Hrvatskoj, koji organizira portal gradonačelnik.hr pod pokroviteljstvom Ministarstva turizma i sporta.. Pozivamo sve Valpovčane, prijatelje našega grada i posjetitelje ovogodišnjeg Adventa da nas podrže svojim glasom!. GLASOVANJE TRAJE:. Od 16. prosinca u 10:00 sati do 22. prosinca u 12:00 sati.. GLASAJTE ZA ADVENT U VALPOVU NA POVEZNICI:. https://shorturl.at/WOATB. VAŽNO: U obzir se uzimaju isključivo glasovi zabilježeni na službenoj platformi za glasovanje. Lajkovi, komentari i dijeljenja na društvenim mrežama ne broje se kao glasovi.. Podijelite ovu objavu, pozovite svoje prijatelje, obitelj i poznanike da glasaju te zajedno pokažimo ljepotu valpovačke zimske čarolije!. PODRŽIMO NAŠ ADVENT, PODRŽIMO NAŠE VALPOVO!. Srce je uvijek u Valpovu!. Doživite valpovačku zimsku čaroliju!."
     },
     {
       "naslov": "BOŽIĆNO VASHARENJE: Humanitarni koncert za djecu udruge Breza",
@@ -473,13 +508,6 @@ export const scrapedContent = {
       "vrijedi_do": "2026-12-29",
       "link": "https://valpovstina.info/2026/11/27/mobilna-ambulanta-na-podrucju-grada-valpova-prosinac-2026/",
       "tekst": "VALPOVŠTINA Mobilna ambulanta Doma zdravlja Osječko-baranjske županije tijekom prosinca dolazit će u naselja na području Grada Valpova sukladno iskazanom interesu Grada i rasporedu.. U nastavku donosimo raspored i lokacije dolazaka mobilne ambulante Doma zdravlja Osječko-baranjske županije za prosinac 2026.. 📍 Lokacija u svim navedenim naseljima: društveni dom. 📅 Utorak, 1. prosinca • Harkanovci – 8:00–9:00 • Zelčin – 9:15–11:00 • Marjančaci – 11:45–14:00. 📅 Utorak, 8. prosinca • Nard – 8:00–10:00 • Šag – 12:00–14:00. 📅 Utorak, 15. prosinca • Harkanovci – 8:00–9:00 • Zelčin – 9:15–10:00 • Ivanovci – 10:45–12:15. 📅 Utorak, 22. prosinca • Nard – 8:00–10:00 • Ladimirevci – 12:45–14:00. 📅 Utorak, 29. prosinca • Harkanovci – 8:00–9:00 • Zelčin – 9:15–11:00 • Marjančaci – 11:15–14:00."
-    },
-    {
-      "naslov": "Obavijest o privremenom zatvaranju ceste",
-      "objavljeno": "2026-11-25",
-      "vrijedi_do": "2026-12-23",
-      "link": "https://valpovstina.info/2026/11/25/obavijest-o-privremenom-zatvaranju-ceste-3/",
-      "tekst": "VALPOVO Gradska uprava Grada Valpova ovim putem obavještava javnost o novoj regulaciji prometa.. Radi nastavka izvođenja građevinskih radova u sklopu projekta rekonstrukcije Osječke ulice u Valpovu privremeno će se zatvoriti za sav promet dio Osječke ulice na dionici od Ulice bana Josipa Jelačića do križanja Osječke ulice s Ulicom bana Ivana Mažuranića.. Obilazak za sva vozila je OSJEČKA ULICA → SUNČANA ULICA → ULICA KRALJEVCI → ULICA IVE LOLE RIBARA. Privremena regulacija prometa bit će na snazi do 23. prosinca 2026. godine.."
     }
   ]
 };
