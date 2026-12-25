@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-24 13:32 UTC
+// Zadnje skrapanje: 2026-12-25 13:23 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,7 +9,7 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-24T13:32:03.772Z",
+    "zadnje_azuriranje": "2026-12-25T13:23:04.329Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
@@ -18,6 +18,14 @@ export const scrapedContent = {
     "broj_dogadanja": 8
   },
   "novosti_tz": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – NASTAVLJENA TRADICIJA BLAGOVANJA FIŠ-PAPRIKAŠA",
+      "datum": "pro 24, 2026",
+      "datum_iso": "2026-12-24",
+      "kratki_opis": "Tradicija kuhanja fiša na Badnjak u sklopu Adventa u Valpovu nastavljena je i ove godine, na radost organizatora i brojnih sugrađana. Vrijedni, vrhunski i ...",
+      "link": "https://tz.valpovo.hr/2026/12/24/advent-u-valpovu-2026-nastavljena-tradicija-blagovanja-fis-paprikasa/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-fis-paprikas-na-badnjak-agropark-07.jpg"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – ODUŠEVLJENO I VIRTUOZNO",
       "datum": "pro 24, 2026",
@@ -89,17 +97,15 @@ export const scrapedContent = {
       "kratki_opis": "Program Adventa u Valpovu sinoć je nastavljen još jednom blistavom sekvencom koju je Valpovčanima i njihovim gostima darovao I WONDER – DISCO, SOUL & ...",
       "link": "https://tz.valpovo.hr/2026/12/19/advent-u-valpovu-2026-sjajan-pocetak-valpovacke-glazbene-avanture/",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-i-wonder-showband-37.jpg"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – VEDRO, VESELO I RAZIGRANO",
-      "datum": "pro 19, 2026",
-      "datum_iso": "2026-12-19",
-      "kratki_opis": "Pod motom „Ljubav u srcu, dobrota na dlanu – Božić u nama“ sinoć je u Centru kulture „Matija Petar Katančić“ održana božićna priredba Osnovne ...",
-      "link": "https://tz.valpovo.hr/2026/12/19/advent-u-valpovu-2026-vedro-veselo-i-razigrano/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-bozicna-priredba-osnovne-skole-36.jpg"
     }
   ],
   "novosti_grad": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – NASTAVLJENA TRADICIJA BLAGOVANJA FIŠ-PAPRIKAŠA",
+      "datum": "24. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/24/advent-u-valpovu-2026-nastavljena-tradicija-blagovanja-fis-paprikasa/"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – ODUŠEVLJENO I VIRTUOZNO",
       "datum": "24. 12. 2026.",
@@ -135,12 +141,6 @@ export const scrapedContent = {
       "datum": "22. 12. 2026.",
       "kratki_opis": "",
       "link": "https://valpovo.hr/2026/12/22/advent-u-valpovu-2026-odrzana-tradicionalna-lampionada-u-valpovu/"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – FILMSKA GLAZBA U IZVEDBI VALPOVAČKOG TAMBURAŠKOG ORKESTRA ODUŠEVILA VALPOVČANE",
-      "datum": "22. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/22/advent-u-valpovu-2026-filmska-glazba-u-izvedbi-valpovackog-tamburaskog-orkestra-odusevila-valpovcane/"
     }
   ],
   "manifestacije_aktualne": [
@@ -440,11 +440,18 @@ export const scrapedContent = {
   ],
   "valpovstina": [
     {
+      "naslov": "Obavijest o privremenom zatvaranju ceste",
+      "objavljeno": "2026-12-24",
+      "vrijedi_do": "2027-01-31",
+      "link": "https://valpovstina.info/2026/12/24/obavijest-o-privremenom-zatvaranju-ceste-5/",
+      "tekst": "VALPOVO Gradska uprava Grada Valpova ovim putem obavještava javnost da će se, radi nastavka izvođenja građevinskih radova u sklopu projekta rekonstrukcije Osječke ulice u Valpovu, privremeno zatvoriti za sav promet dio Osječke ulice na dionici od Ulice bana Josipa Jelačića do križanja.Osječke ulice s Ulicom bana Ivana Mažuranića.. Obilazak za sva vozila je OSJEČKA ULICA → SUNČANA ULICA → ULICA KRALJEVCI → ULICA IVE LOLE RIBARA. Privremena regulacija prometa bit će na snazi do 31. siječnja 2027. godine.."
+    },
+    {
       "naslov": "S NAMA U KINO BESPLATNO: Raspored filmskih predstava",
       "objavljeno": "2026-12-24",
       "vrijedi_do": "2026-12-27",
       "link": "https://valpovstina.info/2026/12/24/43033/",
-      "tekst": "VALPOVO Kino korner Centra za kulturu Matija Petar Katančić u Valpovu, našim vjernim čitateljima i ove će kino sezone poklanjati po tri besplatne ulaznice za kino predstavu.. Da biste postali dobitnikom besplatne ulaznice, potrebno je popuniti prijavu i imati malo sreće, jer imena dobitnika se izvlače programom Random.org.. RASPORED PRIKAZIVANJA FILMOVA ZA VIKEND 25.-27. PROSINCA. U PETAK I SUBOTU KINO NE RADI!. Nedjelja u 16:00 sati. „Pepeljuga: Tri želje“. Žanr: Animirani, SINKRONIZIRANO!. U kinima od: 2026.. Trajanje: 86 minuta. Uloge : Bojan Jambrošić, Dora Trogrlić, Karlo Mrkša, Dora Jakobović, Sandra Hrenar Matić, Marina Kristić Radić. Sadržaj: Kada zla maćeha i hrpa posla zaprijete Pepeljuginoj večeri iz snova, u pomoć joj uskače najbolji prijatelj Severin – drvosječa kojeg je čarobno drvo Vječni Sherman pretvorilo u vjevericu. Začarani orasi, balska haljina koja nestaje i kraljevska otmica samo su neke od stvari s kojima će se morati nositi naša osebujna heroina. A kad prinčev šarm izblijedi, Pepeljuga će biti prisiljena izabrati između bajkovite iluzije i prave ljubavi.. Pepeljuga: Tri želje sasvim je nova i neobična inačica poznate bajke. Ova duhovita i topla animirana avantura priča je o ljubavi, odanosti i pronalasku vlastitog glasa – čak i kad ste zaglavili u kostimu vjeverice.. Nedjelja u 18:00 sati. Osvetnici: Uspon doktora Dooma. Žanr: Fantazija, Akcija, Avantura. U kinima od: 17.12.2026.. Trajanje: 151 min. Uloge: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby. Sadržaj: Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma!. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada nisu iskusili. Ovaj epski film postavit će temelje budućnosti Marvelova filmskog svemira.. Film sadrži nekoliko sekvenci s treperavim svjetlosnim efektima koji mogu utjecati na osobe sklone fotosenzitivnoj epilepsiji ili osobe s drugim oblicima fotosenzitivnosti.. Važna obavijest prijaviteljima:. Uvažavamo samo jednu prijavu po prijavitelju. Dakle, nije potrebno višekratno prijavljivanje, dapače, sve prijavitelje koji se budu prijavljivali više puta, diskvalificirat ćemo.. Prijava za besplatne ulaznice: klik. Ulaznice po cijeni od 3,50 EUR za predstave u 16:00 sati (2D i 3D) te 3,50 EUR za večernje predstave (3D predstave 4,00 EUR) u prodaji na blagajn"
+      "tekst": "VALPOVO Kino korner Centra za kulturu Matija Petar Katančić u Valpovu, našim vjernim čitateljima i ove će kino sezone poklanjati po tri besplatne ulaznice za kino predstavu.. Da biste postali dobitnikom besplatne ulaznice, potrebno je popuniti prijavu i imati malo sreće, jer imena dobitnika se izvlače programom Random.org.. RASPORED PRIKAZIVANJA FILMOVA ZA VIKEND 25.-27. PROSINCA. U PETAK I SUBOTU KINO NE RADI!. Nedjelja u 16:00 sati. „Pepeljuga: Tri želje“. Žanr: Animirani, SINKRONIZIRANO!. U kinima od: 2026.. Trajanje: 86 minuta. Uloge : Bojan Jambrošić, Dora Trogrlić, Karlo Mrkša, Dora Jakobović, Sandra Hrenar Matić, Marina Kristić Radić. Sadržaj: Kada zla maćeha i hrpa posla zaprijete Pepeljuginoj večeri iz snova, u pomoć joj uskače najbolji prijatelj Severin – drvosječa kojeg je čarobno drvo Vječni Sherman pretvorilo u vjevericu. Začarani orasi, balska haljina koja nestaje i kraljevska otmica samo su neke od stvari s kojima će se morati nositi naša osebujna heroina. A kad prinčev šarm izblijedi, Pepeljuga će biti prisiljena izabrati između bajkovite iluzije i prave ljubavi.. Pepeljuga: Tri želje sasvim je nova i neobična inačica poznate bajke. Ova duhovita i topla animirana avantura priča je o ljubavi, odanosti i pronalasku vlastitog glasa – čak i kad ste zaglavili u kostimu vjeverice.. Nedjelja u 18:00 sati. Osvetnici: Uspon doktora Dooma. Žanr: Fantazija, Akcija, Avantura. U kinima od: 17.12.2026.. Trajanje: 151 min. Uloge: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby. Sadržaj: Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma!. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada nisu iskusili. Ovaj epski film postavit će temelje budućnosti Marvelova filmskog svemira.. Film sadrži nekoliko sekvenci s treperavim svjetlosnim efektima koji mogu utjecati na osobe sklone fotosenzitivnoj epilepsiji ili osobe s drugim oblicima fotosenzitivnosti.. Važna obavijest prijaviteljima:. Uvažavamo samo jednu prijavu po prijavitelju. Dakle, nije potrebno višekratno prijavljivanje, dapače, sve prijavitelje koji se budu prijavljivali više puta, diskvalificirat ćemo.. Prijava za besplatne ulaznice: klik. Besplatne ulaznice osvojile su Marija Barić i Matea Blažević ! Čestitamo!. Ulaznice po cijeni od 3,50 EUR za predstave u 16:00 sati (2D i 3D) te"
     },
     {
       "naslov": "„VALPOVO – NAJČIŠĆI GRAD U HRVATSKOJ“: Uvodni dio uspješno priveden kraju, nova godina donosi velike terenske akcije",
@@ -452,13 +459,6 @@ export const scrapedContent = {
       "vrijedi_do": "2027-01-09",
       "link": "https://valpovstina.info/2026/12/24/valpovo-najcisci-grad-u-hrvatskoj-uvodni-dio-uspjesno-priveden-kraju-nova-godina-donosi-velike-terenske-akcije/",
       "tekst": "VALPOVO Nakon nekoliko mjeseci uvodnih aktivnosti koje su okupile najmlađe Valpovčane, srednjoškolce i brojne građane, projekt „Valpovo – najčišći grad u Hrvatskoj“ u novoj godini ulazi u svoju glavnu i najopsežniju fazu.. Dosadašnji rad poslužio je kao svojevrsno zagrijavanje i priprema terena, dok idućih šest mjeseci donosi niz terenskih akcija, novih murala, ekoloških manifestacija i natjecanja u kojima će moći sudjelovati cijela zajednica.. Edukacije, mural i četiri buvljaka obilježili početak. Tijekom druge polovice ove godine naglasak je bio na podizanju svijesti među mlađim generacijama te na uvođenju novih navika u svakodnevicu građana. U valpovačkim je vrtićima održano šest radionica kroz koje su djeca, u ulozi malih eko-detektiva, učila pravilno razvrstavati otpad. Srednjoškolci su pak sudjelovali na dvjema radionicama posvećenima takozvanom greenwashingu , odnosno obmanjujućem ekološkom oglašavanju, gdje su kroz kratko predavanje i kviz učili prepoznavati lažne tvrdnje na ambalaži proizvoda.. Projekt je ostavio i vidljiv trag u gradskom prostoru oslikavanjem fasade u samome središtu Valpova, čime je dotrajali zid pretvoren u prepoznatljiv mural u obliku kazetofona odavajući na taj način počast Valpovu kao glazbenom gradu. Uz to, u prostoru Agroparka održana su četiri „Buvljaka bez novca“ na kojima su građani razmjenjivali odjeću, obuću i blagdanske ukrase, potvrdivši da u gradu postoji zanimanje za ponovnu uporabu stvari i smanjenje otpada.. Mjesečni buvljaci se nastavljaju, a zima donosi nove edukacije. „Buvljak bez novca“ nastavlja se i u 2027. godini ostaje redovita mjesečna aktivnost s novim temama. Prvo izdanje u novoj godini održat će se već druge subote u siječnju, 9.1.2027., a građani će ovoga puta moći razmjenjivati knjige, društvene igre te neiskorištene, takozvane „promašene“ blagdanske poklone koji bi inače ostali zaboravljeni u ormarima.. Iako su zimski mjeseci nepovoljniji za radove na otvorenom, projekt u tom razdoblju nastavlja s redovitim ciklusom edukacija u osnovnim i srednjim školama. Paralelno će se okupiti i povjerenstvo Turističke zajednice Grada Valpova kako bi utvrdilo mjerila za bodovanje u izboru najuređenije ulice koja je novost u ovom projektu.. Proljeće u znaku velikih akcija, novog murala i manifestacija bez plastike. S dolaskom ljepšega vremena projekt izlazi na gradske ulice i u prirodu. Proljetni dio donosi nova oslikavanja fasada te inicijativu „Treće poluvrijeme“ sa sportskim klubovima. Jedan od najop"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026.: Održana tradicionalna lampionada u Valpovu",
-      "objavljeno": "2026-12-22",
-      "vrijedi_do": "2026-12-24",
-      "link": "https://valpovstina.info/2026/12/22/advent-u-valpovu-2026-odrzana-tradicionalna-lampionada-u-valpovu/",
-      "tekst": "VALPOVO Sinoć je prostor ispred valpovačkog dvorca ponovno postao središte blagdanske zimske čarolije i zajedništva.. Održana je još jedna tradicionalna lampionada koja je i ove godine okupila velik broj sugrađana i gostiju svih generacija.. Događaj je organizirala Zajednica tehničke kulture Valpovo-Belišće, čime je na poseban i simboličan način obilježila velikih 80 godina uspješnog rada Hrvatske zajednice tehničke kulture.. Večer je protekla u idealnim uvjetima za ovakvu manifestaciju na otvorenom. Vrijeme je bilo savršeno, bez daška vjetra i neuobičajeno ugodno za prosinac, što je dodatno potaknulo brojne obitelji na dolazak. Prostor ispred dvorca ispunilo je mnoštvo ljudi, a posebno je veselilo vidjeti velik broj djece i mladih koji su s nestrpljenjem iščekivali trenutak puštanja lampiona.. Uz zajedničko veselo raspoloženje, prema vedrom večernjem nebu vinulo se više od 120 svjetlećih lampiona. Prizor stotina toplih svjetala koja polako lebde iznad vizure dvorca stvorio je nezaboravnu i bajkovitu atmosferu. Svaki je lampion sa sobom ponio neku tihu želju, nadu i blagdansku poruku, pa je u zraku bilo mnogo više dobrih želja i iskrene radosti nego samih svjetiljki.. Okupljeni su s oduševljenjem pratili let lampiona, bilježeći ove trenutke fotoaparatima i uživajući u druženju. Ovakva događanja iznova potvrđuju koliko zajedništvo i jednostavne, tople geste mogu uljepšati blagdansko vrijeme. Organizatori iz ZTK Valpovo-Belišće mogu biti iznimno zadovoljni odazivom i atmosferom kojom su na najljepši mogući način zaokružili ovu veliku obljetnicu. Valpovo je još jednom pokazalo veliko srce i poslalo najljepšu blagdansku sliku u svijet.. Na uspješnoj realizaciji Zajednica Tehničke kulture Valpovo-Belišće zahvaljuje Turističkoj zajednici Grada Valpova vatrogascima DVD Valpova, a sugrađane pozivaju na sudjelovanje u nagradnoj igri.. NAGRADNA IGRA. Pozivamo sve građane koji su fotografirali lampionadu da sudjeluju u nagradnoj igri.. Svojih pet (5) fotgrafija možete poslati na mail: ztk.valpovo.belisce@gmail.com do 24. prosinca 2026.. Uz fotografije dostavite svoje ime i prezime, godinu rođenja i broj mobitela. Propozicije:. Dob fotografa nije bitna. Tehnika snimanja nije bitna. Uređaj s kojim se snima nije bitan. Stručno povjerenstvo Fotokluba Valpovo odabrati će 3 (tri) najbolje fotografije i dodijeliti tri nagrade autorima fotografija.. Učitaj još (22 slika)"
     },
     {
       "naslov": "Božićni koncert u župnoj crkvi u Valpovu",
@@ -480,20 +480,6 @@ export const scrapedContent = {
       "vrijedi_do": "2026-12-26",
       "link": "https://valpovstina.info/2026/12/14/bozicno-vasharenje-humanitarni-koncert-za-djecu-udruge-breza/",
       "tekst": "VALPOVO Udruga Vashar iz Valpova u subotu, 26. prosinca, organizira humanitarni koncert „Božićno Vasharenje – sviramo za njih”.. Sav prihod od ulaznica namijenjen je djeci i mladima o kojima skrbi udruga Breza u jednoj od kuća za djecu bez roditeljske skrbi.. Na eventu će na gornjem flooru odnosno Tavan stageu nastupiti metal i rock bendovi Crni Petar, Zen, Pozeri, Extroft i Kymera, a na donjem odnosno Podrum stageu slušamo mix electro žanrova i izvođače Jhix, Maedhros, Synth Error i Minimalist.. Event se održava u Dvorcu Prandau-Normann u Valpovu, vrata se otvaraju u 19 sati, a program počinje u 20 sati na Tavan stageu i u 22 na Podrum stageu. Ulaznica odnosno donacija za djecu stoji 10 eura, a za članove udruge 8 eura.. U kući udruge Breza trenutno žive djeca u dobi od 3 do 15 godina. Organizatori žele da i oni ove blagdane dočekaju uz darove ispod bora i osjećaj da misli na njih cijela zajednica. Mnogi od njih nisu odrasli u sigurnom domu te su odvojeni od roditelja, a većina njih je proživjela puno više nego što bi ijedno dijete trebalo. Novac prikupljen od ulaznica utrošit će se na stvari koje su djeci potrebne za svakodnevni život, ali i na sitnice koje će ih razveseliti za blagdane.. -Od odgajateljica dobili smo popis stvari koje djeci zaista trebaju, čizmice, jaknice itd., ali nismo htjeli da Božićni pokloni budu samo ono što im je potrebno. Zato smo u subotu, 12. prosinca, otišli u posjet djeci, zajedno s Djeda Mrazom i pitali svako dijete za jednu želju za Božić. Ne nešto što je potreba, nego “luksuz”. A svakom djetetu izradili smo i posebnu potvrdu da se nađe na Djedovoj listi dobre djece.”. Pomoći mogu i oni koji neće prisustvovati koncertu. Ispred ulaza (26.12.) bit će postavljena kutija za donacije u koju se mogu ostaviti odjeća, igračke, higijenske potrepštine, školski pribor, slatkiši i slične stvari.. Uz kutiju će se nalaziti i škrabica za novčane donacije. Budući da su obje smještene ispred ulaza, za donaciju nije potrebno kupiti ulaznicu. Donacije u stvarima i novcu mogu se ostaviti i na ulazu Filozofskog fakulteta u Osijeku od 14.12. do 23.12., a u istom periodu možete ostaviti novčanu donaciju u caffe baru Viridi, punk rock caffeu Crna Ovca i klubu Exit.. Udruga Breza osnovana je u svibnju 2001. godine s namjerom pružanja pomoći i podrške djeci i mladima koji su odrastali bez odgovarajuće roditeljske skrbi. Njezino djelovanje je usmjereno na osnaživanje pojedinaca, razvoj životnih i socijalnih kompetencija, ponovno uključivanje"
-    },
-    {
-      "naslov": "NEDJELJA CARITASA",
-      "objavljeno": "2026-12-12",
-      "vrijedi_do": "2026-12-24",
-      "link": "https://valpovstina.info/2026/12/12/nedjelja-caritasa/",
-      "tekst": "VALPOVO Zvonko Mrak, župnik župe Bezgrešnog začeća Blažene Djevice Marije objavio je župne oglase i misao za 3. nedjelju došašća, 13. prosinca 2026. godine.. ŽUPA BEZGREŠNOG ZAČEĆA BDM VALPOVO. ŽUPNI OGLASI. 13.prosinca 2026.. 3. nedjelja došašća – B –. NEDJELJA CARITASA. Nedjeljne mise su u 8:00, 9:30 i 18:30.. Župni ured je otvoren od ponedjeljka do petka od 9:00 do 11:00 i od 17:00 do 18:00.. OTVORENA CRKVA je od 9:00 do 12:00 s dežurstvom i sat vremena prije mise.. Marijina legija ima sastanak svakog utorka u 17:00.. Laička muška m olitvena zajednica “Vojska Kristova” ima susrete svakog četvrtka u 19:30 u pastoralnom centru, a 4. četvrtka u mjesecu sudjeluje na župnom klanjanju.. Dječji župni zbor Mirjam, 1. do 8. razred, ima pjevanje petkom u 12:30.. Ministranti OŠ, 1. do 8. razred, imaju sastanak petkom u 12:30.. Župna kateheza za krizmanike je u utorak u 19:30 ili u 20:30.. Župna kateheza za prvopričesnike je utorkom u 9:00 ili 15:00.. Župna kateheza za 2. r. osnovne škole je ponedjeljkom u 15:30.. Župna kateheza 1. razred srednje škole je srijedom u 19:30.. Paljenje adventske svijeće je subotom , uoči nedjelja došašća pred župnom crkvom u Valpovu u 17:30.. Mise zornice u župnoj crkvi u Valpovu su radnim danom, od 9. do 24. prosinca u 6:30. Ispovijed je pola sata prije zornice. Večernje mise radnim danom nema. Poslije zornice će biti ponuđen čaj i pecivo za djecu. Pozivamo sve na dolaske na zornice, a posebno djecu.. Danas, na 3. nedjelju došašća je nedjelja caritasa. Milostinja je za caritas.. Župni susret obitelji danas, od 16:30, s misom u 18:30, molitva za obitelj, klanjanje, ispovijed, druženje, čuvanje djece. Predvoditelj je vlč. Filip Sertić, župnik u Duboševici i Nadbiskupijski povjerenika za pastoral mladih.. Župni caritas skuplja hranu i higijenske potrepštine. Svoje darove ostavite kod oltara sv. Antuna.. Božićna ispovijed bolesnika u Valpovu: za bolesnike, koji mogu doći u crkvu, 14. prosinca, ponedjeljak, od 10:00, misa u 11:00, s bolesničkim pomazanjem za one koji imaju uvjeta. Božićna ispovijed bolesnika u Valpovu: po kućama, uz prijavu u župnom uredu, 16. prosinca, srijeda, od 9:00.. Božićna ispovijed za sve u župi Bocanjevci i filijali Gorica i Vinogradci, u utorak 15. prosinca, od 16:00 dok ima vjernika za ispovijed.. Božićna ispovijed za sve u filijali Šag i Nard, u četvrtak, 17. prosinca od 16:00, dok ima vjernika za ispovijed. Bistrinci od 17:00. Božićna ispovijed za sve u Valpovu je u petak, 18. prosin"
-    },
-    {
-      "naslov": "Mons. Antun Škvorčević, biskup požeški u miru predvodi svečanu misu na crkveni god 8. prosinca",
-      "objavljeno": "2026-12-05",
-      "vrijedi_do": "2026-12-24",
-      "link": "https://valpovstina.info/2026/12/05/mons-antun-skvorcevic-biskup-pozeski-u-miru-predvodi-svecanu-misu-na-crkveni-god-8-prosinca/",
-      "tekst": "VALPOVO Zvonko Mrak, župnik župe Bezgrešnog začeća Blažene Djevice Marije objavio je župne oglase i misao za 2. nedjelju došašća, 6. prosincaa 2026. godine.. ŽUPA BEZGREŠNOG ZAČEĆA BDM VALPOVO. ŽUPNI OGLASI. 6.prosinca 2026.. 2. nedjelja došašća – B –. Nedjeljne mise su u 8:00, 9:30 i 18:30.. Župni ured je otvoren od ponedjeljka do petka od 9:00 do 11:00 i od 17:00 do 18:00.. OTVORENA CRKVA je od 9:00 do 12:00 s dežurstvom i sat vremena prije mise.. Marijina legija ima sastanak svakog utorka u 17:00.. Laička muška m olitvena zajednica “Vojska Kristova” ima susrete svakog četvrtka u 19:30 u pastoralnom centru, a 4. četvrtka u mjesecu sudjeluje na župnom klanjanju.. Dječji župni zbor Mirjam, 1. do 8. razred, ima pjevanje petkom u 12:30.. Ministranti OŠ, 1. do 8. razred, imaju sastanak petkom u 12:30.. Župna kateheza za krizmanike je u utorak u 19:30 ili u 20:30.. Župna kateheza za prvopričesnike je utorkom u 9:00 ili 15:00.. Župna kateheza za 2. r. osnovne škole je ponedjeljkom u 15:30.. Župna kateheza 1. razred srednje škole je srijedom u 19:30.. Paljenje adventske svijeće je subotom , uoči nedjelja došašća pred župnom crkvom u Valpovu u 17:30.. Nikola dolazi u nedjelju u 10:30.. Devetnica Bezgrešnom začeću BDM je do 7. prosinca.. 12. 2026. nedjelja, u 8:00, u 9:30, predvodi vlč. Zvonko Mrak, župnik. i u 18:30 vlč. Gutenberg Sourou Hounye, župni vikar,. 12. 2026. ponedjeljak, predvodi fra Marko Neretljak, gvardijan i župnik u Belišću.. Na crkveni god u utorak, 8. prosinca svečanu misu u 17:00 predvodi mons. Antun Škvorčević, biskup požeški u miru.. Na crkveni god je misa i u 9:30 koju predvodi vlč. Gutenberg Sourou Hounye, župni vikar.. Mise zornice u župnoj crkvi u Valpovu su radnim danom, od 9. do 24. prosinca u 6:30. Ispovijed je pola sata prije zornice. Večernje mise radnim danom nema. Poslije zornice će biti ponuđen čaj i pecivo za djecu. Pozivamo sve na dolaske na zornice, a posebno djecu.. Čašćenje bl. Marije Propetog Isusa Petković s litanijama, molitvom i čašćenjem relikvija je 9. u mjesecu.. Sastanak roditelja prvopričesnika je u srijedu, 9. prosinca u 19:30.. Sastanak roditelja krizmanika je u četvrtak 10. prosinca u 19:30. Božićna ispovijed bolesnika u Šagu i Nardu je u četvrtak, 10. prosinca od 9:00.. Božićna ispovijed bolesnika, u petak, 11. prosinca, na filijalama Vinogradci od 9:00, Bocanjevci i Gorica od 10:00.. Kateheza za odrasle je (treći i četvrti) petak u mjesecu u 19:00.. Božićna ispovijed za školsku dje"
     },
     {
       "naslov": "BUDUĆNOST SE STVARA U VALPOVU! Osnovnoškolci uz umjetnu inteligenciju, znanost i kreativnost ruše granice tradicionalne nastave!",
