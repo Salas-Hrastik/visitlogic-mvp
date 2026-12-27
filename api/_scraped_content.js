@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-25 13:23 UTC
+// Zadnje skrapanje: 2026-12-27 12:54 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,7 +9,7 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-25T13:23:04.329Z",
+    "zadnje_azuriranje": "2026-12-27T12:54:14.654Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
@@ -473,13 +473,6 @@ export const scrapedContent = {
       "vrijedi_do": "2026-12-28",
       "link": "https://valpovstina.info/2026/12/16/advent-u-valpovu-2026-spektakl-na-otvorenom-zive-bozicne-jaslice/",
       "tekst": "VALPOVO I ove godine u sklopu Adventa u Valpovu očekuje nas tradicionalno uprizorenje živih božićnih jaslica na Trgu kralja Tomislava.. Brojne valpovačke udruge, ustanove, učenici i volonteri zajednički će uprizoriti priču o Isusovu rođenju te nas podsjetiti na istinske vrijednosti Božića.. SUDIONICI ŽIVIH BOŽIĆNIH JASLICA: Udruga osoba s invaliditetom „MI“ Valpovo, Župa Bezgrešnog začeća BDM Valpovo – Zajednica Vjera i svjetlo „Dva srca“ Valpovo, Učenici Srednje škole Valpovo, Zbor Srednje škole Valpovo, OŠ Matije Petra Katančića Valpovo, Odred izviđača „Darko Tivanovac“ Valpovo, DVD Valpovo i Gradsko društvo Crvenog križa Valpovo.. Nakon uprizorenja živih jaslica očekuje nas druženje uz slatki stol s kolačićima i pjesmu. Pozivamo vas da nam se pridružite i zajedno s nama uživate u ovom tradicionalnom božićnom događanju koje njeguje zajedništvo, vjeru i blagdanske običaje našega grada.. PONEDJELJAK, 28.12.2026. Početak u 17:00 sati. Doživite valpovačku zimsku čaroliju!."
-    },
-    {
-      "naslov": "BOŽIĆNO VASHARENJE: Humanitarni koncert za djecu udruge Breza",
-      "objavljeno": "2026-12-14",
-      "vrijedi_do": "2026-12-26",
-      "link": "https://valpovstina.info/2026/12/14/bozicno-vasharenje-humanitarni-koncert-za-djecu-udruge-breza/",
-      "tekst": "VALPOVO Udruga Vashar iz Valpova u subotu, 26. prosinca, organizira humanitarni koncert „Božićno Vasharenje – sviramo za njih”.. Sav prihod od ulaznica namijenjen je djeci i mladima o kojima skrbi udruga Breza u jednoj od kuća za djecu bez roditeljske skrbi.. Na eventu će na gornjem flooru odnosno Tavan stageu nastupiti metal i rock bendovi Crni Petar, Zen, Pozeri, Extroft i Kymera, a na donjem odnosno Podrum stageu slušamo mix electro žanrova i izvođače Jhix, Maedhros, Synth Error i Minimalist.. Event se održava u Dvorcu Prandau-Normann u Valpovu, vrata se otvaraju u 19 sati, a program počinje u 20 sati na Tavan stageu i u 22 na Podrum stageu. Ulaznica odnosno donacija za djecu stoji 10 eura, a za članove udruge 8 eura.. U kući udruge Breza trenutno žive djeca u dobi od 3 do 15 godina. Organizatori žele da i oni ove blagdane dočekaju uz darove ispod bora i osjećaj da misli na njih cijela zajednica. Mnogi od njih nisu odrasli u sigurnom domu te su odvojeni od roditelja, a većina njih je proživjela puno više nego što bi ijedno dijete trebalo. Novac prikupljen od ulaznica utrošit će se na stvari koje su djeci potrebne za svakodnevni život, ali i na sitnice koje će ih razveseliti za blagdane.. -Od odgajateljica dobili smo popis stvari koje djeci zaista trebaju, čizmice, jaknice itd., ali nismo htjeli da Božićni pokloni budu samo ono što im je potrebno. Zato smo u subotu, 12. prosinca, otišli u posjet djeci, zajedno s Djeda Mrazom i pitali svako dijete za jednu želju za Božić. Ne nešto što je potreba, nego “luksuz”. A svakom djetetu izradili smo i posebnu potvrdu da se nađe na Djedovoj listi dobre djece.”. Pomoći mogu i oni koji neće prisustvovati koncertu. Ispred ulaza (26.12.) bit će postavljena kutija za donacije u koju se mogu ostaviti odjeća, igračke, higijenske potrepštine, školski pribor, slatkiši i slične stvari.. Uz kutiju će se nalaziti i škrabica za novčane donacije. Budući da su obje smještene ispred ulaza, za donaciju nije potrebno kupiti ulaznicu. Donacije u stvarima i novcu mogu se ostaviti i na ulazu Filozofskog fakulteta u Osijeku od 14.12. do 23.12., a u istom periodu možete ostaviti novčanu donaciju u caffe baru Viridi, punk rock caffeu Crna Ovca i klubu Exit.. Udruga Breza osnovana je u svibnju 2001. godine s namjerom pružanja pomoći i podrške djeci i mladima koji su odrastali bez odgovarajuće roditeljske skrbi. Njezino djelovanje je usmjereno na osnaživanje pojedinaca, razvoj životnih i socijalnih kompetencija, ponovno uključivanje"
     },
     {
       "naslov": "BUDUĆNOST SE STVARA U VALPOVU! Osnovnoškolci uz umjetnu inteligenciju, znanost i kreativnost ruše granice tradicionalne nastave!",
