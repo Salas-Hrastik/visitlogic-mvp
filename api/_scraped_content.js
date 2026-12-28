@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-27 12:54 UTC
+// Zadnje skrapanje: 2026-12-28 07:03 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,7 +9,7 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-27T12:54:14.654Z",
+    "zadnje_azuriranje": "2026-12-28T07:03:55.775Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
@@ -18,6 +18,14 @@ export const scrapedContent = {
     "broj_dogadanja": 8
   },
   "novosti_tz": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – NASTAVAK BOGATOG GLAZBENOG PROGRAMA UZ RITMOVE AURA BANDA",
+      "datum": "pro 27, 2026",
+      "datum_iso": "2026-12-27",
+      "kratki_opis": "I sinoć je središnji gradski trg pružao sliku okupljališta i mjesta zajedničkog uživanja u valpovačkoj zimskoj čaroliji. Dok su oni mlađi u pratnji roditelja ...",
+      "link": "https://tz.valpovo.hr/2026/12/27/advent-u-valpovu-2026-nastavak-bogatog-glazbenog-programa-uz-ritmove-aura-banda/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-aura-band-07.jpg"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – NASTAVLJENA TRADICIJA BLAGOVANJA FIŠ-PAPRIKAŠA",
       "datum": "pro 24, 2026",
@@ -89,17 +97,15 @@ export const scrapedContent = {
       "kratki_opis": "Današnji je bogat i raznolik program Adventa u Valpovu započeo druženjem umirovljenika u Agroparku, pod pokroviteljstvom organizatora – Valpovačkog poduzetničkog centra. Ondje su ih ...",
       "link": "https://tz.valpovo.hr/2026/12/20/advent-u-valpovu-2026-bozicni-sajam-u-agroparku-bogata-i-raznovrsna-ponuda-lokalnih-izlagaca/",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-bozicni-sajam-agropark-24.jpg"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – SJAJAN POČETAK VALPOVAČKE GLAZBENE AVANTURE",
-      "datum": "pro 19, 2026",
-      "datum_iso": "2026-12-19",
-      "kratki_opis": "Program Adventa u Valpovu sinoć je nastavljen još jednom blistavom sekvencom koju je Valpovčanima i njihovim gostima darovao I WONDER – DISCO, SOUL & ...",
-      "link": "https://tz.valpovo.hr/2026/12/19/advent-u-valpovu-2026-sjajan-pocetak-valpovacke-glazbene-avanture/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-i-wonder-showband-37.jpg"
     }
   ],
   "novosti_grad": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – NASTAVAK BOGATOG GLAZBENOG PROGRAMA UZ RITMOVE AURA BANDA",
+      "datum": "27. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/27/advent-u-valpovu-2026-nastavak-bogatog-glazbenog-programa-uz-ritmove-aura-banda/"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – NASTAVLJENA TRADICIJA BLAGOVANJA FIŠ-PAPRIKAŠA",
       "datum": "24. 12. 2026.",
@@ -238,17 +244,6 @@ export const scrapedContent = {
   ],
   "dogadanja": [
     {
-      "naziv": "OTVORENJE IZLOŽBE „VALPOVAČKI ŠAHOVSKI POTEZI“ U MUZEJU VALPOVŠTINE",
-      "datum_od": "2026-12-12",
-      "datum_do": "2026-12-12",
-      "datum_tekst": "12. prosinca 2026",
-      "vrijeme": "",
-      "opis": "U Muzeju Valpovštine će u Dvorcu Prandau – Norman 12. prosinca 2026. godine s početkom u 10:00 sati biti otvorena nova izložba „Valpovački šahovski potezi“. Izložba je priređena u suradnji sa Šahovskim klubom „Hrvatska čitaonica“ iz Valpova povodom obilježavan",
-      "link": "https://tz.valpovo.hr/2026/12/07/otvorenje-izlozbe-valpovacki-sahovski-potezi-u-muzeju-valpovstine/",
-      "izvor": "tz.valpovo.hr",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/pozivnica-valpovacki-sahovski-potezi-pozivnica-izlozba-muzej-valpovstine.jpg"
-    },
-    {
       "naziv": "GLASAJTE ZA ADVENT U VALPOVU – BIRAMO NAJLJEPŠI ADVENT U HRVATSKOJ!",
       "datum_od": "2026-12-16",
       "datum_do": "2026-12-16",
@@ -313,6 +308,17 @@ export const scrapedContent = {
       "link": "https://tz.valpovo.hr/2026/12/22/advent-u-valpovu-2026-odrzana-tradicionalna-lampionada-u-valpovu/",
       "izvor": "tz.valpovo.hr",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-lampionada-10.jpg"
+    },
+    {
+      "naziv": "ADVENT U VALPOVU 2026. – NASTAVAK BOGATOG GLAZBENOG PROGRAMA UZ RITMOVE AURA BANDA",
+      "datum_od": "2026-12-27",
+      "datum_do": "2026-12-27",
+      "datum_tekst": "27.12.2026",
+      "vrijeme": "",
+      "opis": "I sinoć je središnji gradski trg pružao sliku okupljališta i mjesta zajedničkog uživanja u valpovačkoj zimskoj čaroliji. Dok su oni mlađi u pratnji roditelja čekali svoj red za vožnju na redovnoj liniji autobusa Djeda Božićnjaka, stariji su blagdansko druženje",
+      "link": "https://tz.valpovo.hr/2026/12/27/advent-u-valpovu-2026-nastavak-bogatog-glazbenog-programa-uz-ritmove-aura-banda/",
+      "izvor": "tz.valpovo.hr",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-aura-band-07.jpg"
     },
     {
       "naziv": "ADVENT U VALPOVU 2026. – ŽIVE BOŽIĆNE JASLICE",
@@ -440,18 +446,18 @@ export const scrapedContent = {
   ],
   "valpovstina": [
     {
+      "naslov": "SVETA OBITELJ: Božićni koncert od 19:30",
+      "objavljeno": "2026-12-27",
+      "vrijedi_do": "2027-01-16",
+      "link": "https://valpovstina.info/2026/12/27/sveta-obitelj-bozicni-koncert-od-1930/",
+      "tekst": "VALPOVO Zvonko Mrak, župnik župe Bezgrešnog začeća Blažene Djevice Marije objavio je župne oglase i misao za 27. prosinca 2026. godine.. ŽUPA BEZGREŠNOG ZAČEĆA BDM VALPOVO. ŽUPNI OGLASI. 27. prosinca 2026.. SVETA OBITELJ – B –. Nedjeljne mise su u 8:00, 9:30 i 18:30.. Župni ured je otvoren od ponedjeljka do petka od 9:00 do 11:00 i od 17:00 do 18:00.. OTVORENA CRKVA je od 9:00 do 12:00 s dežurstvom i sat vremena prije mise.. Marijina legija ima sastanak svakog utorka u 17:00.. Laička muška m olitvena zajednica “Vojska Kristova” ima susrete svakog četvrtka u 19:30 u pastoralnom centru, a 4. četvrtka u mjesecu sudjeluje na župnom klanjanju.. Dječji župni zbor Mirjam, 1. do 8. razred, ima pjevanje petkom u 12:30.. Ministranti OŠ, 1. do 8. razred, imaju sastanak petkom u 12:30.. Hvala za dar za obitelj s teško bolesnim djetetom. Darovano je preko 6.300 eura.. Župni ured je otvoren od 9:00 do 11:00 i 17:00 dol 18:00 do četvrtka ovog tjedna.. Mise radnim danom do četvrtka su u 18:30, u subotu u 8:00.. SVETA OBITELJ i sveti Ivan, ap. i ev. je danas, 27. prosinca 2026.. Mise u Valpovu: u 8:00, 9:30, 18:30. Filijale: Nard u 9:30, Šag u 10:30, Vinogradci u 9:30, Bocanjevci u 10:30.. Božićni koncert u župnoj crkvi u Valpovu je danas u 19:30. Nastupaju HPD Matija Petar Katančić Valpovo, CPD Mir Belišće i HPD Davor Slavonski Brod ( i Luka Ćosić ).. Žive Božićne jaslice bit će prikazane u ponedjeljak, 28. prosinca 2026. u 17:00 pred župnom crkvom.. Nevina dječica su u ponedjeljak, 28. 12. Misa je u 18:30, Blagoslov djece u župnoj crkvi na blagdan Nevine dječice, prije mise u 18:30, poslije »Živih Jaslica«.. »Stara godina« je u četvrtak. Misa zahvalnica je u 18:30.. U Bocanjevcima misa zahvalnica je 17.00. BDM Bogorodica, Nova Godina je u petak. Mise u Valpovu su u 9:30 i 18:30.. Prvi petak u mjesecu je na Novu godinu. Posvećen je pobožnosti Presvetom Srcu Isusovom. Ispovijed za prvi petak je sat vremena prije mise. Misa je s propovijedi. Pobožnost je na prvi petak poslije mise, euharistijski blagoslov i meditativna molitva s litanijama i posvetom molitvom Srcu Isusovom.. Prva subota u mjesecu je ovoga tjedna. Posvećena je molitvi za duhovna zvanja uz jutarnju misu u 8:00.. Molitvena zajednica »Vojska Kristova« predvodi molitvu krunice na prvu subotu u mjesecu u 9:00 pred kipom Gospe Marije Pomoćnice kod centra kulture u Valpovu.. Blagoslov obitelji je od 2. do 13. siječnja, naknadni blagoslov je 16. siječnja. Radnim danom početak je u 9:30, ne"
+    },
+    {
       "naslov": "Obavijest o privremenom zatvaranju ceste",
       "objavljeno": "2026-12-24",
       "vrijedi_do": "2027-01-31",
       "link": "https://valpovstina.info/2026/12/24/obavijest-o-privremenom-zatvaranju-ceste-5/",
       "tekst": "VALPOVO Gradska uprava Grada Valpova ovim putem obavještava javnost da će se, radi nastavka izvođenja građevinskih radova u sklopu projekta rekonstrukcije Osječke ulice u Valpovu, privremeno zatvoriti za sav promet dio Osječke ulice na dionici od Ulice bana Josipa Jelačića do križanja.Osječke ulice s Ulicom bana Ivana Mažuranića.. Obilazak za sva vozila je OSJEČKA ULICA → SUNČANA ULICA → ULICA KRALJEVCI → ULICA IVE LOLE RIBARA. Privremena regulacija prometa bit će na snazi do 31. siječnja 2027. godine.."
-    },
-    {
-      "naslov": "S NAMA U KINO BESPLATNO: Raspored filmskih predstava",
-      "objavljeno": "2026-12-24",
-      "vrijedi_do": "2026-12-27",
-      "link": "https://valpovstina.info/2026/12/24/43033/",
-      "tekst": "VALPOVO Kino korner Centra za kulturu Matija Petar Katančić u Valpovu, našim vjernim čitateljima i ove će kino sezone poklanjati po tri besplatne ulaznice za kino predstavu.. Da biste postali dobitnikom besplatne ulaznice, potrebno je popuniti prijavu i imati malo sreće, jer imena dobitnika se izvlače programom Random.org.. RASPORED PRIKAZIVANJA FILMOVA ZA VIKEND 25.-27. PROSINCA. U PETAK I SUBOTU KINO NE RADI!. Nedjelja u 16:00 sati. „Pepeljuga: Tri želje“. Žanr: Animirani, SINKRONIZIRANO!. U kinima od: 2026.. Trajanje: 86 minuta. Uloge : Bojan Jambrošić, Dora Trogrlić, Karlo Mrkša, Dora Jakobović, Sandra Hrenar Matić, Marina Kristić Radić. Sadržaj: Kada zla maćeha i hrpa posla zaprijete Pepeljuginoj večeri iz snova, u pomoć joj uskače najbolji prijatelj Severin – drvosječa kojeg je čarobno drvo Vječni Sherman pretvorilo u vjevericu. Začarani orasi, balska haljina koja nestaje i kraljevska otmica samo su neke od stvari s kojima će se morati nositi naša osebujna heroina. A kad prinčev šarm izblijedi, Pepeljuga će biti prisiljena izabrati između bajkovite iluzije i prave ljubavi.. Pepeljuga: Tri želje sasvim je nova i neobična inačica poznate bajke. Ova duhovita i topla animirana avantura priča je o ljubavi, odanosti i pronalasku vlastitog glasa – čak i kad ste zaglavili u kostimu vjeverice.. Nedjelja u 18:00 sati. Osvetnici: Uspon doktora Dooma. Žanr: Fantazija, Akcija, Avantura. U kinima od: 17.12.2026.. Trajanje: 151 min. Uloge: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby. Sadržaj: Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma!. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada nisu iskusili. Ovaj epski film postavit će temelje budućnosti Marvelova filmskog svemira.. Film sadrži nekoliko sekvenci s treperavim svjetlosnim efektima koji mogu utjecati na osobe sklone fotosenzitivnoj epilepsiji ili osobe s drugim oblicima fotosenzitivnosti.. Važna obavijest prijaviteljima:. Uvažavamo samo jednu prijavu po prijavitelju. Dakle, nije potrebno višekratno prijavljivanje, dapače, sve prijavitelje koji se budu prijavljivali više puta, diskvalificirat ćemo.. Prijava za besplatne ulaznice: klik. Besplatne ulaznice osvojile su Marija Barić i Matea Blažević ! Čestitamo!. Ulaznice po cijeni od 3,50 EUR za predstave u 16:00 sati (2D i 3D) te"
     },
     {
       "naslov": "„VALPOVO – NAJČIŠĆI GRAD U HRVATSKOJ“: Uvodni dio uspješno priveden kraju, nova godina donosi velike terenske akcije",
@@ -480,13 +486,6 @@ export const scrapedContent = {
       "vrijedi_do": "2026-12-31",
       "link": "https://valpovstina.info/2026/12/05/buducnost-se-stvara-u-valpovu-osnovnoskolci-uz-umjetnu-inteligenciju-znanost-i-kreativnost-ruse-granice-tradicionalne-nastave/",
       "tekst": "Učenici Osnovne škole Matije Petra Katančića Valpovo uključili su se u aktivnosti međunarodnog projekta STEAMbrace, vrijednog gotovo 2,9 milijuna eura, koji donosi inovativne pristupe obrazovanju generacija budućnosti.. Kako umjetnu inteligenciju pretvoriti u saveznika u učenju? Kako povezati znanost, tehnologiju i umjetnost te običnu učionicu pretvoriti u prostor kreativnosti, istraživanja i inovacija? Odgovore na ova pitanja učenici valpovačke osnovne škole otkrivali su sudjelovanjem u aktivnostima međunarodnog europskog projekta STEAMbrace- međunarodni projekt financiran sredstvima Europske unije u okviru programa Obzor Europa (Horizon Europe), koji se provodi od 1. siječnja 2024. do 31. prosinca 2026. godine. Projekt okuplja deset partnerskih organizacija iz pet europskih zemalja – Španjolske, Portugala, Švedske, Rumunjske i Hrvatske, među kojima je i Ekonomski fakultet Sveučilišta u Zagrebu. Temeljna je ideja projekta povezivanje znanosti, tehnologije, inženjerstva, umjetnosti i matematike, odnosno STEAM područja, s ciljem razvoja suvremenog, kreativnog, održivog i uključivog obrazovanja. Poseban naglasak stavljen je na smanjivanje rodne neravnoteže u STEM područjima, poticanje interesa djevojčica i djevojaka za znanstvena i tehnološka zanimanja te stvaranje jednakih obrazovnih mogućnosti. Projekt pridonosi i razvoju europske mreže STEAM obrazovanja – STEAM Alliance for Europe, koja povezuje obrazovne, znanstvene i druge relevantne institucije u stvaranju inovativnih obrazovnih pristupa. Uključivanje valpovačke osnovne škole u aktivnosti ove međunarodne inicijative predstavlja vrijedan iskorak u povezivanju lokalne obrazovne zajednice s europskim obrazovnim prostorom. Učiteljice Valentina Škorvaga i Božana Mijatov, uz potporu ravnateljice Sanje Birović , zajednički su provele edukativnu radionicu „Shematizirano”, pripremljenu u okviru projekta, približavajući učenicima mogućnosti interdisciplinarnog učenja, kreativnog izražavanja i primjene suvremenih tehnologija.. Radionica „Shematizirano” bila je usmjerena na primjenu umjetne inteligencije i suvremenih digitalnih alata u organizaciji, sistematizaciji i vizualizaciji znanja, uz poseban naglasak na razvoj viših kognitivnih sposobnosti darovitih učenika. Učenici su istraživali mogućnosti umjetne inteligencije, oblikovali precizne upite, analizirali dobivene informacije te ih pretvarali u pregledne digitalne umne mape. Naglasak nije bio samo na korištenju tehnologije, nego i na razumijevanju njezini"
-    },
-    {
-      "naslov": "Mobilna ambulanta na području Grada Valpova – prosinac 2026.",
-      "objavljeno": "2026-11-27",
-      "vrijedi_do": "2026-12-29",
-      "link": "https://valpovstina.info/2026/11/27/mobilna-ambulanta-na-podrucju-grada-valpova-prosinac-2026/",
-      "tekst": "VALPOVŠTINA Mobilna ambulanta Doma zdravlja Osječko-baranjske županije tijekom prosinca dolazit će u naselja na području Grada Valpova sukladno iskazanom interesu Grada i rasporedu.. U nastavku donosimo raspored i lokacije dolazaka mobilne ambulante Doma zdravlja Osječko-baranjske županije za prosinac 2026.. 📍 Lokacija u svim navedenim naseljima: društveni dom. 📅 Utorak, 1. prosinca • Harkanovci – 8:00–9:00 • Zelčin – 9:15–11:00 • Marjančaci – 11:45–14:00. 📅 Utorak, 8. prosinca • Nard – 8:00–10:00 • Šag – 12:00–14:00. 📅 Utorak, 15. prosinca • Harkanovci – 8:00–9:00 • Zelčin – 9:15–10:00 • Ivanovci – 10:45–12:15. 📅 Utorak, 22. prosinca • Nard – 8:00–10:00 • Ladimirevci – 12:45–14:00. 📅 Utorak, 29. prosinca • Harkanovci – 8:00–9:00 • Zelčin – 9:15–11:00 • Marjančaci – 11:15–14:00."
     }
   ]
 };
