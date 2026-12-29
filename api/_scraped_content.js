@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-28 07:03 UTC
+// Zadnje skrapanje: 2026-12-29 14:46 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,7 +9,7 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-28T07:03:55.775Z",
+    "zadnje_azuriranje": "2026-12-29T14:46:15.284Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
@@ -18,6 +18,14 @@ export const scrapedContent = {
     "broj_dogadanja": 8
   },
   "novosti_tz": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – VRHUNSKI DOŽIVLJAJ NA KONCERTU PJEVAČKIH ZBOROVA",
+      "datum": "pro 28, 2026",
+      "datum_iso": "2026-12-28",
+      "kratki_opis": "Program Adventa u Valpovu bliži se završetku, a ne jenjava interes posjetitelja koji su i sinoć pohodili središte grada. Autobus Djeda Božićnjaka vozio je ...",
+      "link": "https://tz.valpovo.hr/2026/12/28/advent-u-valpovu-2026-vrhunski-dozivljaj-na-koncertu-pjevackih-zborova/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-koncert-pjevackih-zborova-23.jpg"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – NASTAVAK BOGATOG GLAZBENOG PROGRAMA UZ RITMOVE AURA BANDA",
       "datum": "pro 27, 2026",
@@ -89,17 +97,21 @@ export const scrapedContent = {
       "kratki_opis": "Stotine razdraganih i nestrpljivih mališana iščekivalo je i dočekalo Moto Mrazove danas na platou ispred Agroparka u Valpovu. Motoriziranom je spektaklu pogodovalo toplo i ...",
       "link": "https://tz.valpovo.hr/2026/12/20/advent-u-valpovu-2026-moto-mrazovi-pohodili-i-darovima-razveselili-male-valpovcane/",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-moto-mrazovi-49.jpg"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – BOŽIĆNI SAJAM U AGROPARKU: BOGATA I RAZNOVRSNA PONUDA LOKALNIH IZLAGAČA",
-      "datum": "pro 20, 2026",
-      "datum_iso": "2026-12-20",
-      "kratki_opis": "Današnji je bogat i raznolik program Adventa u Valpovu započeo druženjem umirovljenika u Agroparku, pod pokroviteljstvom organizatora – Valpovačkog poduzetničkog centra. Ondje su ih ...",
-      "link": "https://tz.valpovo.hr/2026/12/20/advent-u-valpovu-2026-bozicni-sajam-u-agroparku-bogata-i-raznovrsna-ponuda-lokalnih-izlagaca/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-bozicni-sajam-agropark-24.jpg"
     }
   ],
   "novosti_grad": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – VRHUNSKI DOŽIVLJAJ NA KONCERTU PJEVAČKIH ZBOROVA",
+      "datum": "28. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/28/advent-u-valpovu-2026-vrhunski-dozivljaj-na-koncertu-pjevackih-zborova/"
+    },
+    {
+      "naslov": "/ŠEĆER NA KRAJU GODINE/ Gradi se staza Ivanovci – Zelčin",
+      "datum": "28. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/28/gradi-se-staza-ivanovci-zelcin/"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – NASTAVAK BOGATOG GLAZBENOG PROGRAMA UZ RITMOVE AURA BANDA",
       "datum": "27. 12. 2026.",
@@ -135,18 +147,6 @@ export const scrapedContent = {
       "datum": "23. 12. 2026.",
       "kratki_opis": "",
       "link": "https://valpovo.hr/2026/12/23/obavijest-o-privremenom-zatvaranju-ceste-3/"
-    },
-    {
-      "naslov": "DODIJELJENE NAGRADE ZA NAJUREĐENIJU OKUĆNICU, BALKONSKI PROSTOR I PRIGRADSKO NASELJE NA PODRUČJU GRADA VALPOVA U 2026. G",
-      "datum": "22. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/22/dodijeljene-nagrade-za-najuredeniju-okucnicu-balkonski-prostor-i-prigradsko-naselje-na-podrucju-grada-valpova-u-2026-godini/"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – ODRŽANA TRADICIONALNA LAMPIONADA U VALPOVU",
-      "datum": "22. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/22/advent-u-valpovu-2026-odrzana-tradicionalna-lampionada-u-valpovu/"
     }
   ],
   "manifestacije_aktualne": [
@@ -446,6 +446,20 @@ export const scrapedContent = {
   ],
   "valpovstina": [
     {
+      "naslov": "19. ZIMA U TEHNICI: Dođite, stvarajte, učite – jer tehnika je zabavna!",
+      "objavljeno": "2026-12-29",
+      "vrijedi_do": "2027-01-05",
+      "link": "https://valpovstina.info/2026/12/29/19-zima-u-tehnici-dodite-stvarajte-ucite-jer-tehnika-je-zabavna/",
+      "tekst": "VALPOVO Tradicionalna manifestacija Zima u tehnici vraća se u svom 19. izdanju, nudeći djeci nezaboravno iskustvo kroz niz edukativnih i kreativnih radionica 4. i 5. siječnja 2027. godine. Djeca će imati priliku istražiti svijet tehnologije, umjetnosti i inovacija – sve to u jutarnjem terminu od 9:00 do 13:00 sati, sa pauzom za doručak i napitak.. Organizatori iz Zajednice tehničke kulture Valpovo-Belišće pripremili su raznolik program koji obuhvaća dva dana radionica. Oba dana (ponedjeljak i utorak) raditi će sve radionice:. STEM (3D OLOVKE, 3D PRINT, LASER). FOTOGRAFIJA. MODELARSTVO. Radionice su namijenjene osnovnoškolcima, a broj mjesta je ograničen. Prijave su otvorene do popune grupa , stoga se roditeljima savjetuje da požure s prijavom.. Zima u tehnici već godinama uspješno spaja igru i učenje, potičući djecu na istraživanje svijeta oko sebe kroz tehničku kulturu. Organizatori poručuju: “Dođite, stvarajte, učite – jer tehnika je zabavna!. Prijave DO POPUNE GRUPE:. Mogućnost prijave: online, mail ztk.valpovo.belisce@gmail.com ili dođite u radionicu koju želite.. Dodatne informacije na:. https://ztkvalpovobelisce.wixsite.com/ztkvb. Facebook: https://www.facebook.com/CTKVB/. Cijena: 10,00 € po radionici i danu (hrana+napitak). —."
+    },
+    {
+      "naslov": "ŠEĆER NA KRAJU GODINE: Gradi se staza Ivanovci – Zelčin",
+      "objavljeno": "2026-12-28",
+      "vrijedi_do": "2027-01-02",
+      "link": "https://valpovstina.info/2026/12/28/secer-na-kraju-godine-gradi-se-staza-ivanovci-zelcin/",
+      "tekst": "VALPOVO Gradu Valpovu odobrena su bespovratna sredstva za provedbu projekta „Izgradnja pješačke staze (nogostupa) u naselju Zelčin“.. Kako je objavljeno na službenim mrežnim stranicama Grada Valpova, projekt je prijavljen na natječaj LAG-a Karašica u okviru Intervencije 2.1. – Očuvanje okoliša i kulturne baštine, poticanje na održivo upravljanje prirodnim resursima, valorizacija kulturne i/ili tradicijske baštine i očuvanje identiteta područja, Lokalne razvojne strategije LAG-a Karašica za razdoblje 2023. – 2027. godine.. Konkretno, radi se o pješačkoj stazi koja će povezati prigradska naselja Ivanovce i Zelčin u duljini od približno 440 metara i širini od 1,50 metara.. Ukupna vrijednost projekta iznosi 75.068,25 eura, od čega je 38.762,16 eura osigurano kroz bespovratna sredstva, dok će preostali iznos biti financiran iz proračuna Grada Valpova.. Osim izgradnje nogostupa, projekt obuhvaća niz ekoloških, edukativnih i kreativnih aktivnosti kojima će se u njegovu provedbu aktivno uključiti lokalno stanovništvo. Planirane su zajedničke akcije čišćenja i uređenja okoliša, sadnja autohtonog bilja i cvijeća te kreativne radionice za djecu, tijekom kojih će se izrađivati drvene edukativne oznake s nazivima biljaka posađenih uz pješačku stazu.. Na taj će se način, uz unapređenje komunalne infrastrukture i povećanje sigurnosti u prometu, pridonijeti očuvanju okoliša, podizanju ekološke svijesti, jačanju povezanosti lokalne zajednice i stvaranju ugodnijeg prostora za svakodnevni život stanovnika Ivanovaca i Zelčina.. -Izgradnjom nogostupa osigurat će se sigurnije i pristupačnije kretanje pješaka, posebice djece, starijih osoba i osoba smanjene pokretljivosti, koji su zbog nedostatka odgovarajuće pješačke infrastrukture trenutačno primorani koristiti kolnik. Provođenjem ovog projekta Grad Valpovo nastavlja s ulaganjima u razvoj svojih prigradskih naselja, ravnomjeran razvoj cjelokupnog gradskog područja te stvaranje kvalitetnijih i sigurnijih uvjeta života za sve svoje stanovnike.“ – rekao je u svojoj izjavi za medije gradonačelnik Matko Šutalo.. Projekt se sufinancira sredstvima Europske unije kroz LEADER pristup i Lokalnu razvojnu strategiju LAG-a Karašica za razdoblje 2023. – 2027. godine.."
+    },
+    {
       "naslov": "SVETA OBITELJ: Božićni koncert od 19:30",
       "objavljeno": "2026-12-27",
       "vrijedi_do": "2027-01-16",
@@ -465,20 +479,6 @@ export const scrapedContent = {
       "vrijedi_do": "2027-01-09",
       "link": "https://valpovstina.info/2026/12/24/valpovo-najcisci-grad-u-hrvatskoj-uvodni-dio-uspjesno-priveden-kraju-nova-godina-donosi-velike-terenske-akcije/",
       "tekst": "VALPOVO Nakon nekoliko mjeseci uvodnih aktivnosti koje su okupile najmlađe Valpovčane, srednjoškolce i brojne građane, projekt „Valpovo – najčišći grad u Hrvatskoj“ u novoj godini ulazi u svoju glavnu i najopsežniju fazu.. Dosadašnji rad poslužio je kao svojevrsno zagrijavanje i priprema terena, dok idućih šest mjeseci donosi niz terenskih akcija, novih murala, ekoloških manifestacija i natjecanja u kojima će moći sudjelovati cijela zajednica.. Edukacije, mural i četiri buvljaka obilježili početak. Tijekom druge polovice ove godine naglasak je bio na podizanju svijesti među mlađim generacijama te na uvođenju novih navika u svakodnevicu građana. U valpovačkim je vrtićima održano šest radionica kroz koje su djeca, u ulozi malih eko-detektiva, učila pravilno razvrstavati otpad. Srednjoškolci su pak sudjelovali na dvjema radionicama posvećenima takozvanom greenwashingu , odnosno obmanjujućem ekološkom oglašavanju, gdje su kroz kratko predavanje i kviz učili prepoznavati lažne tvrdnje na ambalaži proizvoda.. Projekt je ostavio i vidljiv trag u gradskom prostoru oslikavanjem fasade u samome središtu Valpova, čime je dotrajali zid pretvoren u prepoznatljiv mural u obliku kazetofona odavajući na taj način počast Valpovu kao glazbenom gradu. Uz to, u prostoru Agroparka održana su četiri „Buvljaka bez novca“ na kojima su građani razmjenjivali odjeću, obuću i blagdanske ukrase, potvrdivši da u gradu postoji zanimanje za ponovnu uporabu stvari i smanjenje otpada.. Mjesečni buvljaci se nastavljaju, a zima donosi nove edukacije. „Buvljak bez novca“ nastavlja se i u 2027. godini ostaje redovita mjesečna aktivnost s novim temama. Prvo izdanje u novoj godini održat će se već druge subote u siječnju, 9.1.2027., a građani će ovoga puta moći razmjenjivati knjige, društvene igre te neiskorištene, takozvane „promašene“ blagdanske poklone koji bi inače ostali zaboravljeni u ormarima.. Iako su zimski mjeseci nepovoljniji za radove na otvorenom, projekt u tom razdoblju nastavlja s redovitim ciklusom edukacija u osnovnim i srednjim školama. Paralelno će se okupiti i povjerenstvo Turističke zajednice Grada Valpova kako bi utvrdilo mjerila za bodovanje u izboru najuređenije ulice koja je novost u ovom projektu.. Proljeće u znaku velikih akcija, novog murala i manifestacija bez plastike. S dolaskom ljepšega vremena projekt izlazi na gradske ulice i u prirodu. Proljetni dio donosi nova oslikavanja fasada te inicijativu „Treće poluvrijeme“ sa sportskim klubovima. Jedan od najop"
-    },
-    {
-      "naslov": "Božićni koncert u župnoj crkvi u Valpovu",
-      "objavljeno": "2026-12-19",
-      "vrijedi_do": "2026-12-28",
-      "link": "https://valpovstina.info/2026/12/19/bozicni-koncert-u-zupnoj-crkvi-u-valpovu/",
-      "tekst": "VALPOVO Zvonko Mrak, župnik župe Bezgrešnog začeća Blažene Djevice Marije objavio je župne oglase i misao za 4. nedjelju došašća, 20. prosinca 2026. godine.. ŽUPA BEZGREŠNOG ZAČEĆA BDM VALPOVO. ŽUPNI OGLASI. 20.prosinca 2026.. 4. nedjelja došašća – B –. Nedjeljne mise su u 8:00, 9:30 i 18:30.. Župni ured je otvoren od ponedjeljka do petka od 9:00 do 11:00 i od 17:00 do 18:00.. OTVORENA CRKVA je od 9:00 do 12:00 s dežurstvom i sat vremena prije mise.. Marijina legija ima sastanak svakog utorka u 17:00.. Laička muška m olitvena zajednica “Vojska Kristova” ima susrete svakog četvrtka u 19:30 u pastoralnom centru, a 4. četvrtka u mjesecu sudjeluje na župnom klanjanju.. Dječji župni zbor Mirjam, 1. do 8. razred, ima pjevanje petkom u 12:30.. Ministranti OŠ, 1. do 8. razred, imaju sastanak petkom u 12:30.. Župna kateheza nastavlja se u drugom polugodištu, u siječnju 2027.. Mise zornice u župnoj crkvi u Valpovu su radnim danom, do 24. prosinca u 6:30. Ispovijed je pola sata prije zornice. Večernje mise radnim danom nema.. Božićna ispovijed za mlade i sve koji se nisu još ispovijedali u Valpovu je u ponedjeljak od 19:00 do 20:00.. Božićna ispovijed za mlade u Belišću je u utorak od 20:00 do 21:00.. Jedna obitelj u župi s teško bolesnim djetetom treba našu pomoć. Svoj dar pomoći može se predati danas poslije mise.. Župni ured nije otvoren na Badnjak i na Božić.. Ispovijed prije Božića je do srijede.. BADNJAK je u četvrtak, 24. prosinca 2026.. U Valpovu: misa zornica u 6:30 i blagoslov jabuka poslije mise.. U Valpovu: mala polnoćka u 19:00, polnoćka u 24:00. Božićna misa: Šag u 21:00, Nard u 22:00,. Vinogradci u 22:00, Bocanjevci u 23:00. BOŽIĆ je u petak, 25. prosinca 2026.. U Valpovu mise: polnoćka u 0:00, 8:00, 9:30 i 18:30. Nard u 9:30, Šag u 10:30,. Vinogradci u 9:30, Bocanjevci u 10:30.. Stjepan je u subotu, 26. prosinca 2026.. Mise u Valpovu: 9:30 i 18:30. Filijale: Šag u 10:30, Nard u 9:30, Gorica u 9:30.. SVETA OBITELJ i sveti Ivan, ap. i ev. je u nedjelju, 27. prosinca 2026.. Mise u Valpovu: u 8:00, 9:30, 18:30. Filijale: Šag u 9:30, Nard u 10:30, Vinogradci u 9:30, Bocanjevci u 10:30.. Božićni koncert u župnoj crkvi u Valpovu bit će u nedjelju, 27. prosinca u 19:30. Nastupaju HPD Matija Petar Katančić Valpovo, CPD Mir Belišće i HPD Davor Slavonski Brod ( i Luka Ćosić ).. Žive Božićne jaslice bit će prikazane u drugi ponedjeljak, 28. prosinca 2026. u 17:00 pred župnom crkvom.. Listić s rasporedom misa za Božić možete"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. –Spektakl na otvorenom- žive božićne jaslice",
-      "objavljeno": "2026-12-16",
-      "vrijedi_do": "2026-12-28",
-      "link": "https://valpovstina.info/2026/12/16/advent-u-valpovu-2026-spektakl-na-otvorenom-zive-bozicne-jaslice/",
-      "tekst": "VALPOVO I ove godine u sklopu Adventa u Valpovu očekuje nas tradicionalno uprizorenje živih božićnih jaslica na Trgu kralja Tomislava.. Brojne valpovačke udruge, ustanove, učenici i volonteri zajednički će uprizoriti priču o Isusovu rođenju te nas podsjetiti na istinske vrijednosti Božića.. SUDIONICI ŽIVIH BOŽIĆNIH JASLICA: Udruga osoba s invaliditetom „MI“ Valpovo, Župa Bezgrešnog začeća BDM Valpovo – Zajednica Vjera i svjetlo „Dva srca“ Valpovo, Učenici Srednje škole Valpovo, Zbor Srednje škole Valpovo, OŠ Matije Petra Katančića Valpovo, Odred izviđača „Darko Tivanovac“ Valpovo, DVD Valpovo i Gradsko društvo Crvenog križa Valpovo.. Nakon uprizorenja živih jaslica očekuje nas druženje uz slatki stol s kolačićima i pjesmu. Pozivamo vas da nam se pridružite i zajedno s nama uživate u ovom tradicionalnom božićnom događanju koje njeguje zajedništvo, vjeru i blagdanske običaje našega grada.. PONEDJELJAK, 28.12.2026. Početak u 17:00 sati. Doživite valpovačku zimsku čaroliju!."
     },
     {
       "naslov": "BUDUĆNOST SE STVARA U VALPOVU! Osnovnoškolci uz umjetnu inteligenciju, znanost i kreativnost ruše granice tradicionalne nastave!",
