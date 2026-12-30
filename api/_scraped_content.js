@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-29 14:46 UTC
+// Zadnje skrapanje: 2026-12-30 13:54 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,7 +9,7 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-29T14:46:15.284Z",
+    "zadnje_azuriranje": "2026-12-30T13:54:27.022Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
@@ -18,6 +18,14 @@ export const scrapedContent = {
     "broj_dogadanja": 8
   },
   "novosti_tz": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – ODRŽANE DEVETE ŽIVE BOŽIĆNE JASLICE",
+      "datum": "pro 29, 2026",
+      "datum_iso": "2026-12-29",
+      "kratki_opis": "Pred brojnom publikom sinoć su volonteri Udruge „MI“ i njihovi prijatelji izveli, po deveti put, scenski prikaz Živih božićnih jaslica. Proteklih je dana na ...",
+      "link": "https://tz.valpovo.hr/2026/12/29/advent-u-valpovu-2026-odrzane-devete-zive-bozicne-jaslice/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-zive-bozicne-jaslice-63.jpg"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – VRHUNSKI DOŽIVLJAJ NA KONCERTU PJEVAČKIH ZBOROVA",
       "datum": "pro 28, 2026",
@@ -89,17 +97,15 @@ export const scrapedContent = {
       "kratki_opis": "Kratkim prigodnim programom pred župnom crkvom sinoć je upaljena i četvrta adventska svijeća – svijeća ljubavi, čime je nastavljen program Adventa u Valpovu. Dječji ...",
       "link": "https://tz.valpovo.hr/2026/12/20/advent-u-valpovu-2026-nastavljeno-bljestavilo-zimske-carolije-u-valpovu/",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-cetvrta-svijeca-blackout-band-22.jpg"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – MOTO MRAZOVI POHODILI I DAROVIMA RAZVESELILI MALE VALPOVČANE",
-      "datum": "pro 20, 2026",
-      "datum_iso": "2026-12-20",
-      "kratki_opis": "Stotine razdraganih i nestrpljivih mališana iščekivalo je i dočekalo Moto Mrazove danas na platou ispred Agroparka u Valpovu. Motoriziranom je spektaklu pogodovalo toplo i ...",
-      "link": "https://tz.valpovo.hr/2026/12/20/advent-u-valpovu-2026-moto-mrazovi-pohodili-i-darovima-razveselili-male-valpovcane/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-moto-mrazovi-49.jpg"
     }
   ],
   "novosti_grad": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – ODRŽANE DEVETE ŽIVE BOŽIĆNE JASLICE",
+      "datum": "29. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/29/advent-u-valpovu-2026-odrzane-devete-zive-bozicne-jaslice/"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – VRHUNSKI DOŽIVLJAJ NA KONCERTU PJEVAČKIH ZBOROVA",
       "datum": "28. 12. 2026.",
@@ -141,12 +147,6 @@ export const scrapedContent = {
       "datum": "23. 12. 2026.",
       "kratki_opis": "",
       "link": "https://valpovo.hr/2026/12/23/bozicna-cestitka-gradonacelnika-4/"
-    },
-    {
-      "naslov": "Obavijest o privremenom zatvaranju ceste",
-      "datum": "23. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/23/obavijest-o-privremenom-zatvaranju-ceste-3/"
     }
   ],
   "manifestacije_aktualne": [
@@ -445,6 +445,27 @@ export const scrapedContent = {
     }
   ],
   "valpovstina": [
+    {
+      "naslov": "Obavijest o akciji dobrovoljnog darivanja krvi",
+      "objavljeno": "2026-12-30",
+      "vrijedi_do": "2027-01-08",
+      "link": "https://valpovstina.info/2026/12/30/obavijest-o-akciji-dobrovoljnog-darivanja-krvi-2/",
+      "tekst": "VALPOVŠTINA Gradsko društvo Crvenog križa Valpovo i Klinički zavod za transfuzijsku medicinu KBC Osijek organiziraju redovitu akciju dobrovoljnog darivanja krvi.. Akcija će se održati u :. u petak, 8.1. 2027. godine u prostorijama Dobrovoljnog vatrogasnog društva Belišće Željeznička ul. 11, Belišće, od 9:00 do 15:00 sati.. Krv je jedinstveni lijek koji se ne može proizvesti ni na jedan drugi, umjetan način. Darivanjem krvi postajete član jedne velike obitelji koju prate načela dobrovoljnosti, solidarnosti, besplatnosti i anonimnosti. Darivatelj krvi je karika koja veže bolesnika sa zajednicom i putu k ozdravljenju.. Pozivaju se svi ljudi potaknuti plemenitošću da odvoje petnaest minuta i spase do tri života!. Zahvaljujemo se svim učestalim darivateljima krvi kojima je darivanje krvi već tradicija i način života te pozivamo sve one koji još nisu pošli ovim putem da se ohrabre i daruju ono najvrijednije – svoju krv!."
+    },
+    {
+      "naslov": "Obavijest o prekidu isporuke vode za ljudsku potrošnju",
+      "objavljeno": "2026-12-30",
+      "vrijedi_do": "2026-12-30",
+      "link": "https://valpovstina.info/2026/12/30/obavijest-o-prekidu-isporuke-vode-za-ljudsku-potrosnju-15/",
+      "tekst": "VODOVOD OSIJEK d.o.o. Podružnica Valpovo obavještava korisnike usluge javne vodoopskrbe o prekidu isporuke vode za ljudsku potrošnju.. Danas 30.12.2026. godine, zbog kvara na vodovodnoj mreži bit će obustavljena isporuka vode za ljudsku potrošnju na području Ulice Zrinsko-Frankopanske, Trga kralja Tomislava, J.J.Strossmayera, Kolodvorskoj, dio A.B.Šimića, Dravskoj, Starovalpovačkom putu, A.E.Mroljuba, I.G.Kovačića, P.Preradovića, B.Radić, I.Gundulića, N.Tesle, Vij. Hrv. Republike, Osječka, Hrastik, E. Kvaternika, S.Kolara, S.S.Kranjčevića, I.Mažuranića, F.Tuđmana, Vij. 107 brigade, D.Pejačević, dio ul. I.L.Ribara i naselje J.Kozarca u Valpovu te naselje Nard, u predviđenom trajanju od 09:00h do 12:00h.. Molimo korisnike za razumijevanje!."
+    },
+    {
+      "naslov": "FOTOKLUB VALPOVO: Nagrade najboljim autorima fotografija Lampionade",
+      "objavljeno": "2026-12-30",
+      "vrijedi_do": "2027-01-05",
+      "link": "https://valpovstina.info/2026/12/30/fotoklub-valpovo-nagrade-najboljim-autorima-fotografija-lampionade/",
+      "tekst": "VALPOVO U ponedjeljak, 21. prosinca 2026. godine održana je tradicionalna lampionada ispred dvorca u Valpovu.. Svi sudionici su pozvani da sudjeluju u nagradnoj igri za najbolju fotografiju lampionade.. Pozivu se odazvalo sedam autora, koji su do 5 svojih fotografija poslali na mail ZTK Valpovo-Belišće.. Stručno povjerenstvo Fotokluba Valpovo u sastavu Goran Kupčerić , tajnik i Dragan Francuz odabrali su 3 (tri) najbolje fotografije i dodijeliti tri nagrade autorima fotografija kako slijedi:. mjesto DOROTEA GLUŠAC. mjesto ANA KRPAN. mjesto IVONA PAVER. Pohvala za fotografiju LUKAS HOZIJAN. Nagrade su osigurali: ZTK Valpovo-Belišće, Fotoklub Valpovo i TZ Grada Valpova.. Nagrade se mogu preuzeti u Domu tehnike Valpovo 4. i 5. siječnja 2027. godine od 8,00 do 13 sati.. Čestitamo pobjednicima i očekujemo ih i na godinu na lampionadi.."
+    },
     {
       "naslov": "19. ZIMA U TEHNICI: Dođite, stvarajte, učite – jer tehnika je zabavna!",
       "objavljeno": "2026-12-29",
