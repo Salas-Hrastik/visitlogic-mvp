@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2026-12-30 13:54 UTC
+// Zadnje skrapanje: 2026-12-31 14:08 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,7 +9,7 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2026-12-30T13:54:27.022Z",
+    "zadnje_azuriranje": "2026-12-31T14:08:16.817Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
@@ -101,6 +101,12 @@ export const scrapedContent = {
   ],
   "novosti_grad": [
     {
+      "naslov": "Predstavljen Plan aktivnosti Edukacijsko-interpretacijskog centra Matije Petra Katančića Valpovo za 2027. godinu",
+      "datum": "31. 12. 2026.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2026/12/31/predstavljen-plan-aktivnosti-edukacijsko-interpretacijskog-centra-matije-petra-katancica-valpovo-za-2027-godinu/"
+    },
+    {
       "naslov": "ADVENT U VALPOVU 2026. – ODRŽANE DEVETE ŽIVE BOŽIĆNE JASLICE",
       "datum": "29. 12. 2026.",
       "kratki_opis": "",
@@ -141,12 +147,6 @@ export const scrapedContent = {
       "datum": "24. 12. 2026.",
       "kratki_opis": "",
       "link": "https://valpovo.hr/2026/12/24/valpovo-najcisci-grad-u-hrvatskoj-uvodni-dio-uspjesno-priveden-kraju-nova-godina-donosi-velike-terenske-akcije/"
-    },
-    {
-      "naslov": "Božićna čestitka gradonačelnika",
-      "datum": "23. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/23/bozicna-cestitka-gradonacelnika-4/"
     }
   ],
   "manifestacije_aktualne": [
@@ -451,13 +451,6 @@ export const scrapedContent = {
       "vrijedi_do": "2027-01-08",
       "link": "https://valpovstina.info/2026/12/30/obavijest-o-akciji-dobrovoljnog-darivanja-krvi-2/",
       "tekst": "VALPOVŠTINA Gradsko društvo Crvenog križa Valpovo i Klinički zavod za transfuzijsku medicinu KBC Osijek organiziraju redovitu akciju dobrovoljnog darivanja krvi.. Akcija će se održati u :. u petak, 8.1. 2027. godine u prostorijama Dobrovoljnog vatrogasnog društva Belišće Željeznička ul. 11, Belišće, od 9:00 do 15:00 sati.. Krv je jedinstveni lijek koji se ne može proizvesti ni na jedan drugi, umjetan način. Darivanjem krvi postajete član jedne velike obitelji koju prate načela dobrovoljnosti, solidarnosti, besplatnosti i anonimnosti. Darivatelj krvi je karika koja veže bolesnika sa zajednicom i putu k ozdravljenju.. Pozivaju se svi ljudi potaknuti plemenitošću da odvoje petnaest minuta i spase do tri života!. Zahvaljujemo se svim učestalim darivateljima krvi kojima je darivanje krvi već tradicija i način života te pozivamo sve one koji još nisu pošli ovim putem da se ohrabre i daruju ono najvrijednije – svoju krv!."
-    },
-    {
-      "naslov": "Obavijest o prekidu isporuke vode za ljudsku potrošnju",
-      "objavljeno": "2026-12-30",
-      "vrijedi_do": "2026-12-30",
-      "link": "https://valpovstina.info/2026/12/30/obavijest-o-prekidu-isporuke-vode-za-ljudsku-potrosnju-15/",
-      "tekst": "VODOVOD OSIJEK d.o.o. Podružnica Valpovo obavještava korisnike usluge javne vodoopskrbe o prekidu isporuke vode za ljudsku potrošnju.. Danas 30.12.2026. godine, zbog kvara na vodovodnoj mreži bit će obustavljena isporuka vode za ljudsku potrošnju na području Ulice Zrinsko-Frankopanske, Trga kralja Tomislava, J.J.Strossmayera, Kolodvorskoj, dio A.B.Šimića, Dravskoj, Starovalpovačkom putu, A.E.Mroljuba, I.G.Kovačića, P.Preradovića, B.Radić, I.Gundulića, N.Tesle, Vij. Hrv. Republike, Osječka, Hrastik, E. Kvaternika, S.Kolara, S.S.Kranjčevića, I.Mažuranića, F.Tuđmana, Vij. 107 brigade, D.Pejačević, dio ul. I.L.Ribara i naselje J.Kozarca u Valpovu te naselje Nard, u predviđenom trajanju od 09:00h do 12:00h.. Molimo korisnike za razumijevanje!."
     },
     {
       "naslov": "FOTOKLUB VALPOVO: Nagrade najboljim autorima fotografija Lampionade",
