@@ -1,5 +1,5 @@
 // AUTO-GENERATED — ne editiraj ručno!
-// Zadnje skrapanje: 2027-01-01 14:44 UTC
+// Zadnje skrapanje: 2027-01-02 13:18 UTC
 // Izvor: tz.valpovo.hr, valpovo.hr
 // GitHub Actions job: scrape-valpovo (dnevno u 6:00 UTC)
 //
@@ -9,7 +9,7 @@
 
 export const scrapedContent = {
   "meta": {
-    "zadnje_azuriranje": "2027-01-01T14:44:57.844Z",
+    "zadnje_azuriranje": "2027-01-02T13:18:27.494Z",
     "izvori": [
       "https://tz.valpovo.hr",
       "https://valpovo.hr",
@@ -18,6 +18,14 @@ export const scrapedContent = {
     "broj_dogadanja": 8
   },
   "novosti_tz": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – VALPOVČANI VESELO I BUČNO DOČEKALI 2027. GODINU",
+      "datum": "sij 01, 2027",
+      "datum_iso": "2027-01-01",
+      "kratki_opis": "Valpovčani i njihovi gosti u novu su 2027. godinu ušli veselo i rasplesano uz Sanju Azenić & Bonus Band Osijek te bučno uz stotine ...",
+      "link": "https://tz.valpovo.hr/2027/01/01/advent-u-valpovu-2026-valpovcani-veselo-i-bucno-docekali-2027-godinu/",
+      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2027/01/advent-u-valpovu-2026-docek-nove-2027-godine-13.jpg"
+    },
     {
       "naslov": "ADVENT U VALPOVU 2026. – ODRŽANE DEVETE ŽIVE BOŽIĆNE JASLICE",
       "datum": "pro 29, 2026",
@@ -89,17 +97,15 @@ export const scrapedContent = {
       "kratki_opis": "Radost, druženje, glazba i blagdanska čarolija u srcu Valpova nastavljeni su jučer u popodnevnim satima na božićnom koncertu Glazbenog razvojnog centra MAI Valpovo. Okosnica ...",
       "link": "https://tz.valpovo.hr/2026/12/22/advent-u-valpovu-2026-bozicni-koncert-glazbenog-razvojnog-centra-mai-valpovo/",
       "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-bozicni-koncert-mai-valpovo-71.jpg"
-    },
-    {
-      "naslov": "ADVENT U VALPOVU 2026. – NASTAVLJENO BLJEŠTAVILO ZIMSKE ČAROLIJE U VALPOVU",
-      "datum": "pro 20, 2026",
-      "datum_iso": "2026-12-20",
-      "kratki_opis": "Kratkim prigodnim programom pred župnom crkvom sinoć je upaljena i četvrta adventska svijeća – svijeća ljubavi, čime je nastavljen program Adventa u Valpovu. Dječji ...",
-      "link": "https://tz.valpovo.hr/2026/12/20/advent-u-valpovu-2026-nastavljeno-bljestavilo-zimske-carolije-u-valpovu/",
-      "IMAGE_URL": "https://tz.valpovo.hr/wp-content/uploads/2026/12/advent-u-valpovu-2026-cetvrta-svijeca-blackout-band-22.jpg"
     }
   ],
   "novosti_grad": [
+    {
+      "naslov": "ADVENT U VALPOVU 2026. – VALPOVČANI VESELO I BUČNO DOČEKALI 2027. GODINU",
+      "datum": "01. 01. 2027.",
+      "kratki_opis": "",
+      "link": "https://valpovo.hr/2027/01/01/advent-u-valpovu-2026-valpovcani-veselo-i-bucno-docekali-2027-godinu/"
+    },
     {
       "naslov": "Predstavljen Plan aktivnosti Edukacijsko-interpretacijskog centra Matije Petra Katančića Valpovo za 2027. godinu",
       "datum": "31. 12. 2026.",
@@ -141,12 +147,6 @@ export const scrapedContent = {
       "datum": "24. 12. 2026.",
       "kratki_opis": "",
       "link": "https://valpovo.hr/2026/12/24/advent-u-valpovu-2026-odusevljeno-i-virtuozno/"
-    },
-    {
-      "naslov": "„Valpovo – najčišći grad u Hrvatskoj“: Uvodni dio uspješno priveden kraju, nova godina donosi velike terenske akcije",
-      "datum": "24. 12. 2026.",
-      "kratki_opis": "",
-      "link": "https://valpovo.hr/2026/12/24/valpovo-najcisci-grad-u-hrvatskoj-uvodni-dio-uspjesno-priveden-kraju-nova-godina-donosi-velike-terenske-akcije/"
     }
   ],
   "manifestacije_aktualne": [
